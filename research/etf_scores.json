@@ -1,64 +1,24 @@
 {
- "updated": "2026-11-27",
- "date": "2026-11-27",
- "sentiment_index": 86.0,
+ "updated": "2026-11-30",
+ "date": "2026-11-30",
+ "sentiment_index": 88.0,
  "risk_level": {
-  "level": "中",
-  "score": 58,
+  "level": "高",
+  "score": 82,
   "cats": {
-   "宏观流动性": 4.0,
-   "地缘政治": 2.0,
-   "板块情绪": 5.5,
+   "宏观流动性": 5.0,
+   "地缘政治": 0.0,
+   "板块情绪": 11.4,
    "估值水平": 0.0
   },
-  "advice": "⚠ 风险等级中等，防御关注：511090（30年国债）、518880（黄金）"
+  "advice": "⚠ 风险等级偏高，防御关注：511090（30年国债）、518880（黄金）"
  },
  "scores": [
   {
-   "code": "512660",
-   "name": "军工",
+   "code": "588000",
+   "name": "科创50",
    "grade": "关注",
-   "score": 79,
-   "delta": null,
-   "bull": 1,
-   "bear": 0,
-   "neutral": 0
-  },
-  {
-   "code": "512170",
-   "name": "医疗",
-   "grade": "关注",
-   "score": 79,
-   "delta": null,
-   "bull": 1,
-   "bear": 0,
-   "neutral": 0
-  },
-  {
-   "code": "515220",
-   "name": "煤炭",
-   "grade": "关注",
-   "score": 79,
-   "delta": 6,
-   "bull": 1,
-   "bear": 0,
-   "neutral": 0
-  },
-  {
-   "code": "512800",
-   "name": "银行",
-   "grade": "关注",
-   "score": 77,
-   "delta": 4,
-   "bull": 2,
-   "bear": 0,
-   "neutral": 0
-  },
-  {
-   "code": "518880",
-   "name": "黄金",
-   "grade": "关注",
-   "score": 74,
+   "score": 85,
    "delta": null,
    "bull": 1,
    "bear": 0,
@@ -68,31 +28,61 @@
    "code": "511090",
    "name": "30年国债",
    "grade": "关注",
-   "score": 71,
-   "delta": 9,
-   "bull": 2,
+   "score": 82,
+   "delta": 11,
+   "bull": 1,
+   "bear": 0,
+   "neutral": 0
+  },
+  {
+   "code": "512480",
+   "name": "半导体",
+   "grade": "强推",
+   "score": 79,
+   "delta": 17,
+   "bull": 8,
+   "bear": 0,
+   "neutral": 1
+  },
+  {
+   "code": "510300",
+   "name": "沪深300",
+   "grade": "强推",
+   "score": 79,
+   "delta": null,
+   "bull": 4,
+   "bear": 0,
+   "neutral": 1
+  },
+  {
+   "code": "518880",
+   "name": "黄金",
+   "grade": "关注",
+   "score": 66,
+   "delta": -8,
+   "bull": 1,
    "bear": 0,
    "neutral": 1
   },
   {
    "code": "513100",
    "name": "纳指",
-   "grade": "关注",
-   "score": 68,
-   "delta": 14,
-   "bull": 1,
+   "grade": "观望",
+   "score": 60,
+   "delta": -8,
+   "bull": 0,
    "bear": 0,
-   "neutral": 2
+   "neutral": 1
   },
   {
-   "code": "512480",
-   "name": "半导体",
-   "grade": "关注",
-   "score": 62,
-   "delta": 29,
-   "bull": 1,
+   "code": "512400",
+   "name": "有色/铜",
+   "grade": "观望",
+   "score": 60,
+   "delta": null,
+   "bull": 0,
    "bear": 0,
-   "neutral": 2
+   "neutral": 1
   }
  ]
 }
