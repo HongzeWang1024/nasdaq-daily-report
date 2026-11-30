@@ -1,6 +1,616 @@
 {
- "updated": "2026-11-27",
+ "updated": "2026-11-30",
  "articles": [
+  {
+   "date": "2026-11-30",
+   "title": "ETF | 宽基买入，行业兑现",
+   "author": "郁见投资",
+   "url": "https://mp.weixin.qq.com/s/hsnnMTfe5uNFKh~~ow4reg",
+   "level": "detail",
+   "viewpoint": "多",
+   "themes": [
+    "ETF资金流",
+    "科技成长反弹"
+   ],
+   "themes_norm": {
+    "main": "策略与配置",
+    "subs": [
+     "ETF与资金流",
+     "科技成长"
+    ],
+    "cats": [
+     "策略与配置",
+     "权益与行业"
+    ]
+   },
+   "etf_sentiment": {
+    "510300": "多",
+    "512480": "多"
+   },
+   "scores": {
+    "total": 4.8
+   },
+   "summary": "宽基ETF急跌日与反弹日同步净买入、稳市资金未撤出；行业ETF借反弹兑现（半导体设备流出最大）；情绪向锂电池、机器人等前期低位方向扩散",
+   "page": "research_20261130.html"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "国常会首提\"国家队\"，三点关注",
+   "author": "郁见投资",
+   "url": "https://mp.weixin.qq.com/s/ODCgT2IdAJQwDZXMsi7qDw",
+   "level": "detail",
+   "viewpoint": "多",
+   "themes": [
+    "国常会稳市定调",
+    "科技成长反弹"
+   ],
+   "themes_norm": {
+    "main": "权益与行业",
+    "subs": [
+     "科技成长"
+    ],
+    "cats": [
+     "其他",
+     "权益与行业"
+    ]
+   },
+   "etf_sentiment": {
+    "510300": "多",
+    "512480": "多"
+   },
+   "scores": {
+    "total": 4.7
+   },
+   "summary": "稳市措辞命中痛点+机制制度化+情绪冰点雪中送炭；万得全A大涨6.08%为10月以来五次稳市信号最强回应；短期阶段性修复+中期底线思维，算力硬件反弹弹性或更强",
+   "page": "research_20261130.html"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "国常会\"托市\"，意味着什么？",
+   "author": "CSC研究 宏观团队",
+   "url": "https://mp.weixin.qq.com/s/qxqbbyVV-N6tDge7KsZZsw",
+   "level": "detail",
+   "viewpoint": "多",
+   "themes": [
+    "国常会稳市定调",
+    "科技成长反弹"
+   ],
+   "themes_norm": {
+    "main": "权益与行业",
+    "subs": [
+     "科技成长"
+    ],
+    "cats": [
+     "其他",
+     "权益与行业"
+    ]
+   },
+   "etf_sentiment": {
+    "512480": "多",
+    "588000": "多"
+   },
+   "scores": {
+    "total": 4.6
+   },
+   "summary": "三大超预期信号确立政策底、短期修复窗口开启、尾部风险显著收敛；复盘6次国常会规律短期胜率50%、中期依赖细则；不能简单对标924（五点差异），持续性待12月议息与中央经济工作会议验证",
+   "page": "research_20261130.html"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "大行抛售政金债，买盘换谁接？",
+   "author": "固收荷语",
+   "url": "https://mp.weixin.qq.com/s/zOHPUR7UmZ4~hB8uDCItxg",
+   "level": "detail",
+   "viewpoint": "多",
+   "themes": [
+    "债市资金与大行行为",
+    "信用债调整与修复"
+   ],
+   "themes_norm": {
+    "main": "利率债",
+    "subs": [
+     "债市策略",
+     "信用债"
+    ],
+    "cats": [
+     "利率债",
+     "信用债与转债"
+    ]
+   },
+   "etf_sentiment": {
+    "511090": "多"
+   },
+   "scores": {
+    "total": 4.6
+   },
+   "summary": "大行卖政金债买存单属LCR考核+税改比价的报表管理而非看空；买盘切换至中小行/保险/理财；利率债逢调整布局、30Y率先向40bp利差目标靠拢；观察存单能否下破1.40%",
+   "page": "research_20261130.html"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "赎回扰动或有反复，信用债ETF如何把握修复机会",
+   "author": "固收亮话",
+   "url": "https://mp.weixin.qq.com/s/c7eYkFvEqUepHyZS5nVZhA",
+   "level": "detail",
+   "viewpoint": "多",
+   "themes": [
+    "信用债调整与修复"
+   ],
+   "themes_norm": {
+    "main": "信用债与转债",
+    "subs": [
+     "信用债"
+    ],
+    "cats": [
+     "信用债与转债"
+    ]
+   },
+   "etf_sentiment": {},
+   "scores": {
+    "total": 4.3
+   },
+   "summary": "本轮负债端压力轻于2022年（三周规模仅-68亿）；ETF场内修复先于净值、约87%涨幅来自折价收窄；净赎回/折价/高估值成交占比三指标连续改善后可分批参与",
+   "page": "research_20261130.html"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "国常会稳市新定调：三个\"第一次\"",
+   "author": "川阅全球宏观",
+   "url": "https://mp.weixin.qq.com/s/NSuJN-jHqgff4xjHNVlhFA",
+   "level": "brief",
+   "viewpoint": "多",
+   "themes": [
+    "国常会稳市定调"
+   ],
+   "themes_norm": {
+    "main": "其他",
+    "subs": [],
+    "cats": [
+     "其他"
+    ]
+   },
+   "etf_sentiment": {
+    "510300": "多"
+   },
+   "scores": {
+    "total": 4.3
+   },
+   "summary": "午间发布/定位升格/首提国家队三大首次，稳市从应急干预转向常态化制度安排；验证主线看汇金跟进公告与央行流动性安排（与《国常会首提\"国家队\"，三点关注》同题）",
+   "page": "research_20261130.html"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "事关经济发展大局！国常会传递资本市场重磅信号",
+   "author": "泽平宏观展望",
+   "url": "https://mp.weixin.qq.com/s/w1oU7949HyKqQ2W7jvDtPA",
+   "level": "brief",
+   "viewpoint": "多",
+   "themes": [
+    "国常会稳市定调"
+   ],
+   "themes_norm": {
+    "main": "其他",
+    "subs": [],
+    "cats": [
+     "其他"
+    ]
+   },
+   "etf_sentiment": {
+    "510300": "多",
+    "512480": "多"
+   },
+   "scores": {
+    "total": 4.2
+   },
+   "summary": "资本市场承担新质生产力/大国博弈/财富效应三大使命；股债性价比93.5%分位、龙头长期配置价值凸显（与郁见篇同题）",
+   "page": "research_20261130.html"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "风偏回归——全球大类资产周观点（125)",
+   "author": "CSC研究 宏观团队",
+   "url": "https://mp.weixin.qq.com/s/ihm3EZ3VHKH~RbUR8Ljg1w",
+   "level": "detail",
+   "viewpoint": "中性",
+   "themes": [
+    "科技成长反弹",
+    "黄金与大宗商品"
+   ],
+   "themes_norm": {
+    "main": "权益与行业",
+    "subs": [
+     "科技成长",
+     "黄金"
+    ],
+    "cats": [
+     "权益与行业",
+     "商品与外汇"
+    ]
+   },
+   "etf_sentiment": {
+    "518880": "中性",
+    "513100": "中性",
+    "512400": "中性"
+   },
+   "scores": {
+    "total": 4.0
+   },
+   "summary": "全球风偏修复（加息定价收敛至25bp+黄仁勋复任）；美股反弹本质空头回补、预计标普7050-7540内修复；A股反弹持续性待验证、科技成长仍是弹性主线；债市底部震荡久期中性；黄金低位承接增强但ETF持仓未回流",
+   "page": "research_20261130.html"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "流动性 | 资金分层加剧",
+   "author": "郁言债市",
+   "url": "https://mp.weixin.qq.com/s/bRb5bPsGiodfivtYEWeX1g",
+   "level": "detail",
+   "viewpoint": "中性",
+   "themes": [
+    "债市资金与大行行为"
+   ],
+   "themes_norm": {
+    "main": "利率债",
+    "subs": [
+     "债市策略"
+    ],
+    "cats": [
+     "利率债"
+    ]
+   },
+   "etf_sentiment": {},
+   "scores": {
+    "total": 4.0
+   },
+   "summary": "月末资金总量平稳但机构分层加剧（R-DR利差8.4bp），源于非银存款自律定价滞后+政策引导利率有序下行；月初资金面有望季节性转松；票据数据显示11月信贷需求偏弱",
+   "page": "research_20261130.html"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "12月十大转债",
+   "author": "固收亮话",
+   "url": "https://mp.weixin.qq.com/s/SHoZ4J-860LDe-ZUV9c8og",
+   "level": "detail",
+   "viewpoint": "多",
+   "themes": [
+    "科技成长反弹"
+   ],
+   "themes_norm": {
+    "main": "权益与行业",
+    "subs": [
+     "科技成长"
+    ],
+    "cats": [
+     "权益与行业"
+    ]
+   },
+   "etf_sentiment": {
+    "512480": "多"
+   },
+   "scores": {
+    "total": 4.0
+   },
+   "summary": "12月十大转债：颀中/赛特/长高/精测转2/华纬/凯众/金帝/鼎捷/炬申/福22；看好国产替代科技中长期机会+转债估值回落性价比上升",
+   "page": "research_20261130.html"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "做好应对，以时间换空间",
+   "author": "覃汉研究笔记",
+   "url": "https://mp.weixin.qq.com/s/wOnBhY7TUh8zzJIq6oyxnQ",
+   "level": "detail",
+   "viewpoint": "观望",
+   "themes": [
+    "信用债调整与修复",
+    "债市资金与大行行为"
+   ],
+   "themes_norm": {
+    "main": "信用债与转债",
+    "subs": [
+     "信用债",
+     "债市策略"
+    ],
+    "cats": [
+     "信用债与转债",
+     "利率债"
+    ]
+   },
+   "etf_sentiment": {},
+   "scores": {
+    "total": 3.9
+   },
+   "summary": "海外不确定性提升、高波动环境防风险控回撤为主；债市以时间换空间、波段快进快出或按兵不动、右侧交易更有性价比；股债跷跷板由单向变双向",
+   "page": "research_20261130.html"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "费用增长在何处？——10月工业企业利润点评",
+   "author": "一瑜中的",
+   "url": "https://mp.weixin.qq.com/s/AYNP-Zr5VGoqWPR9gIPAJg",
+   "level": "detail",
+   "viewpoint": "中性",
+   "themes": [
+    "工业企业盈利"
+   ],
+   "themes_norm": {
+    "main": "其他",
+    "subs": [],
+    "cats": [
+     "其他"
+    ]
+   },
+   "etf_sentiment": {
+    "512480": "多"
+   },
+   "scores": {
+    "total": 3.9
+   },
+   "summary": "10月利润+20.1%但黑色加工单一行业贡献54.4%、干扰大；费用增长主要来自研发与财务费用，对应技术进步加快与企业加杠杆两条线索；中游装备制造收入+11.1%景气延续",
+   "page": "research_20261130.html"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "辩证看待同业活期存款利率调降",
+   "author": "覃汉研究笔记",
+   "url": "https://mp.weixin.qq.com/s/dMNtsWYD2vrfNk4eMdNRdA",
+   "level": "brief",
+   "viewpoint": "中性",
+   "themes": [
+    "债市资金与大行行为"
+   ],
+   "themes_norm": {
+    "main": "利率债",
+    "subs": [
+     "债市策略"
+    ],
+    "cats": [
+     "利率债"
+    ]
+   },
+   "etf_sentiment": {},
+   "scores": {
+    "total": 3.9
+   },
+   "summary": "存款调降缓解资金分层摩擦，但商业银行负债不稳定下或被迫提价发行存单、吸收同业定期存款（与《大行抛售政金债，买盘换谁接？》存款调降部分同题）",
+   "page": "research_20261130.html"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "本次A股反弹，能否与2024.09.24媲美？",
+   "author": "丹湖渔翁",
+   "url": "https://mp.weixin.qq.com/s/sZEydX061t~SUa18PT5q2w",
+   "level": "brief",
+   "viewpoint": "多",
+   "themes": [
+    "国常会稳市定调",
+    "科技成长反弹"
+   ],
+   "themes_norm": {
+    "main": "权益与行业",
+    "subs": [
+     "科技成长"
+    ],
+    "cats": [
+     "其他",
+     "权益与行业"
+    ]
+   },
+   "etf_sentiment": {
+    "512480": "多"
+   },
+   "scores": {
+    "total": 3.8
+   },
+   "summary": "科技业绩能见度高于924当时+估值不贵+政策力度不逊，判断反弹可媲美924；未来两周无大利空（与《国常会\"托市\"，意味着什么？》924对比部分同题）",
+   "page": "research_20261130.html"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "信用风险补偿重估——2027年信用债投资策略",
+   "author": "固收荷语",
+   "url": "https://mp.weixin.qq.com/s/L2SlWBedw3c8l4vx2JqDZQ",
+   "level": "detail",
+   "viewpoint": "多",
+   "themes": [
+    "信用债调整与修复"
+   ],
+   "themes_norm": {
+    "main": "信用债与转债",
+    "subs": [
+     "信用债"
+    ],
+    "cats": [
+     "信用债与转债"
+    ]
+   },
+   "etf_sentiment": {},
+   "scores": {
+    "total": 3.7
+   },
+   "summary": "2027年信用债波动提升、分化明显；12月末及明年1月为重点配置时点；城投票息为主选中高等级中短久期，弱资质平台/涉房企业规避",
+   "page": "research_20261130.html"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "【瞎扯】向奇迹再现的大A低头认错",
+   "author": "吐槽吖",
+   "url": "https://mp.weixin.qq.com/s/ys47wkYKCJw8Gf6Fqo8uZg",
+   "level": "brief",
+   "viewpoint": "中性",
+   "themes": [
+    "国常会稳市定调"
+   ],
+   "themes_norm": {
+    "main": "其他",
+    "subs": [],
+    "cats": [
+     "其他"
+    ]
+   },
+   "etf_sentiment": {
+    "510300": "中性"
+   },
+   "scores": {
+    "total": 3.5
+   },
+   "summary": "历史9次国常会统计短期要凉、中长期向好；国家队4000点以上跑过，观其行重于察其言；固收+赎回压力基本消失、或现短暂股债双牛（与郁见篇同题）",
+   "page": "research_20261130.html"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "利空即将出尽，投资者情绪平复，政策四两拨千斤，反弹有望延续",
+   "author": "丹湖渔翁",
+   "url": "https://mp.weixin.qq.com/s/DR8QNhbjQFXzuBoMgi4DIw",
+   "level": "brief",
+   "viewpoint": "多",
+   "themes": [
+    "科技成长反弹",
+    "国常会稳市定调"
+   ],
+   "themes_norm": {
+    "main": "权益与行业",
+    "subs": [
+     "科技成长"
+    ],
+    "cats": [
+     "权益与行业",
+     "其他"
+    ]
+   },
+   "etf_sentiment": {
+    "512480": "多"
+   },
+   "scores": {
+    "total": 3.4
+   },
+   "summary": "科技股利空层层出尽（加息预期/MATCH法案钝化）、投资者心态平复；国常会四两拨千斤；未来半月无大利空、反弹可持续",
+   "page": "research_20261130.html"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "远古巨阳后的一个周末（含隔壁指数技术面观点）",
+   "author": "虎投虎脑Tips",
+   "url": "https://mp.weixin.qq.com/s/MQZhbES0GYs9CbYnHktRGg",
+   "level": "brief",
+   "viewpoint": "中性",
+   "themes": [
+    "国常会稳市定调"
+   ],
+   "themes_norm": {
+    "main": "其他",
+    "subs": [],
+    "cats": [
+     "其他"
+    ]
+   },
+   "etf_sentiment": {
+    "512480": "中性"
+   },
+   "scores": {
+    "total": 3.3
+   },
+   "summary": "巨阳维稳意味重、非主升发令枪；汪汪队持仓已达924同等水平；12月三大定调落地前无资金敢深度介入；指数有底不等于个股有底",
+   "page": "research_20261130.html"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "站在新一轮康波周期的起点上",
+   "author": "泽平宏观展望",
+   "url": "https://mp.weixin.qq.com/s/rHfZIP1yymLUUK~fz3F4Vg",
+   "level": "brief",
+   "viewpoint": "多",
+   "themes": [
+    "康波长期视角",
+    "黄金与大宗商品"
+   ],
+   "themes_norm": {
+    "main": "商品与外汇",
+    "subs": [
+     "黄金"
+    ],
+    "cats": [
+     "其他",
+     "商品与外汇"
+    ]
+   },
+   "etf_sentiment": {
+    "518880": "多"
+   },
+   "scores": {
+    "total": 3.3
+   },
+   "summary": "AI为第六轮康波核心驱动、处\"卖铲子\"复苏期、超级应用未展开；萧条末期黄金系统性重估、大宗\"结构转型型重估\"；耐心资本+多元分散配置",
+   "page": "research_20261130.html"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "隔壁拉了一下午也没人知道拉的是啥，但唯二确定的是~~（股债日内运行分析）",
+   "author": "虎投虎脑Tips",
+   "url": "https://mp.weixin.qq.com/s/fIMiFX00rdxeLYR-OvABuw",
+   "level": "brief",
+   "viewpoint": "中性",
+   "themes": [
+    "债市资金与大行行为"
+   ],
+   "themes_norm": {
+    "main": "利率债",
+    "subs": [
+     "债市策略"
+    ],
+    "cats": [
+     "利率债"
+    ]
+   },
+   "etf_sentiment": {},
+   "scores": {
+    "total": 2.8
+   },
+   "summary": "盘中各路小作文均无实锤；债市不理会跷跷板、信用债交易主线，国股二永最先修复、理财已出来找补信用",
+   "page": "research_20261130.html"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "中国婚姻报告2026",
+   "author": "泽平宏观展望",
+   "url": "https://mp.weixin.qq.com/s/SZwScJlHqorSnyqWrT2uVg",
+   "level": "archived",
+   "viewpoint": "中性",
+   "themes": [],
+   "themes_norm": {
+    "main": "其他",
+    "subs": [],
+    "cats": [
+     "其他"
+    ]
+   },
+   "etf_sentiment": {},
+   "scores": {
+    "total": 2.3
+   },
+   "summary": "不婚化加剧、初婚推迟、离婚率回升；长期人口趋势报告，无直接交易含义",
+   "page": "research_20261130.html"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "日本经济衰退下，站街女服务价格的变化",
+   "author": "丹湖渔翁",
+   "url": "https://mp.weixin.qq.com/s/JZfWuz~KAtjw61-tETwLKg",
+   "level": "archived",
+   "viewpoint": "中性",
+   "themes": [],
+   "themes_norm": {
+    "main": "其他",
+    "subs": [],
+    "cats": [
+     "其他"
+    ]
+   },
+   "etf_sentiment": {},
+   "scores": {
+    "total": 1.7
+   },
+   "summary": "日本长期衰退下边缘服务价格的名义停滞与实际购买力缩水，社会经济趣闻观察",
+   "page": "research_20261130.html"
+  },
   {
    "date": "2026-11-27",
    "title": "AI债务风险几何？——结构性而非系统性，关注表外债务隐忧",
