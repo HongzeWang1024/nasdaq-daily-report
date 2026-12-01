@@ -1,6 +1,405 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "articles": [
+  {
+   "date": "2026-12-01",
+   "title": "中金：中美的AI敞口有多大？",
+   "author": "中金点睛",
+   "url": "https://mp.weixin.qq.com/s/Rj4J166tkcz0I_FlV19EVQ",
+   "level": "detail",
+   "viewpoint": "中性",
+   "themes": [
+    "AI产业链多空对决",
+    "中美宏观与政策"
+   ],
+   "themes_norm": {
+    "main": "AI 产业链",
+    "subs": [
+     "算力与芯片",
+     "增长与景气"
+    ],
+    "cats": [
+     "AI 产业链",
+     "宏观经济"
+    ]
+   },
+   "etf_sentiment": {
+    "513100": "空",
+    "512480": "中性"
+   },
+   "scores": {
+    "total": 4.85
+   },
+   "summary": "中美AI敞口'五六七'vs'一三六'；云厂商边际ROIC降至6%已破临界，2027Q1业绩期是验证窗口，极端情形标普500面临10-15%下行；A股配置高股东回报+成本下降受益+出口方向",
+   "page": "research_20261201.html"
+  },
+  {
+   "date": "2026-12-01",
+   "title": "张瑜：资产荒新解，股与债思辨",
+   "author": "一瑜中的",
+   "url": "https://mp.weixin.qq.com/s/dV9u_Ax6VofGzUKKAjo0Xg",
+   "level": "detail",
+   "viewpoint": "中性",
+   "themes": [
+    "资产荒与流动性新框架",
+    "中美宏观与政策"
+   ],
+   "themes_norm": {
+    "main": "货币政策与流动性",
+    "subs": [
+     "流动性",
+     "增长与景气"
+    ],
+    "cats": [
+     "货币政策与流动性",
+     "宏观经济"
+    ]
+   },
+   "etf_sentiment": {},
+   "scores": {
+    "total": 4.3
+   },
+   "summary": "本轮资产荒源于居民增配金融产品而非资产供给不足，8月以来加速缓解；股债跷跷板取决于卖股资金是否留在非银体系，居民资金定期化阶段权益应选波动小利润扎实的资产",
+   "page": "research_20261201.html"
+  },
+  {
+   "date": "2026-12-01",
+   "title": "芯片半导体行业深度报告",
+   "author": "泽平宏观展望",
+   "url": "https://mp.weixin.qq.com/s/aLPxfTJ4poAZK854SLlTQA",
+   "level": "detail",
+   "viewpoint": "多",
+   "themes": [
+    "AI产业链多空对决"
+   ],
+   "themes_norm": {
+    "main": "AI 产业链",
+    "subs": [
+     "算力与芯片"
+    ],
+    "cats": [
+     "AI 产业链"
+    ]
+   },
+   "etf_sentiment": {
+    "512480": "多",
+    "512400": "多"
+   },
+   "scores": {
+    "total": 4.3
+   },
+   "summary": "九大赛道全景：AI算力芯片（国产渗透率40%+）、存储超级周期（美光毛利率84.9%超英伟达）、光互联（特种光纤缺口率90%）、AI PCB（价值量提升8-12倍）、AI电力、材料/设备国产替代、物理AI、科技金属",
+   "page": "research_20261201.html"
+  },
+  {
+   "date": "2026-12-01",
+   "title": "【华泰固收|利率】理性看待赎回扰动",
+   "author": "华泰证券固收研究",
+   "url": "https://mp.weixin.qq.com/s/VGZtDZZwCkjkYWB0O4SU6Q",
+   "level": "detail",
+   "viewpoint": "中性",
+   "themes": [
+    "债市赎回与信用重定价"
+   ],
+   "themes_norm": {
+    "main": "信用债与转债",
+    "subs": [
+     "固收产品"
+    ],
+    "cats": [
+     "信用债与转债"
+    ]
+   },
+   "etf_sentiment": {
+    "511090": "空",
+    "511520": "多"
+   },
+   "scores": {
+    "total": 4.25
+   },
+   "summary": "本轮赎回以预防性为主、负债端压力明显小于2022年末；二永调整或延续至12月中下旬（5-20bp空间），领先信号改善后分批布局二永与1-3年中高等级信用债",
+   "page": "research_20261201.html"
+  },
+  {
+   "date": "2026-12-01",
+   "title": "12月债市，谨防年末脆弱性",
+   "author": "郁言债市",
+   "url": "https://mp.weixin.qq.com/s/sdvExwkT33IZnFeY0Ktt7w",
+   "level": "detail",
+   "viewpoint": "中性",
+   "themes": [
+    "债市赎回与信用重定价"
+   ],
+   "themes_norm": {
+    "main": "信用债与转债",
+    "subs": [
+     "固收产品"
+    ],
+    "cats": [
+     "信用债与转债"
+    ]
+   },
+   "etf_sentiment": {
+    "511090": "空"
+   },
+   "scores": {
+    "total": 4.25
+   },
+   "summary": "12月债市三个风险点：赎回层级扩散、债基久期94%高分位、年末抢配预期瓦解；企稳需央行超额投放+高层信用风险定调两步走",
+   "page": "research_20261201.html"
+  },
+  {
+   "date": "2026-12-01",
+   "title": "利多落地",
+   "author": "郁见投资",
+   "url": "https://mp.weixin.qq.com/s/xDLm4BAZ0Mhmchu7xQj-vg",
+   "level": "detail",
+   "viewpoint": "多",
+   "themes": [
+    "A股稳市与资金面",
+    "债市赎回与信用重定价"
+   ],
+   "themes_norm": {
+    "main": "货币政策与流动性",
+    "subs": [
+     "资金面",
+     "固收产品"
+    ],
+    "cats": [
+     "货币政策与流动性",
+     "信用债与转债"
+    ]
+   },
+   "etf_sentiment": {
+    "588000": "多",
+    "513100": "中性"
+   },
+   "scores": {
+    "total": 3.85
+   },
+   "summary": "11-30股债双牛：权益放量普涨（科创50+5.63%、电子+6.66%）+同业活期存款降息15bp落地驱动债市走强；机器人/军工/AI应用等低拥挤度方向持续性更好",
+   "page": "research_20261201.html"
+  },
+  {
+   "date": "2026-12-01",
+   "title": "美国AI厂商的融资风险正在向金融市场扩散吗？",
+   "author": "固收亮话",
+   "url": "https://mp.weixin.qq.com/s/wMLOqOaeCgHXeyui_C8o4A",
+   "level": "detail",
+   "viewpoint": "空",
+   "themes": [
+    "AI产业链多空对决",
+    "中美宏观与政策"
+   ],
+   "themes_norm": {
+    "main": "AI 产业链",
+    "subs": [
+     "算力与芯片",
+     "增长与景气"
+    ],
+    "cats": [
+     "AI 产业链",
+     "宏观经济"
+    ]
+   },
+   "etf_sentiment": {
+    "513100": "空"
+   },
+   "scores": {
+    "total": 3.7
+   },
+   "summary": "AI融资风险从股债蔓延至信贷：表外租赁承诺超1万亿美元、甲骨文CDS 356bp、项目贷款85%面值折价；若触发去杠杆，美债或阶段性面临抛售压力",
+   "page": "research_20261201.html"
+  },
+  {
+   "date": "2026-12-01",
+   "title": "股债双牛暗含的结构性修复机会",
+   "author": "虎投虎脑Tips",
+   "url": "https://mp.weixin.qq.com/s/igG1lmxgKhvsRG5ryMGIqA",
+   "level": "brief",
+   "viewpoint": "多",
+   "themes": [
+    "债市赎回与信用重定价",
+    "A股稳市与资金面"
+   ],
+   "themes_norm": {
+    "main": "信用债与转债",
+    "subs": [
+     "固收产品",
+     "资金面"
+    ],
+    "cats": [
+     "信用债与转债",
+     "货币政策与流动性"
+    ]
+   },
+   "etf_sentiment": {
+    "511090": "多"
+   },
+   "scores": {
+    "total": 3.3
+   },
+   "summary": "年底走不出跷跷板，股债各自结构性修复——股票修复风险偏好、债券修复配置价值；创业板压力2499已透支，个股题材优于指数",
+   "page": "research_20261201.html"
+  },
+  {
+   "date": "2026-12-01",
+   "title": "预期出现分化——11月PMI数据点评",
+   "author": "一瑜中的",
+   "url": "https://mp.weixin.qq.com/s/H5BvMLb9pItBQdajvMWgaA",
+   "level": "brief",
+   "viewpoint": "中性",
+   "themes": [
+    "中美宏观与政策"
+   ],
+   "themes_norm": {
+    "main": "宏观经济",
+    "subs": [
+     "增长与景气"
+    ],
+    "cats": [
+     "宏观经济"
+    ]
+   },
+   "etf_sentiment": {},
+   "scores": {
+    "total": 3.25
+   },
+   "summary": "11月制造业PMI 49.4小幅回升仍低于荣枯线；制造业预期回落（价格指数-7.3/-5.4pp、BCI走弱）vs 建筑业预期回升（8000亿政策性金融工具投放完毕）",
+   "page": "research_20261201.html"
+  },
+  {
+   "date": "2026-12-01",
+   "title": "开盘前的杂谈：被迫加码的国产半导体",
+   "author": "DeepVan的逃生地牢",
+   "url": "https://mp.weixin.qq.com/s/Zxm5oW39KEW2SKWbyaw7CA",
+   "level": "brief",
+   "viewpoint": "多",
+   "themes": [
+    "AI产业链多空对决"
+   ],
+   "themes_norm": {
+    "main": "AI 产业链",
+    "subs": [
+     "算力与芯片"
+    ],
+    "cats": [
+     "AI 产业链"
+    ]
+   },
+   "etf_sentiment": {
+    "512480": "多"
+   },
+   "scores": {
+    "total": 3.15
+   },
+   "summary": "中国年AI CapEx约7000亿元大头买英伟达GPU，供应中断后国产替代被迫加码，财政银行无力出钱、只能让A股出钱——国常会提及股市重要性的底层逻辑",
+   "page": "research_20261201.html"
+  },
+  {
+   "date": "2026-12-01",
+   "title": "【瞎扯】大A还能强多久？",
+   "author": "吐槽吖",
+   "url": "https://mp.weixin.qq.com/s/8lz3G-RqHMU0nzyA1MzA-w",
+   "level": "brief",
+   "viewpoint": "中性",
+   "themes": [
+    "A股稳市与资金面"
+   ],
+   "themes_norm": {
+    "main": "货币政策与流动性",
+    "subs": [
+     "资金面"
+    ],
+    "cats": [
+     "货币政策与流动性"
+    ]
+   },
+   "etf_sentiment": {
+    "510300": "空"
+   },
+   "scores": {
+    "total": 3.15
+   },
+   "summary": "3900点反复套牢区+国家队4000点已清仓构成上方卖压；理财赎回资金与同业存款降息资金更倾向回流债市——大A上有顶、延续震荡",
+   "page": "research_20261201.html"
+  },
+  {
+   "date": "2026-12-01",
+   "title": "【中金固收·信用】收益率周报20261130：赎回压力仍在，但或放缓",
+   "author": "中金固定收益研究",
+   "url": "https://mp.weixin.qq.com/s/nU_9EWaXZ3C6J13QPM7iUg",
+   "level": "brief",
+   "viewpoint": "中性",
+   "themes": [
+    "债市赎回与信用重定价"
+   ],
+   "themes_norm": {
+    "main": "信用债与转债",
+    "subs": [
+     "固收产品"
+    ],
+    "cats": [
+     "信用债与转债"
+    ]
+   },
+   "etf_sentiment": {},
+   "scores": {
+    "total": 3.1
+   },
+   "summary": "基金净卖出环比下降、理财保险仍净买入，赎回压力或放缓；摊余成本法债基加速发行对5年左右高等级品种有支撑；明年城投化债收官不确定性上升",
+   "page": "research_20261201.html"
+  },
+  {
+   "date": "2026-12-01",
+   "title": "今天股市会怎么走？",
+   "author": "丹湖渔翁",
+   "url": "https://mp.weixin.qq.com/s/756SDVFLIQNq_YvKQAVaFQ",
+   "level": "brief",
+   "viewpoint": "多",
+   "themes": [
+    "A股稳市与资金面"
+   ],
+   "themes_norm": {
+    "main": "货币政策与流动性",
+    "subs": [
+     "资金面"
+    ],
+    "cats": [
+     "货币政策与流动性"
+    ]
+   },
+   "etf_sentiment": {
+    "510300": "多"
+   },
+   "scores": {
+    "total": 3.05
+   },
+   "summary": "对标2024.924救市节奏（证监会→国务院→政治局逐级出面），12月上旬政治局会议+中央经济工作会议是政策底支撑，坐稳扶好、逢高不卖",
+   "page": "research_20261201.html"
+  },
+  {
+   "date": "2026-12-01",
+   "title": "澳元，一位“优等生”的快速坠落",
+   "author": "早安汇市",
+   "url": "https://mp.weixin.qq.com/s/p1U528Xi0ZFvTim4zc-mMw",
+   "level": "archived",
+   "viewpoint": "中性",
+   "themes": [],
+   "themes_norm": {
+    "main": "其他",
+    "subs": [],
+    "cats": [
+     "其他"
+    ]
+   },
+   "etf_sentiment": {},
+   "scores": {
+    "total": 2.55
+   },
+   "summary": "澳元11月创13年最大单月跌幅，澳美利差收敛+风险偏好收缩+拥挤多头平仓共振；外汇复盘无境内ETF直接交易含义",
+   "page": "research_20261201.html"
+  },
   {
    "date": "2026-11-30",
    "title": "ETF | 宽基买入，行业兑现",
