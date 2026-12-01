@@ -1,35 +1,45 @@
 {
- "updated": "2026-11-30",
- "date": "2026-11-30",
- "sentiment_index": 88.0,
+ "updated": "2026-12-01",
+ "date": "2026-12-01",
+ "sentiment_index": 76.0,
  "risk_level": {
   "level": "高",
-  "score": 82,
+  "score": 69,
   "cats": {
-   "宏观流动性": 5.0,
+   "宏观流动性": 7.8,
    "地缘政治": 0.0,
-   "板块情绪": 11.4,
+   "板块情绪": 6.0,
    "估值水平": 0.0
   },
   "advice": "⚠ 风险等级偏高，防御关注：511090（30年国债）、518880（黄金）"
  },
  "scores": [
   {
-   "code": "588000",
-   "name": "科创50",
+   "code": "511520",
+   "name": "",
    "grade": "关注",
-   "score": 85,
+   "score": 84,
    "delta": null,
    "bull": 1,
    "bear": 0,
    "neutral": 0
   },
   {
-   "code": "511090",
-   "name": "30年国债",
+   "code": "512400",
+   "name": "有色/铜",
    "grade": "关注",
-   "score": 82,
-   "delta": 11,
+   "score": 79,
+   "delta": 19,
+   "bull": 1,
+   "bear": 0,
+   "neutral": 0
+  },
+  {
+   "code": "588000",
+   "name": "科创50",
+   "grade": "关注",
+   "score": 78,
+   "delta": -7,
    "bull": 1,
    "bear": 0,
    "neutral": 0
@@ -37,51 +47,41 @@
   {
    "code": "512480",
    "name": "半导体",
-   "grade": "强推",
-   "score": 79,
-   "delta": 17,
-   "bull": 8,
+   "grade": "关注",
+   "score": 73,
+   "delta": -6,
+   "bull": 2,
    "bear": 0,
    "neutral": 1
+  },
+  {
+   "code": "511090",
+   "name": "30年国债",
+   "grade": "规避",
+   "score": 54,
+   "delta": -28,
+   "bull": 1,
+   "bear": 2,
+   "neutral": 0
   },
   {
    "code": "510300",
    "name": "沪深300",
-   "grade": "强推",
-   "score": 79,
-   "delta": null,
-   "bull": 4,
-   "bear": 0,
-   "neutral": 1
-  },
-  {
-   "code": "518880",
-   "name": "黄金",
-   "grade": "关注",
-   "score": 66,
-   "delta": -8,
+   "grade": "观望",
+   "score": 53,
+   "delta": -26,
    "bull": 1,
-   "bear": 0,
-   "neutral": 1
+   "bear": 1,
+   "neutral": 0
   },
   {
    "code": "513100",
    "name": "纳指",
-   "grade": "观望",
-   "score": 60,
-   "delta": -8,
+   "grade": "规避",
+   "score": 47,
+   "delta": -13,
    "bull": 0,
-   "bear": 0,
-   "neutral": 1
-  },
-  {
-   "code": "512400",
-   "name": "有色/铜",
-   "grade": "观望",
-   "score": 60,
-   "delta": null,
-   "bull": 0,
-   "bear": 0,
+   "bear": 2,
    "neutral": 1
   }
  ]
