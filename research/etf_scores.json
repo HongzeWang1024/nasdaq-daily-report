@@ -1,56 +1,56 @@
 {
- "updated": "2026-12-01",
- "date": "2026-12-01",
- "sentiment_index": 76.0,
+ "updated": "2026-12-02",
+ "date": "2026-12-02",
+ "sentiment_index": 74.0,
  "risk_level": {
   "level": "高",
-  "score": 69,
+  "score": 100,
   "cats": {
-   "宏观流动性": 7.8,
+   "宏观流动性": 16.4,
    "地缘政治": 0.0,
-   "板块情绪": 6.0,
+   "板块情绪": 3.6,
    "估值水平": 0.0
   },
   "advice": "⚠ 风险等级偏高，防御关注：511090（30年国债）、518880（黄金）"
  },
  "scores": [
   {
-   "code": "511520",
-   "name": "",
+   "code": "511380",
+   "name": "可转债",
    "grade": "关注",
-   "score": 84,
+   "score": 72,
    "delta": null,
    "bull": 1,
    "bear": 0,
    "neutral": 0
   },
   {
-   "code": "512400",
-   "name": "有色/铜",
+   "code": "513100",
+   "name": "纳指",
    "grade": "关注",
-   "score": 79,
-   "delta": 19,
+   "score": 71,
+   "delta": 24,
+   "bull": 1,
+   "bear": 0,
+   "neutral": 1
+  },
+  {
+   "code": "512170",
+   "name": "医疗",
+   "grade": "关注",
+   "score": 71,
+   "delta": null,
    "bull": 1,
    "bear": 0,
    "neutral": 0
   },
   {
-   "code": "588000",
-   "name": "科创50",
+   "code": "510300",
+   "name": "沪深300",
    "grade": "关注",
-   "score": 78,
-   "delta": -7,
+   "score": 65,
+   "delta": 13,
    "bull": 1,
-   "bear": 0,
-   "neutral": 0
-  },
-  {
-   "code": "512480",
-   "name": "半导体",
-   "grade": "关注",
-   "score": 73,
-   "delta": -6,
-   "bull": 2,
    "bear": 0,
    "neutral": 1
   },
@@ -58,31 +58,41 @@
    "code": "511090",
    "name": "30年国债",
    "grade": "规避",
-   "score": 54,
-   "delta": -28,
-   "bull": 1,
-   "bear": 2,
-   "neutral": 0
+   "score": 48,
+   "delta": -6,
+   "bull": 0,
+   "bear": 1,
+   "neutral": 1
   },
   {
-   "code": "510300",
-   "name": "沪深300",
-   "grade": "观望",
-   "score": 53,
-   "delta": -26,
-   "bull": 1,
+   "code": "512480",
+   "name": "半导体",
+   "grade": "规避",
+   "score": 40,
+   "delta": -33,
+   "bull": 0,
    "bear": 1,
    "neutral": 0
   },
   {
-   "code": "513100",
-   "name": "纳指",
+   "code": "512400",
+   "name": "有色/铜",
    "grade": "规避",
-   "score": 47,
-   "delta": -13,
+   "score": 28,
+   "delta": -51,
    "bull": 0,
-   "bear": 2,
-   "neutral": 1
+   "bear": 1,
+   "neutral": 0
+  },
+  {
+   "code": "512200",
+   "name": "",
+   "grade": "规避",
+   "score": 27,
+   "delta": null,
+   "bull": 0,
+   "bear": 1,
+   "neutral": 0
   }
  ]
 }
