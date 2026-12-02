@@ -1,6 +1,324 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "articles": [
+  {
+   "date": "2026-12-02",
+   "title": "美国AI调整：出清还是危机？",
+   "author": "中金点睛",
+   "url": "https://mp.weixin.qq.com/s/-A-WCTCfog_ibMEgcG2NuQ",
+   "level": "detail",
+   "viewpoint": "多",
+   "themes": [
+    "美国AI调整",
+    "金融风险"
+   ],
+   "themes_norm": {
+    "main": "AI 产业链",
+    "subs": [
+     "算力与芯片"
+    ],
+    "cats": [
+     "AI 产业链",
+     "其他"
+    ]
+   },
+   "etf_sentiment": {
+    "513100": "多"
+   },
+   "scores": {
+    "total": 4.7
+   },
+   "summary": "本轮AI调整源于预期修正与政策不确定性，金融风险整体可控（科技巨头杠杆低、银行敞口小），属出清而非危机，政策博弈存修复空间",
+   "page": "research_20261202.html"
+  },
+  {
+   "date": "2026-12-02",
+   "title": "中美的AI敞口有多大？",
+   "author": "Kevin策略研究",
+   "url": "https://mp.weixin.qq.com/s/z5Z8fxMpymUttmR0AeIC3A",
+   "level": "detail",
+   "viewpoint": "中性",
+   "themes": [
+    "美国AI调整",
+    "中美宏观比较"
+   ],
+   "themes_norm": {
+    "main": "AI 产业链",
+    "subs": [
+     "算力与芯片",
+     "增长与景气"
+    ],
+    "cats": [
+     "AI 产业链",
+     "宏观经济"
+    ]
+   },
+   "etf_sentiment": {
+    "513100": "中性",
+    "512480": "空"
+   },
+   "scores": {
+    "total": 4.55
+   },
+   "summary": "美国AI敞口五六七、中国一三六；极端情形下标普500或下行10-15%，A股硬件链条盈利承压更大，配置转向高股东回报与成本受益方向",
+   "page": "research_20261202.html"
+  },
+  {
+   "date": "2026-12-02",
+   "title": "股债跷跷板效应会再现吗？",
+   "author": "固收亮话",
+   "url": "https://mp.weixin.qq.com/s/E-frOwyKh0LQOlbPNtrspg",
+   "level": "detail",
+   "viewpoint": "中性",
+   "themes": [
+    "债市利率新低与赎回修复",
+    "信用债"
+   ],
+   "themes_norm": {
+    "main": "信用债与转债",
+    "subs": [
+     "固收产品",
+     "信用债"
+    ],
+    "cats": [
+     "信用债与转债"
+    ]
+   },
+   "etf_sentiment": {
+    "511090": "空"
+   },
+   "scores": {
+    "total": 4.25
+   },
+   "summary": "股债跷跷板或再现但烈度弱于924：本轮30Y-10Y利差起点47.5bp远高于上轮，超长端补跌空间有限；建议2-3年中久期子弹型策略，关注超卖后配置机会",
+   "page": "research_20261202.html"
+  },
+  {
+   "date": "2026-12-02",
+   "title": "转债 | 12月，转债格局意外打开",
+   "author": "郁言债市",
+   "url": "https://mp.weixin.qq.com/s/tE3VRup2kiTYUmaNlwqwxw",
+   "level": "detail",
+   "viewpoint": "多",
+   "themes": [
+    "转债修复窗口"
+   ],
+   "themes_norm": {
+    "main": "其他",
+    "subs": [],
+    "cats": [
+     "其他"
+    ]
+   },
+   "etf_sentiment": {
+    "511380": "多"
+   },
+   "scores": {
+    "total": 3.85
+   },
+   "summary": "信用风波遏制+估值下台阶后转债发挥空间提升，对正股反弹跟进更敏锐；交易性策略关注科技品种超额，配置盘等待年末兑现后的更好时点",
+   "page": "research_20261202.html"
+  },
+  {
+   "date": "2026-12-02",
+   "title": "中金2027年度展望 | 生物医药：创新药械依旧主线，重点关注全球商业化落地",
+   "author": "中金点睛",
+   "url": "https://mp.weixin.qq.com/s/dsDc9yZEEaj0CfkrA4uN7w",
+   "level": "detail",
+   "viewpoint": "多",
+   "themes": [
+    "医药2027展望"
+   ],
+   "themes_norm": {
+    "main": "权益与行业",
+    "subs": [
+     "消费与医药"
+    ],
+    "cats": [
+     "权益与行业"
+    ]
+   },
+   "etf_sentiment": {
+    "512170": "多"
+   },
+   "scores": {
+    "total": 3.8
+   },
+   "summary": "创新+红利哑铃策略：创新药关注全球上市与商业化落地的结构性机会，红利类资产稳健配置，港股创新药估值已入合理区间",
+   "page": "research_20261202.html"
+  },
+  {
+   "date": "2026-12-02",
+   "title": "反弹第一考",
+   "author": "郁见投资",
+   "url": "https://mp.weixin.qq.com/s/AhRMgGNk5pfTpbIY9BLkFw",
+   "level": "brief",
+   "viewpoint": "观望",
+   "themes": [
+    "A股反弹验证",
+    "债市利率新低与赎回修复"
+   ],
+   "themes_norm": {
+    "main": "权益与行业",
+    "subs": [
+     "A股",
+     "固收产品"
+    ],
+    "cats": [
+     "权益与行业",
+     "信用债与转债"
+    ]
+   },
+   "etf_sentiment": {
+    "510300": "中性"
+   },
+   "scores": {
+    "total": 3.55
+   },
+   "summary": "权益缩量回调进入反弹强度检验窗口，创业板指-2.88%；债市资金面宽松、利率创新低，中短端机会相对确定，关注低位新题材",
+   "page": "research_20261202.html"
+  },
+  {
+   "date": "2026-12-02",
+   "title": "A股估值处于十年历史低位：便宜是硬道理",
+   "author": "泽平宏观展望",
+   "url": "https://mp.weixin.qq.com/s/Y5LIl_SuPRe7NyrqFaxpXQ",
+   "level": "brief",
+   "viewpoint": "多",
+   "themes": [
+    "A股低估值与风格切换"
+   ],
+   "themes_norm": {
+    "main": "权益与行业",
+    "subs": [
+     "A股"
+    ],
+    "cats": [
+     "权益与行业"
+    ]
+   },
+   "etf_sentiment": {
+    "510300": "多"
+   },
+   "scores": {
+    "total": 3.5
+   },
+   "summary": "A股处十年估值低位且为全球洼地，股债性价比处极端有利区间，盈利增长与估值修复共振可期，便宜是硬道理",
+   "page": "research_20261202.html"
+  },
+  {
+   "date": "2026-12-02",
+   "title": "美债：加息进程中的曲线策略研究（3）",
+   "author": "早安汇市",
+   "url": "https://mp.weixin.qq.com/s/xrD80OYFMHsx_pLeF37I_g",
+   "level": "brief",
+   "viewpoint": "中性",
+   "themes": [
+    "美债加息周期"
+   ],
+   "themes_norm": {
+    "main": "利率债",
+    "subs": [
+     "美债与海外利率"
+    ],
+    "cats": [
+     "利率债"
+    ]
+   },
+   "etf_sentiment": {},
+   "scores": {
+    "total": 3.45
+   },
+   "summary": "美债2s10s未倒挂但SOFR口径已倒挂，市场定价远端降息不衰退；加息前半段做平2s10s（负carry约50bp）、中后段做平3m12m更优",
+   "page": "research_20261202.html"
+  },
+  {
+   "date": "2026-12-02",
+   "title": "债涨归涨，追多这事得想想",
+   "author": "虎投虎脑Tips",
+   "url": "https://mp.weixin.qq.com/s/TUi8b8Iofs4TtkLImadUog",
+   "level": "brief",
+   "viewpoint": "观望",
+   "themes": [
+    "债市利率新低与赎回修复"
+   ],
+   "themes_norm": {
+    "main": "信用债与转债",
+    "subs": [
+     "固收产品"
+    ],
+    "cats": [
+     "信用债与转债"
+    ]
+   },
+   "etf_sentiment": {
+    "511090": "中性"
+   },
+   "scores": {
+    "total": 3.05
+   },
+   "summary": "同业存款降息利好落地、赎回渣量连续2天，但TS至压力位且中短端性价比透支，追多性价比不足，需LPR小作文或TS突破驱动新动能",
+   "page": "research_20261202.html"
+  },
+  {
+   "date": "2026-12-02",
+   "title": "今天房地产和稀土为什么上涨？",
+   "author": "丹湖渔翁",
+   "url": "https://mp.weixin.qq.com/s/MdTHeSgYy24taK5HAHWpog",
+   "level": "brief",
+   "viewpoint": "中性",
+   "themes": [
+    "稀土异动",
+    "地产轮动"
+   ],
+   "themes_norm": {
+    "main": "宏观经济",
+    "subs": [
+     "地产与楼市"
+    ],
+    "cats": [
+     "其他",
+     "宏观经济"
+    ]
+   },
+   "etf_sentiment": {
+    "512400": "空",
+    "512200": "空"
+   },
+   "scores": {
+    "total": 3.0
+   },
+   "summary": "稀土大涨系高盛上修氧化镨钕缺口预测叠加出口管制联想，但涨停个券多为游资短炒不建议参与；地产属量化负相关轮动杂毛行情",
+   "page": "research_20261202.html"
+  },
+  {
+   "date": "2026-12-02",
+   "title": "【瞎扯】地产真的能行吗？",
+   "author": "吐槽吖",
+   "url": "https://mp.weixin.qq.com/s/JvjaagFRGW56z5rTXvgvqA",
+   "level": "archived",
+   "viewpoint": "空",
+   "themes": [
+    "地产内生需求不足"
+   ],
+   "themes_norm": {
+    "main": "权益与行业",
+    "subs": [
+     "行业景气"
+    ],
+    "cats": [
+     "权益与行业"
+    ]
+   },
+   "etf_sentiment": {
+    "512200": "空"
+   },
+   "scores": {
+    "total": 2.15
+   },
+   "summary": "居民没钱且不愿花钱，降息降存款利率均不对症，地产修复缺乏根基（仅计数归档）",
+   "page": "research_20261202.html"
+  },
   {
    "date": "2026-12-01",
    "title": "中金：中美的AI敞口有多大？",
