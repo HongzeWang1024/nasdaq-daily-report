@@ -1,6 +1,310 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "articles": [
+  {
+   "date": "2026-12-03",
+   "title": "DeepSeek V4.1 Flash模型在昇腾推理芯片上\"跑通了\"，利好国产算力链",
+   "author": "丹湖渔翁",
+   "url": "https://mp.weixin.qq.com/s/gZi_Tpy9CD5XQm6rSds6Sw",
+   "level": "detail",
+   "viewpoint": "多",
+   "themes": [
+    "国产算力",
+    "AI产业链"
+   ],
+   "themes_norm": {
+    "main": "AI 产业链",
+    "subs": [
+     "算力与芯片",
+     "产业链全景"
+    ],
+    "cats": [
+     "AI 产业链"
+    ]
+   },
+   "etf_sentiment": {
+    "512480": "多"
+   },
+   "scores": {
+    "total": 5.0
+   },
+   "summary": "DeepSeek开源DeepInfer昇腾生产级推理代码，P50首字277ms、缓存命中97.2%、每元硬件成本收入与英伟达SM100口径相当，国产算力从理论可替代变为生产可验证，利好国产算力链",
+   "page": "research_20261203.html"
+  },
+  {
+   "date": "2026-12-03",
+   "title": "深度 | 2027权益，轻装上阵",
+   "author": "郁言债市",
+   "url": "https://mp.weixin.qq.com/s/0fm0eaht5PC-Q2T75ChgSw",
+   "level": "detail",
+   "viewpoint": "多",
+   "themes": [
+    "2027权益策略",
+    "科技筹码",
+    "AI产业链"
+   ],
+   "themes_norm": {
+    "main": "策略与配置",
+    "subs": [
+     "大类资产",
+     "科技成长"
+    ],
+    "cats": [
+     "策略与配置",
+     "权益与行业",
+     "AI 产业链"
+    ]
+   },
+   "etf_sentiment": {
+    "512660": "多",
+    "515030": "多",
+    "512480": "多",
+    "515790": "中性"
+   },
+   "scores": {
+    "total": 4.7
+   },
+   "summary": "2027年科技或有反弹但难破前高（筹码仍重、基金电子通信占比历史高位），轻装上阵优选机构轻仓方向：AI应用、锂电池、电网设备、军工；科技细分突围看PCB、半导体材料与设备",
+   "page": "research_20261203.html"
+  },
+  {
+   "date": "2026-12-03",
+   "title": "【华泰资产配置】雾中行舟，静待潮转——2027年大类资产配置展望",
+   "author": "华泰证券固收研究",
+   "url": "https://mp.weixin.qq.com/s/UCAM_mjsrwDg1V_lP3Q-kQ",
+   "level": "detail",
+   "viewpoint": "多",
+   "themes": [
+    "2027大类资产配置",
+    "AI资本开支",
+    "全球流动性"
+   ],
+   "themes_norm": {
+    "main": "策略与配置",
+    "subs": [
+     "大类资产",
+     "AI基建"
+    ],
+    "cats": [
+     "策略与配置",
+     "AI 产业链",
+     "货币政策与流动性"
+    ]
+   },
+   "etf_sentiment": {
+    "518880": "多",
+    "513100": "多",
+    "511090": "中性"
+   },
+   "scores": {
+    "total": 4.55
+   },
+   "summary": "2027年低能见度下重视赔率：海外加息上半年结束、全球流动性或探底回升；A股稳中求进哑铃+主题，黄金转机渐现但弹性不宜高估，中债票息为主、3年内高等级信用",
+   "page": "research_20261203.html"
+  },
+  {
+   "date": "2026-12-03",
+   "title": "国产链走强",
+   "author": "郁见投资",
+   "url": "https://mp.weixin.qq.com/s/CwZEevwVtgQXfgIuNGLLoA",
+   "level": "detail",
+   "viewpoint": "多",
+   "themes": [
+    "行情复盘",
+    "国产算力",
+    "债市资金面"
+   ],
+   "themes_norm": {
+    "main": "策略与配置",
+    "subs": [
+     "市场情绪",
+     "算力与芯片"
+    ],
+    "cats": [
+     "策略与配置",
+     "AI 产业链",
+     "利率债"
+    ]
+   },
+   "etf_sentiment": {
+    "512480": "多",
+    "588000": "多",
+    "511090": "中性",
+    "512800": "中性"
+   },
+   "scores": {
+    "total": 4.4
+   },
+   "summary": "12月2日缩量上涨国产链大涨：DeepSeek开源昇腾+英伟达限供升级双催化，题材轮动延续、低位成长值得关注；债市资金面宽松10Y国债再创新低，中短端仍是配置重点",
+   "page": "research_20261203.html"
+  },
+  {
+   "date": "2026-12-03",
+   "title": "美国关税再梳理：现状、新301与\"1月10日\"节点",
+   "author": "一瑜中的",
+   "url": "https://mp.weixin.qq.com/s/_SoCvB-MT7DSGvfozN93Yw",
+   "level": "detail",
+   "viewpoint": "中性",
+   "themes": [
+    "中美关税",
+    "贸易政策"
+   ],
+   "themes_norm": {
+    "main": "宏观经济",
+    "subs": [
+     "海外宏观"
+    ],
+    "cats": [
+     "宏观经济"
+    ]
+   },
+   "etf_sentiment": {
+    "515790": "中性"
+   },
+   "scores": {
+    "total": 3.95
+   },
+   "summary": "当前对华关税率24.3%较IEEPA时期回落9pp，新301提案上限20%实质恢复原水平，2027年1月10日中美暂停豁免安排集中到期为最大节点风险，拟议方案预计2027Q1落地",
+   "page": "research_20261203.html"
+  },
+  {
+   "date": "2026-12-03",
+   "title": "2027：流动性困局下的新出路（国联民生宏观林彦）",
+   "author": "川阅全球宏观",
+   "url": "https://mp.weixin.qq.com/s/PDSMF1_BTk8VWnOtksB2DA",
+   "level": "detail",
+   "viewpoint": "中性",
+   "themes": [
+    "美元流动性",
+    "银行监管",
+    "AI融资"
+   ],
+   "themes_norm": {
+    "main": "货币政策与流动性",
+    "subs": [
+     "流动性",
+     "银行与非银"
+    ],
+    "cats": [
+     "货币政策与流动性",
+     "权益与行业",
+     "AI 产业链"
+    ]
+   },
+   "etf_sentiment": {
+    "513100": "中性"
+   },
+   "scores": {
+    "total": 3.8
+   },
+   "summary": "美元流动性困局的出路是银行监管松绑释放的表内空间承接科技债：理论容量3.65万亿美元但按现有配置结构仅覆盖2027年科技融资需求约三成，银行配置意愿是胜负手",
+   "page": "research_20261203.html"
+  },
+  {
+   "date": "2026-12-03",
+   "title": "【瞎扯】假如巴菲特生在大A",
+   "author": "吐槽吖",
+   "url": "https://mp.weixin.qq.com/s/bAxbEbC9fDTsqEhdoL0fMQ",
+   "level": "brief",
+   "viewpoint": "多",
+   "themes": [
+    "量化因子",
+    "红利低波"
+   ],
+   "themes_norm": {
+    "main": "权益与行业",
+    "subs": [
+     "红利与防御"
+    ],
+    "cats": [
+     "其他",
+     "权益与行业"
+    ]
+   },
+   "etf_sentiment": {
+    "512890": "多"
+   },
+   "scores": {
+    "total": 3.15
+   },
+   "summary": "巴菲特≈低波+大盘+价值+稳定+低beta+高质量六因子组合（Frazzini 2018），该组合2007-2019在大A年化21.6%，拙劣模仿不如老老实实红利低波",
+   "page": "research_20261203.html"
+  },
+  {
+   "date": "2026-12-03",
+   "title": "12月欧元还会大跌吗？",
+   "author": "早安汇市",
+   "url": "https://mp.weixin.qq.com/s/HO2q7sBr1QLRyEBC8eVmgg",
+   "level": "brief",
+   "viewpoint": "中性",
+   "themes": [
+    "外汇",
+    "欧元区"
+   ],
+   "themes_norm": {
+    "main": "商品与外汇",
+    "subs": [
+     "汇率与美元"
+    ],
+    "cats": [
+     "商品与外汇"
+    ]
+   },
+   "etf_sentiment": {},
+   "scores": {
+    "total": 2.85
+   },
+   "summary": "欧美利差/能源/基本面三座大山未消解，但期权情绪温和+CFTC净空已至低位+法国风险缓和，12月EURUSD或围绕1.09横盘震荡，策略逢低布局call spread",
+   "page": "research_20261203.html"
+  },
+  {
+   "date": "2026-12-03",
+   "title": "【中金固收·信用】中国短期融资券及中期票据信用分析周报20261202",
+   "author": "中金固定收益研究",
+   "url": "https://mp.weixin.qq.com/s/cMjdGTodVrKU532LDVtMgg",
+   "level": "brief",
+   "viewpoint": "中性",
+   "themes": [
+    "信用债"
+   ],
+   "themes_norm": {
+    "main": "信用债与转债",
+    "subs": [
+     "信用债"
+    ],
+    "cats": [
+     "信用债与转债"
+    ]
+   },
+   "etf_sentiment": {},
+   "scores": {
+    "total": 2.65
+   },
+   "summary": "本周短融中票发行1602.14亿环比减629亿，电力478.7亿居首；重庆长安3+下调至3、蒙东能源4+上调至3-",
+   "page": "research_20261203.html"
+  },
+  {
+   "date": "2026-12-03",
+   "title": "学习巴菲特的智慧，你也能过上富足人生",
+   "author": "泽平宏观展望",
+   "url": "https://mp.weixin.qq.com/s/qNv-Q3MJJ0VU8Qgd4IXosg",
+   "level": "archived",
+   "viewpoint": "中性",
+   "themes": [],
+   "themes_norm": {
+    "main": "其他",
+    "subs": [],
+    "cats": [
+     "其他"
+    ]
+   },
+   "etf_sentiment": {},
+   "scores": {
+    "total": 1.55
+   },
+   "summary": "巴菲特逝世纪念文，理念性内容无增量数据与交易含义",
+   "page": "research_20261203.html"
+  },
   {
    "date": "2026-12-02",
    "title": "美国AI调整：出清还是危机？",
