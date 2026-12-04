@@ -1,6 +1,292 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "articles": [
+  {
+   "date": "2026-12-04",
+   "title": "张瑜：藏锋破浪——华创证券年度策略会演讲实录",
+   "author": "一瑜中的",
+   "url": "https://mp.weixin.qq.com/s/jX427N8yNmaheC31ursovg",
+   "level": "detail",
+   "viewpoint": "中性",
+   "themes": [
+    "宏观经济",
+    "大类资产配置",
+    "A股策略"
+   ],
+   "themes_norm": {
+    "main": "宏观经济",
+    "subs": [
+     "增长与景气",
+     "大类资产"
+    ],
+    "cats": [
+     "宏观经济",
+     "策略与配置",
+     "权益与行业"
+    ]
+   },
+   "etf_sentiment": {
+    "510300": "空",
+    "518880": "多",
+    "512400": "空",
+    "512880": "多",
+    "511090": "中性"
+   },
+   "scores": {
+    "total": 4.6
+   },
+   "summary": "美日欧共振紧缩+居民存款搬家降速双重压制，未来半年A股胜率受限、2027Q2或现盈利拐点，低相关红利相对收益较强，铜下行风险大于上行",
+   "page": "research_20261204.html"
+  },
+  {
+   "date": "2026-12-04",
+   "title": "当前金价是否企稳",
+   "author": "固收亮话",
+   "url": "https://mp.weixin.qq.com/s/N4UCSZE8SizjHhX0RuK0AQ",
+   "level": "detail",
+   "viewpoint": "中性",
+   "themes": [
+    "黄金",
+    "大宗商品",
+    "美联储"
+   ],
+   "themes_norm": {
+    "main": "商品与外汇",
+    "subs": [
+     "黄金",
+     "工业金属"
+    ],
+    "cats": [
+     "商品与外汇",
+     "货币政策与流动性"
+    ]
+   },
+   "etf_sentiment": {
+    "518880": "中性"
+   },
+   "scores": {
+    "total": 4.3
+   },
+   "summary": "金价近期反弹以阶段修复为主，持续回升需实际利率下降与SPDR/期货买盘恢复双确认，央行购金提供支撑，建议保留基础仓位分批布局",
+   "page": "research_20261204.html"
+  },
+  {
+   "date": "2026-12-04",
+   "title": "深度 | 2027货币，或有降息",
+   "author": "郁言债市",
+   "url": "https://mp.weixin.qq.com/s/LBMj_LVIsYKBtsAQv8522g",
+   "level": "detail",
+   "viewpoint": "中性",
+   "themes": [
+    "利率债",
+    "货币政策"
+   ],
+   "themes_norm": {
+    "main": "利率债",
+    "subs": [
+     "国债与利率",
+     "央行操作"
+    ],
+    "cats": [
+     "利率债",
+     "货币政策与流动性"
+    ]
+   },
+   "etf_sentiment": {
+    "511090": "中性",
+    "511520": "中性"
+   },
+   "scores": {
+    "total": 4.1
+   },
+   "summary": "2027年宽松是主线但降息或需等待刺激：基准情形政策利率下调10bp、7-8月为窗口，降准一次50bp，DR001常态区间下移至1.18%-1.35%",
+   "page": "research_20261204.html"
+  },
+  {
+   "date": "2026-12-04",
+   "title": "中金·转债 | 亚马逊拟发可转债，AI算力一级市场活跃",
+   "author": "中金固定收益研究",
+   "url": "https://mp.weixin.qq.com/s/mT5bFiTPBoT0rih_GxMe_Q",
+   "level": "detail",
+   "viewpoint": "中性",
+   "themes": [
+    "AI算力",
+    "可转债",
+    "美股"
+   ],
+   "themes_norm": {
+    "main": "AI 产业链",
+    "subs": [
+     "算力与芯片",
+     "转债"
+    ],
+    "cats": [
+     "AI 产业链",
+     "信用债与转债",
+     "权益与行业"
+    ]
+   },
+   "etf_sentiment": {
+    "513100": "中性"
+   },
+   "scores": {
+    "total": 4.0
+   },
+   "summary": "亚马逊拟发130亿美元可转债（票息0.75%），2026年AI算力转债发行830亿美元占30.8%，CoreWeave近端资金承压、算力扩产对融资节奏高度敏感",
+   "page": "research_20261204.html"
+  },
+  {
+   "date": "2026-12-04",
+   "title": "经济工作前的调研信号",
+   "author": "川阅全球宏观",
+   "url": "https://mp.weixin.qq.com/s/xgT8RpIm8RSWjy2ZUxg56A",
+   "level": "detail",
+   "viewpoint": "多",
+   "themes": [
+    "宏观政策",
+    "AI产业链",
+    "基建"
+   ],
+   "themes_norm": {
+    "main": "宏观经济",
+    "subs": [
+     "增长与景气",
+     "产业链全景"
+    ],
+    "cats": [
+     "宏观经济",
+     "AI 产业链"
+    ]
+   },
+   "etf_sentiment": {
+    "510300": "多",
+    "512480": "多"
+   },
+   "scores": {
+    "total": 3.9
+   },
+   "summary": "11月高层调研14次覆盖15省创同期新高，内需与AI政策优先级显著上移，算力网或成明年财政倾斜与实物工作量核心方向",
+   "page": "research_20261204.html"
+  },
+  {
+   "date": "2026-12-04",
+   "title": "题材盛宴",
+   "author": "郁见投资",
+   "url": "https://mp.weixin.qq.com/s/UE8zKdN1-omdcBy4UeG1Kw",
+   "level": "detail",
+   "viewpoint": "中性",
+   "themes": [
+    "A股复盘",
+    "利率债"
+   ],
+   "themes_norm": {
+    "main": "权益与行业",
+    "subs": [
+     "A股",
+     "国债与利率"
+    ],
+    "cats": [
+     "权益与行业",
+     "利率债"
+    ]
+   },
+   "etf_sentiment": {
+    "510300": "中性",
+    "511090": "空"
+   },
+   "scores": {
+    "total": 3.7
+   },
+   "summary": "12/3缩量震荡第三日，反弹结构未破坏但存量资金主导；10年国债盘中创1.537%新低后遭券商卖出回升，债市分歧加大宜放慢追涨、分步降低久期",
+   "page": "research_20261204.html"
+  },
+  {
+   "date": "2026-12-04",
+   "title": "中金2027年度展望 | 传媒：AI重构内容范式，出海、并购与IP价值共振",
+   "author": "中金点睛",
+   "url": "https://mp.weixin.qq.com/s/c8PW1dRVhT4xjwHOhEz7gg",
+   "level": "brief",
+   "viewpoint": "中性",
+   "themes": [
+    "传媒",
+    "AI应用"
+   ],
+   "themes_norm": {
+    "main": "权益与行业",
+    "subs": [
+     "科技成长",
+     "AI应用"
+    ],
+    "cats": [
+     "权益与行业",
+     "AI 产业链"
+    ]
+   },
+   "etf_sentiment": {},
+   "scores": {
+    "total": 3.0
+   },
+   "summary": "AI内容从效率重构走向供给重构与体验重构，华流出海升级为工业能力出海，并购整合提速+IP价值放大；板块持仓历史低位，2027兼具风格再平衡与AI成长机遇",
+   "page": "research_20261204.html"
+  },
+  {
+   "date": "2026-12-04",
+   "title": "【瞎扯】美帝财爸可比我国央妈狠多了",
+   "author": "吐槽吖",
+   "url": "https://mp.weixin.qq.com/s/dH6y3mLGf_a-pOlWv48UWw",
+   "level": "brief",
+   "viewpoint": "中性",
+   "themes": [
+    "流动性",
+    "美债"
+   ],
+   "themes_norm": {
+    "main": "货币政策与流动性",
+    "subs": [
+     "流动性",
+     "美债与海外利率"
+    ],
+    "cats": [
+     "货币政策与流动性",
+     "利率债"
+    ]
+   },
+   "etf_sentiment": {},
+   "scores": {
+    "total": 2.8
+   },
+   "summary": "美国财政部60亿国债回购被758亿卖单淹没，SOFR持续高于IORB、ON RRP余额近零，美债流动性紧张显性化；对比国内央行净投放3000亿、DR001稳于1.25%附近",
+   "page": "research_20261204.html"
+  },
+  {
+   "date": "2026-12-04",
+   "title": "美元指数站上105点，逐渐印证我的\"自然利率平价理论\"",
+   "author": "丹湖渔翁",
+   "url": "https://mp.weixin.qq.com/s/gAyUQuo3UmSuKoTNAvtSNw",
+   "level": "brief",
+   "viewpoint": "中性",
+   "themes": [
+    "汇率",
+    "美元"
+   ],
+   "themes_norm": {
+    "main": "商品与外汇",
+    "subs": [
+     "汇率与美元"
+    ],
+    "cats": [
+     "商品与外汇"
+    ]
+   },
+   "etf_sentiment": {
+    "518880": "空"
+   },
+   "scores": {
+    "total": 2.8
+   },
+   "summary": "AI革命→美国中性利率上升→美元长期强势（或迈向110点），以美元计价的大宗商品与金价承压；日元对美元长期贬值压力未解",
+   "page": "research_20261204.html"
+  },
   {
    "date": "2026-12-03",
    "title": "DeepSeek V4.1 Flash模型在昇腾推理芯片上\"跑通了\"，利好国产算力链",
