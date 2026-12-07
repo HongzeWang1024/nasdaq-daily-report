@@ -1,6 +1,1123 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-07",
  "articles": [
+  {
+   "date": "2026-12-07",
+   "title": "权益 | 分歧时刻，题材先行",
+   "author": "郁见投资",
+   "url": "https://mp.weixin.qq.com/s/6-c6LdA7qSDMquGML81~Lg",
+   "level": "detail",
+   "viewpoint": "多",
+   "themes": [
+    "A股策略",
+    "题材轮动"
+   ],
+   "themes_norm": {
+    "main": "权益与行业",
+    "subs": [
+     "A股",
+     "轮动与择时"
+    ],
+    "cats": [
+     "权益与行业",
+     "策略与配置"
+    ]
+   },
+   "etf_sentiment": {
+    "588000": "多",
+    "512480": "多"
+   },
+   "scores": {
+    "total": 4.9
+   },
+   "summary": "反弹进入验证期、算力权重博弈难度抬升，资金轮动追逐深度回调低位题材（稀土/AI安全/民爆），把握大国供应链博弈与AI演进两条低位主线",
+   "page": "research_20261207.html"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "ETF | 宽基流入放缓",
+   "author": "郁见投资",
+   "url": "https://mp.weixin.qq.com/s/WLmBEeAhM5kdRTjkzQbSyQ",
+   "level": "detail",
+   "viewpoint": "中性",
+   "themes": [
+    "ETF资金流"
+   ],
+   "themes_norm": {
+    "main": "策略与配置",
+    "subs": [
+     "ETF与资金流"
+    ],
+    "cats": [
+     "策略与配置"
+    ]
+   },
+   "etf_sentiment": {
+    "515220": "多",
+    "512480": "中性"
+   },
+   "scores": {
+    "total": 4.6
+   },
+   "summary": "股票型ETF由净流入928.60亿转为净流出144.31亿，宽基呈「反弹流出、回落承接」逆向特征；行业资金逢高兑现半导体通信、逆势加煤炭",
+   "page": "research_20261207.html"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "近期可转债交易结构和持有结构有何亮点",
+   "author": "固记亮话",
+   "url": "https://mp.weixin.qq.com/s/uVYCkNtQ2Y2xbr1NP3nLAg",
+   "level": "detail",
+   "viewpoint": "多",
+   "themes": [
+    "可转债"
+   ],
+   "themes_norm": {
+    "main": "信用债与转债",
+    "subs": [
+     "转债"
+    ],
+    "cats": [
+     "信用债与转债"
+    ]
+   },
+   "etf_sentiment": {
+    "511380": "多"
+   },
+   "scores": {
+    "total": 4.25
+   },
+   "summary": "11月转债巨量换手、私募成核心增量，公募/年金/保险筹码出清近尾声且保险已率先回补，估值修复微观障碍正被扫清",
+   "page": "research_20261207.html"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "AI行业《2027年资本支出展望》摘要",
+   "author": "丹湖渔翁",
+   "url": "https://mp.weixin.qq.com/s/T4lxiaHzgPD0Z6ZBvKQ-PA",
+   "level": "detail",
+   "viewpoint": "多",
+   "themes": [
+    "AI资本开支",
+    "存储"
+   ],
+   "themes_norm": {
+    "main": "AI 产业链",
+    "subs": [
+     "AI基建",
+     "算力与芯片"
+    ],
+    "cats": [
+     "AI 产业链"
+    ]
+   },
+   "etf_sentiment": {
+    "512480": "多"
+   },
+   "scores": {
+    "total": 4.25
+   },
+   "summary": "2027年全球AI建设支出约2万亿美元、约束从芯片/电力转向资金（缺口约1.04万亿），存储是AI交易中定价最错的环节、上行空间最大",
+   "page": "research_20261207.html"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "【华泰固收|利率】再论年末行情",
+   "author": "华泰证券固收研究",
+   "url": "https://mp.weixin.qq.com/s/a1rCapX36PiMy7r-po2vFQ",
+   "level": "detail",
+   "viewpoint": "中性",
+   "themes": [
+    "债市年末行情"
+   ],
+   "themes_norm": {
+    "main": "利率债",
+    "subs": [
+     "债市策略"
+    ],
+    "cats": [
+     "利率债"
+    ]
+   },
+   "etf_sentiment": {
+    "511090": "中性"
+   },
+   "scores": {
+    "total": 4.25
+   },
+   "summary": "年末行情是「基金发动、保险托底、银行承接」的结构游戏，今年基金缺弹药、只剩国开-国债比价与中短端重定价的结构性机会",
+   "page": "research_20261207.html"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "深度｜2027债市，行稳致远",
+   "author": "郁言债市",
+   "url": "https://mp.weixin.qq.com/s/cb_aw02maZXmtIUDnpUWog",
+   "level": "detail",
+   "viewpoint": "多",
+   "themes": [
+    "2027债市展望"
+   ],
+   "themes_norm": {
+    "main": "利率债",
+    "subs": [
+     "债市策略"
+    ],
+    "cats": [
+     "利率债"
+    ]
+   },
+   "etf_sentiment": {
+    "511090": "中性"
+   },
+   "scores": {
+    "total": 4.1
+   },
+   "summary": "2027年10Y中枢缓慢下移（1.45%-1.70%）、降息10bp+降准50bp为基准，全年W型、一三季度做债，警惕一致预期反向兑现",
+   "page": "research_20261207.html"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "【中金固收】结构性再通胀如何影响工企利润和投资格局？",
+   "author": "中金固定收益研究",
+   "url": "https://mp.weixin.qq.com/s/FmL4K7DRNwU5qlddKZKT0w",
+   "level": "detail",
+   "viewpoint": "多",
+   "themes": [
+    "工企利润",
+    "2027债市展望"
+   ],
+   "themes_norm": {
+    "main": "利率债",
+    "subs": [
+     "债市策略"
+    ],
+    "cats": [
+     "其他",
+     "利率债"
+    ]
+   },
+   "etf_sentiment": {
+    "511090": "多"
+   },
+   "scores": {
+    "total": 4.1
+   },
+   "summary": "工企利润K型分化将收敛，推演2027货币宽松加码、债牛趋陡并压缩30Y-10Y利差，增配30年国债",
+   "page": "research_20261207.html"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "【华泰固收|年度展望】信用重估与分化之年——2027年信用债展望",
+   "author": "华泰证券固收研究",
+   "url": "https://mp.weixin.qq.com/s/6HfypW3GYlszm8M6ELdi6A",
+   "level": "detail",
+   "viewpoint": "多",
+   "themes": [
+    "2027信用债展望"
+   ],
+   "themes_norm": {
+    "main": "信用债与转债",
+    "subs": [
+     "信用债"
+    ],
+    "cats": [
+     "信用债与转债"
+    ]
+   },
+   "etf_sentiment": {},
+   "scores": {
+    "total": 4.1
+   },
+   "summary": "化债收尾后2027年进入信用重估期：利差中枢上移、分化加剧，票息与品种选择优先、下沉不可取",
+   "page": "research_20261207.html"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "就业或重回美联储决策视野——美国11月非农数据点评",
+   "author": "一瑜中的",
+   "url": "https://mp.weixin.qq.com/s/OHk~2~J9d92--l78EaGV6g",
+   "level": "detail",
+   "viewpoint": "中性",
+   "themes": [
+    "美国非农",
+    "美联储加息"
+   ],
+   "themes_norm": {
+    "main": "货币政策与流动性",
+    "subs": [
+     "美联储"
+    ],
+    "cats": [
+     "货币政策与流动性"
+    ]
+   },
+   "etf_sentiment": {
+    "518880": "多",
+    "513100": "中性"
+   },
+   "scores": {
+    "total": 4.1
+   },
+   "summary": "11月非农-0.6万远低预期但主因统计扰动（回复率57.3%历史低位），就业或重回美联储决策视野、降低明年激进加息必要性",
+   "page": "research_20261207.html"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "非农转负，黄金深V：要开始交易衰退了吗？",
+   "author": "虎投虎脑Tips",
+   "url": "https://mp.weixin.qq.com/s/evCl2n1-peCdEDUOW3P4kg",
+   "level": "detail",
+   "viewpoint": "多",
+   "themes": [
+    "美国非农",
+    "黄金"
+   ],
+   "themes_norm": {
+    "main": "货币政策与流动性",
+    "subs": [
+     "美联储",
+     "黄金"
+    ],
+    "cats": [
+     "货币政策与流动性",
+     "商品与外汇"
+    ]
+   },
+   "etf_sentiment": {
+    "518880": "多",
+    "513100": "空"
+   },
+   "scores": {
+    "total": 4.1
+   },
+   "summary": "非农转负+分配失衡下黄金定价逻辑重塑、美债定价政策转向、AI科技股开始被要求证明商业回报",
+   "page": "research_20261207.html"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "\"圣诞行情\"今年会如何演绎？",
+   "author": "川阅全球宏观",
+   "url": "https://mp.weixin.qq.com/s/Jara5dxOWakIJ9~7EMlC1Q",
+   "level": "detail",
+   "viewpoint": "中性",
+   "themes": [
+    "美股季节性"
+   ],
+   "themes_norm": {
+    "main": "权益与行业",
+    "subs": [
+     "美股"
+    ],
+    "cats": [
+     "权益与行业"
+    ]
+   },
+   "etf_sentiment": {
+    "513100": "空"
+   },
+   "scores": {
+    "total": 4.1
+   },
+   "summary": "复盘百年总统周期数据：中选年12月普遍「左肥尾」、成长股逆风，今年圣诞行情将是结构分化而非普涨",
+   "page": "research_20261207.html"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "债市 | 脆弱性仍存",
+   "author": "郁言债市",
+   "url": "https://mp.weixin.qq.com/s/mL9uNEDXLqAO1EUUybkM2A",
+   "level": "detail",
+   "viewpoint": "中性",
+   "themes": [
+    "债市脆弱性"
+   ],
+   "themes_norm": {
+    "main": "利率债",
+    "subs": [
+     "债市策略"
+    ],
+    "cats": [
+     "利率债"
+    ]
+   },
+   "etf_sentiment": {
+    "511090": "中性"
+   },
+   "scores": {
+    "total": 4.1
+   },
+   "summary": "债市四大脆弱性（负债端、大行行为、央行态度、信用风险）未解，超级会议周前久期博弈难度陡增、息差是更确定的机会",
+   "page": "research_20261207.html"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "11月全球投资十大主线",
+   "author": "一瑜中的",
+   "url": "https://mp.weixin.qq.com/s/XAUm41XwKYQkHzbVJzFvgA",
+   "level": "detail",
+   "viewpoint": "中性",
+   "themes": [
+    "全球资产月度复盘"
+   ],
+   "themes_norm": {
+    "main": "策略与配置",
+    "subs": [
+     "市场情绪"
+    ],
+    "cats": [
+     "策略与配置"
+    ]
+   },
+   "etf_sentiment": {
+    "518880": "中性"
+   },
+   "scores": {
+    "total": 3.95
+   },
+   "summary": "11月全球主线：AI信用与回报担忧取代利率成为首要尾部风险，加息向主要发达经济体扩散、美元走强油价大跌",
+   "page": "research_20261207.html"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "听证会后：算力管制的三重演绎",
+   "author": "川阅全球宏观",
+   "url": "https://mp.weixin.qq.com/s/9RVPQU7r8Z-SK0O7y~4h-A",
+   "level": "detail",
+   "viewpoint": "中性",
+   "themes": [
+    "算力出口管制"
+   ],
+   "themes_norm": {
+    "main": "AI 产业链",
+    "subs": [
+     "算力与芯片"
+    ],
+    "cats": [
+     "AI 产业链"
+    ]
+   },
+   "etf_sentiment": {
+    "512480": "多"
+   },
+   "scores": {
+    "total": 3.9
+   },
+   "summary": "国会借听证夺取算力管制话语权，管制走向立法化长期化扩围化，算力链从同涨同跌转向按信用资质分化定价",
+   "page": "research_20261207.html"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "如何理解10年国债收益率创出历史新低？",
+   "author": "丹湖渔翁",
+   "url": "https://mp.weixin.qq.com/s/NvpAbtmcpOycU_f2NrOT5A",
+   "level": "detail",
+   "viewpoint": "多",
+   "themes": [
+    "利率",
+    "自然利率"
+   ],
+   "themes_norm": {
+    "main": "利率债",
+    "subs": [
+     "国债与利率"
+    ],
+    "cats": [
+     "利率债"
+    ]
+   },
+   "etf_sentiment": {
+    "511090": "多"
+   },
+   "scores": {
+    "total": 3.9
+   },
+   "summary": "用自然利率框架解释10Y国债创历史新低（TFP低增速→自然利率下行），判断名义利率长期将走向0",
+   "page": "research_20261207.html"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "AI 分歧与加息降温 | 建投宏观 · 周君芝团队",
+   "author": "CSC研究 宏观团队",
+   "url": "https://mp.weixin.qq.com/s/zlcTzz7s~SUctph4mT72cw",
+   "level": "detail",
+   "viewpoint": "多",
+   "themes": [
+    "全球大类资产",
+    "AI产业"
+   ],
+   "themes_norm": {
+    "main": "策略与配置",
+    "subs": [
+     "大类资产",
+     "产业链全景"
+    ],
+    "cats": [
+     "策略与配置",
+     "AI 产业链"
+    ]
+   },
+   "etf_sentiment": {
+    "518880": "多",
+    "512480": "多",
+    "513100": "中性"
+   },
+   "scores": {
+    "total": 3.8
+   },
+   "summary": "全球大类资产周报：加息预期降温+AI商业化分歧主导，美股脆弱、中国国产算力链相对占优",
+   "page": "research_20261207.html"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "比特币危险了！量子革命颠覆计算、安全、通信",
+   "author": "泽平宏观展望",
+   "url": "https://mp.weixin.qq.com/s/MGuv39HvN7~4zy3ONa8hZQ",
+   "level": "detail",
+   "viewpoint": "中性",
+   "themes": [
+    "量子科技",
+    "加密货币风险"
+   ],
+   "themes_norm": {
+    "main": "权益与行业",
+    "subs": [
+     "科技成长",
+     "汇率与美元"
+    ],
+    "cats": [
+     "权益与行业",
+     "商品与外汇"
+    ]
+   },
+   "etf_sentiment": {},
+   "scores": {
+    "total": 3.8
+   },
+   "summary": "量子算法突破引爆比特币「Q-Day」抛售（720万枚公钥暴露），同时量子科技列为「十五五」未来产业之首、十年内有望成千亿级市场",
+   "page": "research_20261207.html"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "流动性 | 跨年流动性或可更乐观一些",
+   "author": "覃汉研究笔记",
+   "url": "https://mp.weixin.qq.com/s/lkSMYk-NdhNUJg0FLzjQGg",
+   "level": "brief",
+   "viewpoint": "多",
+   "themes": [
+    "跨年流动性"
+   ],
+   "themes_norm": {
+    "main": "货币政策与流动性",
+    "subs": [
+     "流动性"
+    ],
+    "cats": [
+     "货币政策与流动性"
+    ]
+   },
+   "etf_sentiment": {
+    "511090": "中性"
+   },
+   "scores": {
+    "total": 3.55
+   },
+   "summary": "以「3M买断式逆回购最能反映央行短期意图」为框架，12月净投放3000亿创新高预示跨年资金面无忧",
+   "page": "research_20261207.html"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "化债以来，城投非标融资如何变化？",
+   "author": "固收荷语",
+   "url": "https://mp.weixin.qq.com/s/AuZTz2qE38GyhjDPOhxC-g",
+   "level": "brief",
+   "viewpoint": "中性",
+   "themes": [
+    "城投非标",
+    "信用债"
+   ],
+   "themes_norm": {
+    "main": "信用债与转债",
+    "subs": [
+     "城投与化债",
+     "信用债"
+    ],
+    "cats": [
+     "信用债与转债"
+    ]
+   },
+   "etf_sentiment": {},
+   "scores": {
+    "total": 3.5
+   },
+   "summary": "独家非标统计显示化债压降成效分化：多数省份压降、浙江福建大增，信用债策略仍以防守等待为主",
+   "page": "research_20261207.html"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "利好兑现后，债市怎么走？",
+   "author": "固收荷语",
+   "url": "https://mp.weixin.qq.com/s/AuYZnimsSOgETcnCaupm4g",
+   "level": "brief",
+   "viewpoint": "多",
+   "themes": [
+    "债市周度",
+    "机构行为"
+   ],
+   "themes_norm": {
+    "main": "利率债",
+    "subs": [
+     "债市策略",
+     "ETF与资金流"
+    ],
+    "cats": [
+     "利率债",
+     "策略与配置"
+    ]
+   },
+   "etf_sentiment": {
+    "511090": "多"
+   },
+   "scores": {
+    "total": 3.5
+   },
+   "summary": "利好兑现后银行巨额止盈、筹码向非银转移，债市转震荡偏强，主线切换为超长债与政金债相对价值修复（与《再论年末行情》同题降级）",
+   "page": "research_20261207.html"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "海外 | 弱非农与FOMC前瞻",
+   "author": "郁言债市",
+   "url": "https://mp.weixin.qq.com/s/4WXhvamDCucJEiyns7lE1w",
+   "level": "brief",
+   "viewpoint": "中性",
+   "themes": [
+    "美国就业",
+    "FOMC前瞻"
+   ],
+   "themes_norm": {
+    "main": "货币政策与流动性",
+    "subs": [
+     "美联储"
+    ],
+    "cats": [
+     "货币政策与流动性"
+    ]
+   },
+   "etf_sentiment": {
+    "518880": "中性"
+   },
+   "scores": {
+    "total": 3.5
+   },
+   "summary": "弱非农是移民扰动下的噪音而非趋势恶化，12月FOMC加25bp无悬念、看点在2027路径指引（与张瑜非农点评同题降级，FOMC信息进催化日历）",
+   "page": "research_20261207.html"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "如何看待跨年一致预期下的抢跑交易",
+   "author": "覃汉研究笔记",
+   "url": "https://mp.weixin.qq.com/s/Qw7m7P8XEjBdQt0KQddFaQ",
+   "level": "brief",
+   "viewpoint": "多",
+   "themes": [
+    "债市跨年行情"
+   ],
+   "themes_norm": {
+    "main": "利率债",
+    "subs": [
+     "债市策略"
+    ],
+    "cats": [
+     "利率债"
+    ]
+   },
+   "etf_sentiment": {
+    "511090": "多"
+   },
+   "scores": {
+    "total": 3.45
+   },
+   "summary": "债市跨年行情下半场或已提前抢跑启动（10Y创新低而超长端未跟进），短线仍有博弈空间但须防行情提前结束",
+   "page": "research_20261207.html"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "美国经济：\"K\"型到\"C\"型的再确认",
+   "author": "川阅全球宏观",
+   "url": "https://mp.weixin.qq.com/s/lVREKusQkH8D1Ty4OBI16A",
+   "level": "brief",
+   "viewpoint": "中性",
+   "themes": [
+    "美国经济",
+    "AI资本开支"
+   ],
+   "themes_norm": {
+    "main": "宏观经济",
+    "subs": [
+     "增长与景气",
+     "AI基建"
+    ],
+    "cats": [
+     "宏观经济",
+     "AI 产业链"
+    ]
+   },
+   "etf_sentiment": {},
+   "scores": {
+    "total": 3.4
+   },
+   "summary": "Q3大概率为本轮AI投资增速阶段性高点，剔除进口后AI对美国本土拉动仅0.6pct，经济正从K型分化向C型收敛",
+   "page": "research_20261207.html"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "【中金固收·利率】多重因素推动资金面转松，债券抢配行情启动",
+   "author": "中金固定收益研究",
+   "url": "https://mp.weixin.qq.com/s/RQeZBaoSf9rCHr54PoGu-g",
+   "level": "brief",
+   "viewpoint": "多",
+   "themes": [
+    "资金面",
+    "债市"
+   ],
+   "themes_norm": {
+    "main": "货币政策与流动性",
+    "subs": [
+     "资金面",
+     "债市策略"
+    ],
+    "cats": [
+     "货币政策与流动性",
+     "利率债"
+    ]
+   },
+   "etf_sentiment": {
+    "511090": "多"
+   },
+   "scores": {
+    "total": 3.4
+   },
+   "summary": "央行多维宽松+年末财政投放与净结汇共振，年底资金面转松有望催生债市抢配、曲线陡峭化下行（与年末行情主题同题降级）",
+   "page": "research_20261207.html"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "当前债市进攻还是防守",
+   "author": "固收亮话",
+   "url": "https://mp.weixin.qq.com/s/zkiM15esihswbYOAOxZOtA",
+   "level": "brief",
+   "viewpoint": "多",
+   "themes": [
+    "债市择券"
+   ],
+   "themes_norm": {
+    "main": "利率债",
+    "subs": [
+     "债市策略"
+    ],
+    "cats": [
+     "利率债"
+    ]
+   },
+   "etf_sentiment": {
+    "511090": "多"
+   },
+   "scores": {
+    "total": 3.4
+   },
+   "summary": "债市无大幅调整基础，均衡配置短中长三段、久期中性偏高，重点做30Y相对价值与期货做多替代（与《再论年末行情》同题降级）",
+   "page": "research_20261207.html"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "机构观点：稳市政策后关注增量资金接力",
+   "author": "固收荷语",
+   "url": "https://mp.weixin.qq.com/s/5odPktgAXNoLdc_RFBIRnw",
+   "level": "brief",
+   "viewpoint": "中性",
+   "themes": [
+    "债市",
+    "A股机构观点"
+   ],
+   "themes_norm": {
+    "main": "利率债",
+    "subs": [
+     "债市策略",
+     "A股"
+    ],
+    "cats": [
+     "利率债",
+     "权益与行业"
+    ]
+   },
+   "etf_sentiment": {
+    "510500": "中性",
+    "512100": "中性",
+    "510880": "多",
+    "518880": "中性"
+   },
+   "scores": {
+    "total": 3.35
+   },
+   "summary": "39家买方调查：债市宽幅震荡、A股中性偏多待增量资金验证、黄金短期中性偏空中期偏多（汇总类观点数据进情绪矩阵）",
+   "page": "research_20261207.html"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "今天股市、债市、黄金及后续交易要点",
+   "author": "虎投虎脑Tips",
+   "url": "https://mp.weixin.qq.com/s/wAVTRZicIjwxi2wUVgHuHA",
+   "level": "brief",
+   "viewpoint": "多",
+   "themes": [
+    "债市日内复盘",
+    "政策博弈"
+   ],
+   "themes_norm": {
+    "main": "利率债",
+    "subs": [
+     "债市策略",
+     "海外宏观"
+    ],
+    "cats": [
+     "利率债",
+     "宏观经济"
+    ]
+   },
+   "etf_sentiment": {
+    "511090": "多"
+   },
+   "scores": {
+    "total": 3.35
+   },
+   "summary": "交易盘视角复盘当日股债金：债市看多头抱团瓦解时点，下周倾向回调、主线切换至中央经济工作会议",
+   "page": "research_20261207.html"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "物价或有所回落——11月经济数据前瞻",
+   "author": "一瑜中的",
+   "url": "https://mp.weixin.qq.com/s/nzwh9mPQnq3DdErSDg_Oig",
+   "level": "brief",
+   "viewpoint": "中性",
+   "themes": [
+    "11月经济数据前瞻"
+   ],
+   "themes_norm": {
+    "main": "宏观经济",
+    "subs": [
+     "增长与景气"
+    ],
+    "cats": [
+     "宏观经济"
+    ]
+   },
+   "etf_sentiment": {},
+   "scores": {
+    "total": 3.35
+   },
+   "summary": "11月前瞻：大宗下跌带动物价明显回落（PPI 4.9%/CPI 0.5%），出口/AI链强、内需弱的格局延续",
+   "page": "research_20261207.html"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "债市阶段性利好打满后迎来超级事件周",
+   "author": "虎投虎脑Tips",
+   "url": "https://mp.weixin.qq.com/s/oMTMsPykCKdmwBemOBD~Dg",
+   "level": "brief",
+   "viewpoint": "中性",
+   "themes": [
+    "债市周度",
+    "超级事件周"
+   ],
+   "themes_norm": {
+    "main": "利率债",
+    "subs": [
+     "债市策略"
+    ],
+    "cats": [
+     "利率债",
+     "其他"
+    ]
+   },
+   "etf_sentiment": {
+    "511090": "中性",
+    "518880": "多",
+    "512480": "多"
+   },
+   "scores": {
+    "total": 3.3
+   },
+   "summary": "利好一次性定价完、追高胜率下降，超级事件周（政治局会议+中央经济工作会议+美联储议息+美国CPI）以日内震荡参与为主",
+   "page": "research_20261207.html"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "OpenAI的ARR低于预期，是市场份额被Ant和谷歌抢走导致的",
+   "author": "丹湖渔翁",
+   "url": "https://mp.weixin.qq.com/s/j30XC3ol9L4SssQN8IgiQQ",
+   "level": "brief",
+   "viewpoint": "中性",
+   "themes": [
+    "AI格局",
+    "AI信用风险"
+   ],
+   "themes_norm": {
+    "main": "AI 产业链",
+    "subs": [
+     "算力与芯片",
+     "信用债"
+    ],
+    "cats": [
+     "AI 产业链",
+     "信用债与转债"
+    ]
+   },
+   "etf_sentiment": {},
+   "scores": {
+    "total": 3.25
+   },
+   "summary": "OpenAI收入停滞是份额竞争而非需求见顶，但3000亿美元级AI云合同正把甲骨文信用风险推向历史新高（与《AI资本支出展望》同题降级）",
+   "page": "research_20261207.html"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "止跌后，我们匹配哪一年？",
+   "author": "中金固定收益研究",
+   "url": "https://mp.weixin.qq.com/s/sQhIiDLTUZlAsMDtYZ492g",
+   "level": "brief",
+   "viewpoint": "多",
+   "themes": [
+    "转债择时"
+   ],
+   "themes_norm": {
+    "main": "策略与配置",
+    "subs": [
+     "轮动与择时"
+    ],
+    "cats": [
+     "策略与配置"
+    ]
+   },
+   "etf_sentiment": {
+    "511380": "多"
+   },
+   "scores": {
+    "total": 3.2
+   },
+   "summary": "平价低于70元占比达40%意味着转债估值压缩基本走完，11月19日附近是中期低位，低价+动量策略仍是稳健选择",
+   "page": "research_20261207.html"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "新冷战阴影随着民主党归来",
+   "author": "DeepVan的逃生地牢",
+   "url": "https://mp.weixin.qq.com/s/eSQsEnnetX8Egmx9xosU~Q",
+   "level": "brief",
+   "viewpoint": "多",
+   "themes": [
+    "中美关系",
+    "半导体脱钩"
+   ],
+   "themes_norm": {
+    "main": "宏观经济",
+    "subs": [
+     "海外宏观",
+     "算力与芯片"
+    ],
+    "cats": [
+     "宏观经济",
+     "AI 产业链"
+    ]
+   },
+   "etf_sentiment": {
+    "512480": "多"
+   },
+   "scores": {
+    "total": 3.2
+   },
+   "summary": "民主党归来重启新冷战、算力脱钩利好国产半导体替代，但只能当交易题材做、不可当资产配置做",
+   "page": "research_20261207.html"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "未来房价还会不会涨？",
+   "author": "泽平宏观展望",
+   "url": "https://mp.weixin.qq.com/s/mBtPbpatE8_dZwdWYaZrCQ",
+   "level": "brief",
+   "viewpoint": "中性",
+   "themes": [
+    "房地产",
+    "人口"
+   ],
+   "themes_norm": {
+    "main": "宏观经济",
+    "subs": [
+     "地产与楼市",
+     "就业与人口"
+    ],
+    "cats": [
+     "宏观经济"
+    ]
+   },
+   "etf_sentiment": {},
+   "scores": {
+    "total": 3.1
+   },
+   "summary": "人口基本盘逆转决定普涨结束，房价进入二八分化，机会在人口流入的「硅谷之城」核心区",
+   "page": "research_20261207.html"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "美债：如何看待面向明年的加息预期？",
+   "author": "早安汇市",
+   "url": "https://mp.weixin.qq.com/s/5JWVnNf3oZVdsfVU7qfedw",
+   "level": "brief",
+   "viewpoint": "多",
+   "themes": [
+    "美债",
+    "美联储加息"
+   ],
+   "themes_norm": {
+    "main": "利率债",
+    "subs": [
+     "美债与海外利率",
+     "美联储"
+    ],
+    "cats": [
+     "利率债",
+     "货币政策与流动性"
+    ]
+   },
+   "etf_sentiment": {},
+   "scores": {
+    "total": 3.0
+   },
+   "summary": "市场自发「加息」100bp而美联储实际仅加25bp，明年初1-2次加息后或进入观望期，抢跑过度有收敛风险",
+   "page": "research_20261207.html"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "【瞎扯】你以为比特币是天灾，其实它是人祸",
+   "author": "吐槽吖",
+   "url": "https://mp.weixin.qq.com/s/kiA5Ng7oSvpO-7MI5eIkeQ",
+   "level": "brief",
+   "viewpoint": "空",
+   "themes": [
+    "加密货币风险"
+   ],
+   "themes_norm": {
+    "main": "商品与外汇",
+    "subs": [
+     "汇率与美元"
+    ],
+    "cats": [
+     "商品与外汇"
+    ]
+   },
+   "etf_sentiment": {},
+   "scores": {
+    "total": 3.0
+   },
+   "summary": "量子算法论文只是导火索，比特币暴跌本质是恐慌情绪叠加流动性收紧的人祸（与《量子革命》同题降级）",
+   "page": "research_20261207.html"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "AI科技与未来产业展望报告2027",
+   "author": "泽平宏观展望",
+   "url": "https://mp.weixin.qq.com/s/t1bOUNoXIaQ1jTa2rr24dA",
+   "level": "brief",
+   "viewpoint": "多",
+   "themes": [
+    "AI产业展望",
+    "国产替代"
+   ],
+   "themes_norm": {
+    "main": "AI 产业链",
+    "subs": [
+     "算力与芯片"
+    ],
+    "cats": [
+     "AI 产业链"
+    ]
+   },
+   "etf_sentiment": {
+    "512480": "多"
+   },
+   "scores": {
+    "total": 2.8
+   },
+   "summary": "2027年AI进入「系统竞争期」、竞争关键从模型参数转向效率与交付，国产算力存储替代进入生死窗口（与《AI资本支出展望》主题重叠降级）",
+   "page": "research_20261207.html"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "任泽平：在安静的耶鲁，思考世界的未来",
+   "author": "泽平宏观展望",
+   "url": "https://mp.weixin.qq.com/s/0n1yxL3e9kbjkcc8Hx6k_g",
+   "level": "archived",
+   "viewpoint": "中性",
+   "themes": [],
+   "themes_norm": {
+    "main": "其他",
+    "subs": [],
+    "cats": [
+     "其他"
+    ]
+   },
+   "etf_sentiment": {},
+   "scores": {
+    "total": 1.6
+   },
+   "summary": "任泽平耶鲁访学随笔：从黄仁勋事件与中期选举看美国政治极化对中国外部环境的影响",
+   "page": "research_20261207.html"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "会议预告 | 2026人形机器人投融资研讨会——共促具身智能产业良性发展",
+   "author": "中金点睛",
+   "url": "https://mp.weixin.qq.com/s/nmpuAu3hcoxGY7Nyjmeoyw",
+   "level": "archived",
+   "viewpoint": "中性",
+   "themes": [],
+   "themes_norm": {
+    "main": "其他",
+    "subs": [],
+    "cats": [
+     "其他"
+    ]
+   },
+   "etf_sentiment": {},
+   "scores": {
+    "total": 1.15
+   },
+   "summary": "中金系12月22日闭门举办第三届人形机器人投融资研讨会的活动预告",
+   "page": "research_20261207.html"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "邀请函｜2027年度策略会等你来！",
+   "author": "郁言债市",
+   "url": "https://mp.weixin.qq.com/s/w5lciRPCICO6yEFUrW5aLQ",
+   "level": "archived",
+   "viewpoint": "中性",
+   "themes": [],
+   "themes_norm": {
+    "main": "其他",
+    "subs": [],
+    "cats": [
+     "其他"
+    ]
+   },
+   "etf_sentiment": {},
+   "scores": {
+    "total": 1.15
+   },
+   "summary": "兴业证券2027年度投资策略会12月8日在上海举办的活动邀请函",
+   "page": "research_20261207.html"
+  },
   {
    "date": "2026-12-04",
    "title": "张瑜：藏锋破浪——华创证券年度策略会演讲实录",
