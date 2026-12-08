@@ -1,6 +1,268 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "articles": [
+  {
+   "date": "2026-12-08",
+   "title": "【中金固收】政策基调再度强化，货币政策宽松及债牛可期——政治局会议点评",
+   "author": "中金固定收益研究",
+   "url": "https://mp.weixin.qq.com/s/7eTkM9kde0hycbrsB84BLQ",
+   "level": "detail",
+   "viewpoint": "多",
+   "themes": [
+    "利率债",
+    "政治局会议",
+    "货币政策"
+   ],
+   "themes_norm": {
+    "main": "利率债",
+    "subs": [
+     "国债与利率",
+     "央行操作"
+    ],
+    "cats": [
+     "利率债",
+     "其他",
+     "货币政策与流动性"
+    ]
+   },
+   "etf_sentiment": {
+    "511090": "多"
+   },
+   "scores": {
+    "total": 4.45
+   },
+   "summary": "政治局会议定调积极但重结构优化，预计明年可能全面降准降息，看好12月至明年一季度债牛，30年国债利差有望压缩",
+   "page": "research_20261208.html"
+  },
+  {
+   "date": "2026-12-08",
+   "title": "航班出行继续走弱——每周经济观察第99期",
+   "author": "一瑜中的",
+   "url": "https://mp.weixin.qq.com/s/66zKWr1oj_TLJV5EH1vM0Q",
+   "level": "detail",
+   "viewpoint": "中性",
+   "themes": [
+    "宏观经济",
+    "高频数据",
+    "AI产业链",
+    "股债性价比"
+   ],
+   "themes_norm": {
+    "main": "宏观经济",
+    "subs": [
+     "增长与景气",
+     "产业链全景"
+    ],
+    "cats": [
+     "宏观经济",
+     "AI 产业链",
+     "策略与配置"
+    ]
+   },
+   "etf_sentiment": {
+    "511090": "中性",
+    "510300": "中性",
+    "518880": "中性"
+   },
+   "scores": {
+    "total": 3.95
+   },
+   "summary": "股债天平回到中立以下（夏普比差十年10.5%分位），股票相对债券性价比占优阶段基本结束；AI景气边际走弱（Token调用量-4.2%、OpenAI营收不及预期）、内需高频走弱",
+   "page": "research_20261208.html"
+  },
+  {
+   "date": "2026-12-08",
+   "title": "行业首选：科技硬件、消费电子、家电与食品饮料等（2026年12月）",
+   "author": "Kevin策略研究",
+   "url": "https://mp.weixin.qq.com/s/GAH1A1VxkosD0VZmHdEIcQ",
+   "level": "detail",
+   "viewpoint": "中性",
+   "themes": [
+    "行业配置",
+    "政策稳市",
+    "AI产业链",
+    "港股"
+   ],
+   "themes_norm": {
+    "main": "策略与配置",
+    "subs": [
+     "组合与选股",
+     "海外宏观"
+    ],
+    "cats": [
+     "策略与配置",
+     "宏观经济",
+     "AI 产业链",
+     "权益与行业"
+    ]
+   },
+   "etf_sentiment": {
+    "510300": "空",
+    "512480": "多",
+    "512690": "多",
+    "512800": "多",
+    "513100": "中性"
+   },
+   "scores": {
+    "total": 3.9
+   },
+   "summary": "稳市≠反转，当前类似2023下半年至2024年初；12月配置收缩战线，优先高分红高回购及受益油价/存储降价板块，行业首选科技硬件/食品饮料/家电/消费电子/创新药/交运/电力",
+   "page": "research_20261208.html"
+  },
+  {
+   "date": "2026-12-08",
+   "title": "政治局会议五大关注点",
+   "author": "覃汉研究笔记",
+   "url": "https://mp.weixin.qq.com/s/5HiTrP4pRDCexQJ1Dq6Y7A",
+   "level": "detail",
+   "viewpoint": "多",
+   "themes": [
+    "政治局会议",
+    "利率债",
+    "权益策略"
+   ],
+   "themes_norm": {
+    "main": "利率债",
+    "subs": [
+     "国债与利率",
+     "大类资产"
+    ],
+    "cats": [
+     "其他",
+     "利率债",
+     "策略与配置"
+    ]
+   },
+   "etf_sentiment": {
+    "511090": "多",
+    "512800": "多",
+    "512480": "多"
+   },
+   "scores": {
+    "total": 3.9
+   },
+   "summary": "2027年经济工作核心在改革、稳定是前提；权益或呈红利与科技哑铃型分化；本次会议或成债市跨年行情下半场加速启动催化，但跨年窗口警惕抢跑止盈",
+   "page": "research_20261208.html"
+  },
+  {
+   "date": "2026-12-08",
+   "title": "政策不再上强度，利率债下行的制约只剩唯一了。",
+   "author": "虎投虎脑Tips",
+   "url": "https://mp.weixin.qq.com/s/rUy1kkwxn2jrpoA51WIoiA",
+   "level": "brief",
+   "viewpoint": "多",
+   "themes": [
+    "政治局会议",
+    "利率债"
+   ],
+   "themes_norm": {
+    "main": "利率债",
+    "subs": [
+     "国债与利率"
+    ],
+    "cats": [
+     "其他",
+     "利率债"
+    ]
+   },
+   "etf_sentiment": {
+    "511090": "多"
+   },
+   "scores": {
+    "total": 3.9
+   },
+   "summary": "与《政策基调再度强化，货币政策宽松及债牛可期》同题：政策删除逆周期/跨周期强度措辞、加码预期落空，超长债利差重新具备压缩空间，信用风险暴露为唯一利空扰动",
+   "page": "research_20261208.html"
+  },
+  {
+   "date": "2026-12-08",
+   "title": "定调2027！政治局会议的几个新提法",
+   "author": "泽平宏观展望",
+   "url": "https://mp.weixin.qq.com/s/Au8A_GD4jS7SRNmB2TrZUw",
+   "level": "brief",
+   "viewpoint": "中性",
+   "themes": [
+    "政治局会议",
+    "财政政策",
+    "AI产业链",
+    "房地产"
+   ],
+   "themes_norm": {
+    "main": "宏观经济",
+    "subs": [
+     "财政政策",
+     "产业链全景"
+    ],
+    "cats": [
+     "其他",
+     "宏观经济",
+     "AI 产业链"
+    ]
+   },
+   "etf_sentiment": {
+    "510300": "中性",
+    "512480": "多"
+   },
+   "scores": {
+    "total": 3.55
+   },
+   "summary": "与《政策基调再度强化》同题：八大积极信号——预计2027狭义赤字率4.0%-4.2%、广义8%左右，出口回落时可能降准降息，AI科技、服务消费、基建（六张网28万亿）为主线",
+   "page": "research_20261208.html"
+  },
+  {
+   "date": "2026-12-08",
+   "title": "【瞎扯】老哥，稳？",
+   "author": "吐槽吖",
+   "url": "https://mp.weixin.qq.com/s/GMsawgtvaRecXrTvil2Erg",
+   "level": "brief",
+   "viewpoint": "中性",
+   "themes": [
+    "政治局会议",
+    "利率债",
+    "股票市场"
+   ],
+   "themes_norm": {
+    "main": "其他",
+    "subs": [
+     "国债与利率"
+    ],
+    "cats": [
+     "其他",
+     "利率债"
+    ]
+   },
+   "etf_sentiment": {
+    "511090": "多",
+    "510300": "空"
+   },
+   "scores": {
+    "total": 3.05
+   },
+   "summary": "会议主题从科技自立自强→新旧动能转换→扩大内需和就业优先，政策目光从企业部门转向居民部门；地产定调从稳定变稳住，通稿利好债市利空大A",
+   "page": "research_20261208.html"
+  },
+  {
+   "date": "2026-12-08",
+   "title": "国联民生固收徐亮团队丨电话会议邀请",
+   "author": "固收亮话",
+   "url": "https://mp.weixin.qq.com/s/uiPWhYwHuQmHdsxnmwxO-A",
+   "level": "archived",
+   "viewpoint": "中性",
+   "themes": [],
+   "themes_norm": {
+    "main": "其他",
+    "subs": [],
+    "cats": [
+     "其他"
+    ]
+   },
+   "etf_sentiment": {},
+   "scores": {
+    "total": 1.15
+   },
+   "summary": "纯电话会议预告（12-07 20:00债券周策略第67期：当前债市进攻还是防守），无实质观点",
+   "page": "research_20261208.html"
+  },
   {
    "date": "2026-12-07",
    "title": "权益 | 分歧时刻，题材先行",
