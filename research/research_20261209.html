@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>研报日报 2026-12-09</title>
+<style>
+body { font-family: -apple-system, "Microsoft YaHei", sans-serif; padding: 30px 40px; background: #f5f5f5; color: #222; }
+h1 { color: #6f42c1; border-bottom: 3px solid #6f42c1; padding-bottom: 10px; }
+h2 { color: #333; border-left: 5px solid #6f42c1; padding-left: 10px; margin-top: 30px; }
+h3 { color: #444; margin-top: 22px; }
+p { line-height: 1.75; margin: 10px 0; }
+ul { line-height: 1.85; padding-left: 24px; }
+li { margin: 4px 0; }
+blockquote { background: #fff8e1; border-left: 5px solid #ffc107; padding: 12px 16px; margin: 12px 0; color: #555; border-radius: 0 6px 6px 0; }
+code { background: #f0f0f0; padding: 2px 6px; border-radius: 3px; font-family: Consolas, monospace; font-size: 0.92em; }
+strong { color: #d6336c; }
+em { color: #6f42c1; }
+.table-wrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; margin: 12px 0; background: white; }
+th, td { padding: 8px 12px; text-align: center; border-bottom: 1px solid #e0e0e0; font-size: 0.95em; }
+th { background: #6f42c1; color: white; }
+tr:hover td { background: #faf5ff; }
+.back { margin-bottom: 16px; }
+.back a { color: #6f42c1; text-decoration: none; font-weight: bold; }
+.nav { display: flex; justify-content: space-between; margin: 0 0 18px 0; padding: 10px 16px; background: white; border-radius: 8px; box-shadow: 0 1px 3px rgba(0,0,0,0.08); }
+.nav a { color: #6f42c1; text-decoration: none; font-weight: bold; }
+.dim { color: #bbb; }
+.meta { background: white; padding: 12px 18px; border-radius: 8px; box-shadow: 0 1px 3px rgba(0,0,0,0.08); margin: 16px 0; color: #666; font-size: 0.9em; }
+details { margin: 2px 0; }
+details summary { cursor: pointer; color: #6f42c1; font-weight: bold; user-select: none; }
+details .fold-body { margin: 6px 0 6px 6px; padding-left: 10px; border-left: 2px solid #e5d5f5; }
+.dash { background: white; padding: 16px 20px; border-radius: 10px; box-shadow: 0 2px 6px rgba(0,0,0,0.08); margin: 16px 0; }
+.cards { display: flex; flex-wrap: wrap; gap: 10px; }
+.card { border: 1px solid #ece0f8; border-radius: 8px; padding: 10px 14px; min-width: 190px; flex: 1; }
+.c-name { font-weight: bold; color: #444; font-size: 0.92em; }
+.c-val { font-size: 1.2em; margin: 4px 0; }
+.c-delta { font-size: 0.78em; margin-left: 6px; }
+.c-meta { color: #999; font-size: 0.8em; }
+.bar-row { display: flex; align-items: center; gap: 10px; margin: 6px 0; }
+.bar-label { width: 150px; text-align: right; font-size: 0.88em; color: #444; white-space: nowrap; }
+.bar { display: inline-flex; height: 14px; border-radius: 4px; overflow: hidden; background: #f3f3f3; min-width: 2px; }
+.seg.bull { background: #d6336c; } .seg.neutral { background: #c9c9c9; } .seg.bear { background: #2e8b57; }
+.bar-num { font-size: 0.8em; color: #777; white-space: nowrap; }
+.grade { padding: 2px 10px; border-radius: 10px; font-size: 0.85em; font-weight: bold; }
+.g-strong { background: #ffe3e3; color: #c0392b; }
+.g-watch { background: #fff3cd; color: #856404; }
+.g-hold { background: #eee; color: #888; }
+.g-avoid { background: #e2f3e8; color: #2e8b57; }
+.gap-item { background: #fafafa; padding: 8px 12px; border-radius: 6px; margin: 8px 0; }
+a.etf-link { color: #d6336c; text-decoration: none; border-bottom: 1px dashed #d6336c; font-weight: 600; }
+a.etf-link:hover { background: #ffe3e3; }
+.page-meta { color: #888; font-size: .85em; margin: -6px 0 14px; }
+.tldr { background: linear-gradient(135deg, #faf5ff, #fff8f0); border: 1px solid #ece0f8; border-left: 4px solid #6f42c1; border-radius: 8px; padding: 12px 18px; margin: 14px 0; }
+.tldr-h { font-weight: bold; color: #6f42c1; margin-bottom: 4px; }
+.tldr-h .tldr-sub { color: #999; font-weight: normal; font-size: .8em; margin-left: 6px; }
+.tldr ul { margin: 4px 0 0; padding-left: 20px; }
+.tldr li { margin: 5px 0; line-height: 1.65; }
+.mp-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 14px; }
+.mp-head h2 { margin: 0; border-left: 5px solid #6f42c1; padding-left: 10px; }
+.mp-badge { font-size: .75em; padding: 2px 8px; border-radius: 10px; background: #fff3cd; color: #856404; }
+.mp-badge.err { background: #ffe3e3; color: #c0392b; }
+.mp-asof { color: #999; font-size: .8em; margin-left: auto; }
+.mp-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin: 14px 0 6px; }
+.mp-kpi { border: 1px solid #ece0f8; border-radius: 8px; padding: 10px 14px; background: #fcfaff; }
+.mp-label { color: #777; font-size: .82em; }
+.mp-val { font-size: 1.85em; font-weight: bold; color: #333; line-height: 1.15; margin: 2px 0 4px; font-family: "SF Mono", Consolas, monospace; }
+.mp-val .unit { font-size: .5em; font-weight: normal; color: #888; margin-left: 3px; }
+.mp-sub { color: #666; font-size: .82em; }
+.mp-sub2 { color: #999; font-size: .76em; margin-top: 2px; }
+.up { color: #d6336c; } .down { color: #2e8b57; }
+.mp-pct { margin: 16px 0 6px; }
+.pct-head { display: flex; justify-content: space-between; align-items: baseline; font-size: .85em; color: #666; margin-bottom: 6px; gap: 8px; }
+.pct-head b { font-size: 1.05em; }
+.pct-track { position: relative; height: 16px; border-radius: 8px; background: linear-gradient(90deg, #d7efdf 0%, #f1f1f1 50%, #f9d7d7 100%); border: 1px solid #eee; }
+.pct-marker { position: absolute; top: -5px; bottom: -5px; width: 3px; background: #333; border-radius: 2px; transform: translateX(-50%); box-shadow: 0 0 0 2px #fff; }
+.pct-marker::after { content: ""; position: absolute; left: 50%; top: -4px; width: 9px; height: 9px; background: #333; border-radius: 50%; transform: translateX(-50%); }
+.pct-ref { position: absolute; top: 0; bottom: 0; border-left: 1px dashed #888; }
+.pct-ref span { position: absolute; top: -17px; left: 0; transform: translateX(-50%); font-size: .68em; color: #777; white-space: nowrap; }
+.pct-axis { display: flex; justify-content: space-between; color: #aaa; font-size: .72em; margin-top: 4px; }
+.mp-chart { width: 100%; height: auto; display: block; margin: 10px 0 2px; }
+.mp-chart-cap { color: #777; font-size: .8em; margin-top: 14px; }
+.mp-note { color: #8a8a8a; font-size: .76em; line-height: 1.65; margin: 8px 0 0; }
+.mp-note b { color: #666; }
+.mp-missing { background: #fff8e1; border-left: 4px solid #ffc107; border-radius: 0 6px 6px 0; padding: 10px 14px; color: #7a5d00; font-size: .9em; }
+.tbl-fold summary { cursor: pointer; color: #6f42c1; font-weight: bold; font-size: .88em; padding: 6px 0; }
+@media (max-width: 760px) {
+  body { padding: 12px 10px; }
+  h1 { font-size: 1.4em; }
+  h2 { font-size: 1.12em; margin-top: 22px; }
+  .nav { flex-direction: row; gap: 6px; text-align: center; font-size: .9em; }
+  .cards .card { min-width: 100%; }
+  .bar-label { width: 96px; font-size: .78em; }
+  th, td { padding: 6px 8px; font-size: .86em; }
+  .table-wrap { -webkit-overflow-scrolling: touch; }
+  .mp-grid { grid-template-columns: 1fr; }
+  .mp-asof { margin-left: 0; width: 100%; }
+  .mp-val { font-size: 1.6em; }
+  .tldr { padding: 10px 12px; }
+}
+</style>
+</head>
+<body>
+<p class="back"><a href="index.html">← 检索/列表</a> · <a href="indicators.html">指标追踪</a> · <a href="authors.html">机构观点</a> · <a href="themes.html">主题专题</a> · <a href="../index.html">主页</a></p>
+<div class="nav"><a href="research_20261208.html">← 前一天</a><span style="color:#666;font-weight:bold;">2026-12-09</span><span class=dim>后一天 →</span></div>
+<h1>研报日报 2026-12-09</h1>
+<div class="page-meta">研报内容截至 2026-12-09 ｜ 两融数据 2026-12-08（T-1） ｜ 行情指标以卡片标注日期为准</div>
+<div class="tldr"><div class="tldr-h">📌 今日要点<span class="tldr-sub">先看这 3 条</span></div><ul><li>【中金点睛】政治局会议定调 2027：政策主线从加量转向「提效率+防风险」，稳市机制首次写入年末部署，A股中期不必悲观（<a class="etf-link" href="index.html?etf=510300">510300</a>）</li><li>【Kevin策略研究】美债 2s10s 利差收窄至 20bp 临近倒挂，历史规律显示纳指倒挂后约 1 个月面临回调压力、黄金先弱后强（2.4 个月后转涨），美联储转向契机或在明年一季度（<a class="etf-link" href="index.html?etf=513100">513100</a>/<a class="etf-link" href="index.html?etf=518880">518880</a>）</li><li>【郁见投资】12-8 权益缩量反弹超 5200 股上涨，反弹围绕国产算力、AI 应用、军工三方向，海光深算四号 GPU 与 C919 超 200 架订单为催化（<a class="etf-link" href="index.html?etf=512480">512480</a>/<a class="etf-link" href="index.html?etf=512660">512660</a>/<a class="etf-link" href="index.html?etf=588000">588000</a>）</li></ul></div>
+<div class="dash"><div class="cards"><div class="card" style="min-width:230px"><div class="c-name">🧭 卖方情绪指数</div><div class="c-val" style="font-size:1.9em;color:#d6336c">86.0 <span style="color:#d6336c;font-weight:bold">▲ +1</span></div><div class="c-meta">0-100 · 60%看多占比+40%评分归一 · 较上期变化</div></div><div class="card"><div class="c-name">📚 今日收录</div><div class="c-val">13 篇</div><div class="c-meta">详读 7 · 速览 5 · 归档 1</div></div><div class="card"><div class="c-name">⚡ 今日预期差</div><div class="c-val">3 个</div><div class="c-meta">详见下方卡片</div></div><div class="card"><div class="c-name">⚠ 市场风险等级</div><div class="c-val" style="color:#d6336c">高（66）</div><div class="c-meta">四类因子加权 · 宏观流动性 8.8、地缘政治 3</div></div></div></div>
+<div class="dash" style="background:#fff8f0;border-left:4px solid #e67e22">⚠ 风险等级偏高，防御关注：511090（30年国债）、518880（黄金）</div>
+<div class="dash"><h2 style="margin-top:0">⚡ 今日预期差事件（超额收益来源）</h2><div class="gap-item" style="border-left:4px solid #2e8b57"><div style="font-weight:bold">↑ 美国三季度GDP从3.4%大幅上修至4.3%、ISM PMI超预期 <span style="color:#2e8b57">［好于预期］</span></div><div style="font-size:.9em;color:#555"></div><div style="font-size:.85em;color:#888">标的：- · 解读：-</div></div><div class="gap-item" style="border-left:4px solid #d6336c"><div style="font-weight:bold">↓ 11月非农-6万人意外转负但失业率继续下行 <span style="color:#d6336c">［差于预期］</span></div><div style="font-size:.9em;color:#555"></div><div style="font-size:.85em;color:#888">标的：- · 解读：-</div></div><div class="gap-item" style="border-left:4px solid #d6336c"><div style="font-weight:bold">↓ 政治局会议定调「更加积极有效」财政（增量温和） <span style="color:#d6336c">［差于预期］</span></div><div style="font-size:.9em;color:#555"></div><div style="font-size:.85em;color:#888">标的：- · 解读：-</div></div></div>
+<div class="dash"><h2 style="margin-top:0">📊 ETF 情绪共识分布</h2><div class="bar-row"><span class="bar-label">512480 半导体</span><span class="bar"><span class="seg bull" style="width:280px"></span><span class="seg neutral" style="width:0px"></span><span class="seg bear" style="width:0px"></span></span><span class="bar-num">多 2 / 中 0 / 空 0</span></div>
+<div class="bar-row"><span class="bar-label">510300 沪深300</span><span class="bar"><span class="seg bull" style="width:280px"></span><span class="seg neutral" style="width:0px"></span><span class="seg bear" style="width:0px"></span></span><span class="bar-num">多 2 / 中 0 / 空 0</span></div>
+<div class="bar-row"><span class="bar-label">511090 30年国债</span><span class="bar"><span class="seg bull" style="width:280px"></span><span class="seg neutral" style="width:0px"></span><span class="seg bear" style="width:0px"></span></span><span class="bar-num">多 2 / 中 0 / 空 0</span></div>
+<div class="bar-row"><span class="bar-label">512200 房地产</span><span class="bar"><span class="seg bull" style="width:280px"></span><span class="seg neutral" style="width:0px"></span><span class="seg bear" style="width:0px"></span></span><span class="bar-num">多 2 / 中 0 / 空 0</span></div>
+<div class="bar-row"><span class="bar-label">588000 科创50</span><span class="bar"><span class="seg bull" style="width:140px"></span><span class="seg neutral" style="width:0px"></span><span class="seg bear" style="width:0px"></span></span><span class="bar-num">多 1 / 中 0 / 空 0</span></div>
+<div class="bar-row"><span class="bar-label">512660 军工</span><span class="bar"><span class="seg bull" style="width:140px"></span><span class="seg neutral" style="width:0px"></span><span class="seg bear" style="width:0px"></span></span><span class="bar-num">多 1 / 中 0 / 空 0</span></div>
+<div class="bar-row"><span class="bar-label">512690 食品饮料</span><span class="bar"><span class="seg bull" style="width:140px"></span><span class="seg neutral" style="width:0px"></span><span class="seg bear" style="width:0px"></span></span><span class="bar-num">多 1 / 中 0 / 空 0</span></div>
+<div class="bar-row"><span class="bar-label">518880 黄金</span><span class="bar"><span class="seg bull" style="width:0px"></span><span class="seg neutral" style="width:140px"></span><span class="seg bear" style="width:0px"></span></span><span class="bar-num">多 0 / 中 1 / 空 0</span></div>
+<div class="bar-row"><span class="bar-label">513100 纳指</span><span class="bar"><span class="seg bull" style="width:0px"></span><span class="seg neutral" style="width:0px"></span><span class="seg bear" style="width:280px"></span></span><span class="bar-num">多 0 / 中 0 / 空 2</span></div></div>
+<div class="dash"><h2 style="margin-top:0">📈 核心指标看板</h2><div class="cards"><div class="card"><div class="c-name">10年国债收益率</div><div class="c-val">1.59 <span class="c-delta"><span style="color:#999">→ 持平</span></span></div><div class="c-meta">2026-11-26 · 固收亮话</div></div><div class="card"><div class="c-name">30年国债收益率</div><div class="c-val">2.05 <span class="c-delta"><span style="color:#d6336c;font-weight:bold">▲ +0.01</span></span></div><div class="c-meta">2026-11-26 · 郁见投资</div></div><div class="card"><div class="c-name">DR001</div><div class="c-val">1.26 <span class="c-delta"><span style="color:#d6336c;font-weight:bold">▲ +0.01</span></span></div><div class="c-meta">2026-11-22 · 覃汉研究笔记</div></div><div class="card"><div class="c-name">10年期国债收益率</div><div class="c-val">1.55 <span class="c-delta"><span style="color:#2e8b57;font-weight:bold">▼ -0.008</span></span></div><div class="c-meta">2026-12-04 · 华泰证券固收研究</div></div><div class="card"><div class="c-name">10年期美债收益率</div><div class="c-val">5.008 <span class="c-delta"><span style="color:#2e8b57;font-weight:bold">▼ -0.002</span></span></div><div class="c-meta">2026-12-05 · 一瑜中的</div></div><div class="card"><div class="c-name">30年期国债收益率</div><div class="c-val">2.003 <span class="c-delta"><span style="color:#2e8b57;font-weight:bold">▼ -0.0381</span></span></div><div class="c-meta">2026-12-03 · 郁见投资</div></div><div class="card"><div class="c-name">R001</div><div class="c-val">1.28 <span class="c-delta"><span style="color:#2e8b57;font-weight:bold">▼ -0.06</span></span></div><div class="c-meta">2026-12-03 · 郁见投资</div></div><div class="card"><div class="c-name">10Y国债收益率</div><div class="c-val">1.58 <span class="c-delta"><span style="color:#999">→ 持平</span></span></div><div class="c-meta">2026-11-24 · 郁见投资</div></div></div><p class="dim" style="font-size:.85em;margin-bottom:0">最新值及较上次变化；⚠ = 超该指标历史波幅 3 倍中位 · <a href="indicators.html">全部指标趋势 →</a></p></div>
+<div class="dash" id="margin">
+<div class="mp-head">
+<h2>💳 两融杠杆温度计</h2>
+<span class="mp-asof">数据日期 2026-12-08（周二，T-1） · 抓取 2026-12-09 08:53</span>
+</div>
+<div class="mp-grid">
+<div class="mp-kpi">
+<div class="mp-label">两融余额（沪深合计）</div>
+<div class="mp-val">2.23<span class="unit">万亿</span></div>
+<div class="mp-sub">22,260 亿元 · 较 12-07 <span class="up">▲ 78 亿（+0.35%）</span></div>
+<div class="mp-sub2">融资 21,954 亿 · 融券 306 亿</div>
+</div>
+<div class="mp-kpi">
+<div class="mp-label">占 A 股流通市值</div>
+<div class="mp-val">2.51<span class="unit">%</span></div>
+<div class="mp-sub">流通市值 88.69 万亿 · 环比 <span class="down">-0.03pp</span></div>
+<div class="mp-sub2">其中融资余额占比 2.48%（东财口径）</div>
+</div>
+<div class="mp-kpi">
+<div class="mp-label">近 5 年分位</div>
+<div class="mp-val" style="color:#e67e22">72.6<span class="unit">%</span></div>
+<div class="mp-sub">样本 1,213 个交易日 · 区间 1.88%–2.92%</div>
+<div class="mp-sub2">当前：偏热</div>
+</div>
+</div>
+<div class="mp-pct">
+<div class="pct-head"><span>当前占比在近 5 年中的位置</span>
+<b style="color:#e67e22">72.6% 分位 · 偏热</b></div>
+<div class="pct-track">
+<div class="pct-marker" style="left:72.6%"></div>
+<div class="pct-ref" style="left:71.1%"><span>2.5%参考</span></div>
+</div>
+<div class="pct-axis"><span>0 冷</span><span>25</span><span>50 中性</span><span>75</span><span>100 热</span></div>
+</div>
+<div class="mp-chart-cap">近一年两融余额（万亿元，沪深合计） · 末端为最新值</div>
+<svg class="mp-chart" viewBox="0 0 720 168" role="img" aria-label="近一年两融余额走势">
+<defs><linearGradient id="mpArea" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="#6f42c1" stop-opacity=".20"/>
+<stop offset="100%" stop-color="#6f42c1" stop-opacity="0"/>
+</linearGradient></defs>
+<line x1="44" y1="30.8" x2="704" y2="30.8" stroke="#eee" stroke-dasharray="3,3"/>
+<line x1="44" y1="129.2" x2="704" y2="129.2" stroke="#eee" stroke-dasharray="3,3"/>
+<path d="M44.0,144.0 L44.0,89.1 L46.7,88.0 L49.5,87.6 L52.2,88.3 L54.9,89.0 L57.6,88.6 L60.4,88.7 L63.1,88.9 L65.8,89.3 L68.5,88.8 L71.3,87.4 L74.0,85.7 L76.7,84.6 L79.5,84.2 L82.2,84.4 L84.9,83.5 L87.6,83.1 L90.4,84.7 L93.1,82.5 L95.8,80.4 L98.5,77.7 L101.3,76.0 L104.0,75.2 L106.7,70.1 L109.5,69.1 L112.2,67.5 L114.9,65.2 L117.6,63.8 L120.4,64.7 L123.1,66.2 L125.8,65.0 L128.5,64.5 L131.3,64.7 L134.0,64.5 L136.7,64.7 L139.5,62.6 L142.2,63.0 L144.9,65.6 L147.6,66.3 L150.4,66.5 L153.1,68.0 L155.8,69.4 L158.5,71.2 L161.3,71.2 L164.0,71.6 L166.7,73.4 L169.5,73.2 L172.2,79.5 L174.9,75.7 L177.6,73.1 L180.4,70.9 L183.1,70.6 L185.8,70.1 L188.5,72.6 L191.3,73.5 L194.0,72.5 L196.7,73.2 L199.5,73.2 L202.2,72.2 L204.9,71.5 L207.6,71.1 L210.4,72.6 L213.1,71.5 L215.8,72.5 L218.5,72.2 L221.3,72.7 L224.0,74.7 L226.7,76.0 L229.5,76.7 L232.2,76.3 L234.9,76.4 L237.6,77.3 L240.4,76.4 L243.1,77.3 L245.8,77.2 L248.5,78.4 L251.3,80.3 L254.0,79.9 L256.7,78.1 L259.5,77.3 L262.2,76.6 L264.9,74.9 L267.6,73.0 L270.4,71.9 L273.1,70.7 L275.8,70.4 L278.5,67.2 L281.3,66.5 L284.0,65.0 L286.7,64.6 L289.5,65.9 L292.2,64.1 L294.9,64.1 L297.6,63.7 L300.4,65.6 L303.1,61.1 L305.8,57.8 L308.5,56.0 L311.3,52.6 L314.0,50.7 L316.7,48.2 L319.5,47.2 L322.2,47.9 L324.9,46.2 L327.6,45.6 L330.4,44.8 L333.1,45.8 L335.8,45.4 L338.5,42.6 L341.3,41.8 L344.0,41.3 L346.7,40.7 L349.5,44.0 L352.2,44.9 L354.9,44.7 L357.6,43.8 L360.4,43.1 L363.1,44.6 L365.8,47.2 L368.5,46.7 L371.3,47.6 L374.0,48.2 L376.7,48.3 L379.5,45.6 L382.2,42.6 L384.9,39.5 L387.6,38.2 L390.4,34.9 L393.1,34.3 L395.8,32.7 L398.5,30.8 L401.3,33.1 L404.0,34.0 L406.7,32.1 L409.5,31.0 L412.2,31.9 L414.9,34.0 L417.6,35.2 L420.4,36.7 L423.1,38.8 L425.8,39.2 L428.5,40.4 L431.3,44.2 L434.0,45.4 L436.7,46.7 L439.5,49.9 L442.2,58.8 L444.9,65.3 L447.6,65.3 L450.4,65.1 L453.1,66.1 L455.8,68.6 L458.5,67.4 L461.3,70.7 L464.0,73.5 L466.7,77.5 L469.5,77.0 L472.2,77.9 L474.9,76.6 L477.6,75.1 L480.4,73.9 L483.1,73.0 L485.8,71.4 L488.5,71.3 L491.3,70.2 L494.0,69.9 L496.7,70.1 L499.5,68.1 L502.2,67.5 L504.9,70.8 L507.6,71.0 L510.4,71.6 L513.1,72.0 L515.8,72.1 L518.5,72.4 L521.3,71.1 L524.0,71.7 L526.7,71.1 L529.5,70.9 L532.2,71.5 L534.9,72.0 L537.6,74.1 L540.4,72.8 L543.1,72.6 L545.8,72.9 L548.5,73.1 L551.3,74.8 L554.0,75.3 L556.7,75.2 L559.5,74.2 L562.2,73.9 L564.9,74.0 L567.6,72.4 L570.4,72.1 L573.1,72.2 L575.8,74.1 L578.5,77.1 L581.3,77.2 L584.0,81.5 L586.7,81.1 L589.5,82.6 L592.2,83.2 L594.9,84.2 L597.6,85.3 L600.4,88.8 L603.1,90.4 L605.8,91.1 L608.5,91.3 L611.3,91.5 L614.0,94.0 L616.7,96.7 L619.5,97.3 L622.2,99.1 L624.9,98.8 L627.6,101.8 L630.4,106.4 L633.1,107.7 L635.8,111.2 L638.5,111.1 L641.3,110.3 L644.0,112.9 L646.7,111.6 L649.5,111.7 L652.2,110.9 L654.9,110.8 L657.6,112.6 L660.4,114.9 L663.1,117.0 L665.8,117.9 L668.5,119.6 L671.3,124.3 L674.0,125.2 L676.7,125.2 L679.5,127.5 L682.2,129.2 L684.9,128.2 L687.6,121.9 L690.4,120.2 L693.1,118.5 L695.8,117.9 L698.5,119.5 L701.3,120.1 L704.0,119.2 L704.0,144.0 Z" fill="url(#mpArea)"/>
+<polyline points="44.0,89.1 46.7,88.0 49.5,87.6 52.2,88.3 54.9,89.0 57.6,88.6 60.4,88.7 63.1,88.9 65.8,89.3 68.5,88.8 71.3,87.4 74.0,85.7 76.7,84.6 79.5,84.2 82.2,84.4 84.9,83.5 87.6,83.1 90.4,84.7 93.1,82.5 95.8,80.4 98.5,77.7 101.3,76.0 104.0,75.2 106.7,70.1 109.5,69.1 112.2,67.5 114.9,65.2 117.6,63.8 120.4,64.7 123.1,66.2 125.8,65.0 128.5,64.5 131.3,64.7 134.0,64.5 136.7,64.7 139.5,62.6 142.2,63.0 144.9,65.6 147.6,66.3 150.4,66.5 153.1,68.0 155.8,69.4 158.5,71.2 161.3,71.2 164.0,71.6 166.7,73.4 169.5,73.2 172.2,79.5 174.9,75.7 177.6,73.1 180.4,70.9 183.1,70.6 185.8,70.1 188.5,72.6 191.3,73.5 194.0,72.5 196.7,73.2 199.5,73.2 202.2,72.2 204.9,71.5 207.6,71.1 210.4,72.6 213.1,71.5 215.8,72.5 218.5,72.2 221.3,72.7 224.0,74.7 226.7,76.0 229.5,76.7 232.2,76.3 234.9,76.4 237.6,77.3 240.4,76.4 243.1,77.3 245.8,77.2 248.5,78.4 251.3,80.3 254.0,79.9 256.7,78.1 259.5,77.3 262.2,76.6 264.9,74.9 267.6,73.0 270.4,71.9 273.1,70.7 275.8,70.4 278.5,67.2 281.3,66.5 284.0,65.0 286.7,64.6 289.5,65.9 292.2,64.1 294.9,64.1 297.6,63.7 300.4,65.6 303.1,61.1 305.8,57.8 308.5,56.0 311.3,52.6 314.0,50.7 316.7,48.2 319.5,47.2 322.2,47.9 324.9,46.2 327.6,45.6 330.4,44.8 333.1,45.8 335.8,45.4 338.5,42.6 341.3,41.8 344.0,41.3 346.7,40.7 349.5,44.0 352.2,44.9 354.9,44.7 357.6,43.8 360.4,43.1 363.1,44.6 365.8,47.2 368.5,46.7 371.3,47.6 374.0,48.2 376.7,48.3 379.5,45.6 382.2,42.6 384.9,39.5 387.6,38.2 390.4,34.9 393.1,34.3 395.8,32.7 398.5,30.8 401.3,33.1 404.0,34.0 406.7,32.1 409.5,31.0 412.2,31.9 414.9,34.0 417.6,35.2 420.4,36.7 423.1,38.8 425.8,39.2 428.5,40.4 431.3,44.2 434.0,45.4 436.7,46.7 439.5,49.9 442.2,58.8 444.9,65.3 447.6,65.3 450.4,65.1 453.1,66.1 455.8,68.6 458.5,67.4 461.3,70.7 464.0,73.5 466.7,77.5 469.5,77.0 472.2,77.9 474.9,76.6 477.6,75.1 480.4,73.9 483.1,73.0 485.8,71.4 488.5,71.3 491.3,70.2 494.0,69.9 496.7,70.1 499.5,68.1 502.2,67.5 504.9,70.8 507.6,71.0 510.4,71.6 513.1,72.0 515.8,72.1 518.5,72.4 521.3,71.1 524.0,71.7 526.7,71.1 529.5,70.9 532.2,71.5 534.9,72.0 537.6,74.1 540.4,72.8 543.1,72.6 545.8,72.9 548.5,73.1 551.3,74.8 554.0,75.3 556.7,75.2 559.5,74.2 562.2,73.9 564.9,74.0 567.6,72.4 570.4,72.1 573.1,72.2 575.8,74.1 578.5,77.1 581.3,77.2 584.0,81.5 586.7,81.1 589.5,82.6 592.2,83.2 594.9,84.2 597.6,85.3 600.4,88.8 603.1,90.4 605.8,91.1 608.5,91.3 611.3,91.5 614.0,94.0 616.7,96.7 619.5,97.3 622.2,99.1 624.9,98.8 627.6,101.8 630.4,106.4 633.1,107.7 635.8,111.2 638.5,111.1 641.3,110.3 644.0,112.9 646.7,111.6 649.5,111.7 652.2,110.9 654.9,110.8 657.6,112.6 660.4,114.9 663.1,117.0 665.8,117.9 668.5,119.6 671.3,124.3 674.0,125.2 676.7,125.2 679.5,127.5 682.2,129.2 684.9,128.2 687.6,121.9 690.4,120.2 693.1,118.5 695.8,117.9 698.5,119.5 701.3,120.1 704.0,119.2" fill="none" stroke="#6f42c1" stroke-width="2"/>
+<circle cx="704.0" cy="119.2" r="4.5" fill="#fff" stroke="#2e8b57" stroke-width="2.5"/>
+<text x="704" y="24" text-anchor="end" font-size="11" fill="#999">最新 2.23 万亿</text>
+<text x="2" y="34.8" font-size="10" fill="#aaa">3.03</text>
+<text x="2" y="129.2" font-size="10" fill="#aaa">2.13</text>
+<text x="44" y="162" font-size="10" fill="#aaa">25/12</text>
+<text x="374.0" y="162" text-anchor="middle" font-size="10" fill="#aaa">26/06</text>
+<text x="704" y="162" text-anchor="end" font-size="10" fill="#aaa">26/12</text>
+</svg>
+<p class="mp-note">
+<b>口径</b>：两融余额 = 融资余额 + 融券余额；交易所 T 日收盘汇总、T+1 早间公布，本页取报告日前一交易日（T-1）。占比 = 两融余额 ÷ A 股流通市值（沪深合计，东方财富数据中心口径），由两项原始数据自行相除，并非交易所直接发布值，故与东财「融资余额占流通市值」列（2.48%）略有差异。
+<br><b>参考</b>：全市场两融余额占流通市值<b>没有正式的监管红线</b>；2.5% / 3.0% 是部分市场观点常用的偏热 / 高位观察线（非监管规定，2.5% 约对应近 5 年 71% 分位），历史峰值 4.70%（2015-07-03）。正式规则中的比例口径不同：单只标的融资余额（或信用账户担保物市值）占其流通市值达 25% 时，交易所可暂停其融资买入；维持担保比例 130% 为最低维持担保比例（平仓线），150% 为券商常用警戒线（非交易所统一规定），详见沪深交易所《融资融券交易实施细则》。
+<br><b>数据</b>：沪、深交易所分别公布，本页取东方财富数据中心汇总的沪深合计值 · 数据日期 2026-12-08（周二，T-1） · 本地抓取 2026-12-09 08:53 · 报告日 2026-12-09
+</p>
+</div>
+<blockquote>
+<p>收录 13 篇 | 详读 7 | 速览 5 | 归档 1</p>
+</blockquote>
+<blockquote>
+<p>⚠️ 正文缺口 8 篇（环境校验类 7 / URL 类 1）：已进入待补抓队列自动重试，明细见文末「附：待补抓清单」。</p>
+</blockquote>
+<h2>〇、今日核心风险</h2>
+<ul>
+<li>信用债赎回负反馈与理财季末回表（近7日频次高位，今日 4 次，升温 ⚠️）：理财破净率由 14.77% 续升至 15.0%，12月季末回表压力 + 城投债ETF转跌 + 利率下行遇阻三重脆弱性，信用不稳态延续（郁言债市/中金固收/方正/固收亮话）</li>
+<li>政策力度不及预期（近7日频次 4 次，今日 3 次，持平）：政治局定调&quot;保持宏观政策基本稳定&quot;，财政增量温和、重心转向提效，验证了市场此前担忧；下一验证点为中央经济工作会议</li>
+<li>地产与城投风险化解压力（近7日频次 3 次，今日 3 次，持平）：&quot;努力稳住&quot;措辞确认市场仍在磨底；2027 城投化债收官扰动需地方财政与金融机构共同支持</li>
+<li>美联储12月FOMC与曲线倒挂流动性风险（近7日频次 7 次，今日 2 次，临近落地）：2s10s 仅 20bp，12月加息后或倒挂；历史上倒挂后 2-3 个月内出现过 LTCM、回购钱荒等流动性事件</li>
+<li>AI资本开支回报验证（近7日高位，今日 2 次，持平）：云厂商边际 ROIC 6% 已低于 WACC 10%，美国 AI 循环融资层层嵌套，明年一季度财报为关键验证窗口</li>
+</ul>
+<h2>一、今日要点（5 条，每条一句话）</h2>
+<ul>
+<li>【中金点睛】政治局会议定调 2027：政策主线从加量转向「提效率+防风险」，稳市机制首次写入年末部署，A股中期不必悲观（<a class="etf-link" href="index.html?etf=510300">510300</a>）</li>
+<li>【Kevin策略研究】美债 2s10s 利差收窄至 20bp 临近倒挂，历史规律显示纳指倒挂后约 1 个月面临回调压力、黄金先弱后强（2.4 个月后转涨），美联储转向契机或在明年一季度（<a class="etf-link" href="index.html?etf=513100">513100</a>/<a class="etf-link" href="index.html?etf=518880">518880</a>）</li>
+<li>【郁见投资】12-8 权益缩量反弹超 5200 股上涨，反弹围绕国产算力、AI 应用、军工三方向，海光深算四号 GPU 与 C919 超 200 架订单为催化（<a class="etf-link" href="index.html?etf=512480">512480</a>/<a class="etf-link" href="index.html?etf=512660">512660</a>/<a class="etf-link" href="index.html?etf=588000">588000</a>）</li>
+<li>【郁言债市】信用债分层修复但不稳态延续：高估值偏离成交仍在扩散（周度 36→109 亿元），防御聚焦中高评级 3 年以内，二永把握 2 年/4 年骑乘</li>
+<li>【中金固收·联合】政治局后债牛可期：全面降准降息概率仍在，机构年末抢跑行情或再现，继续看好 30 年国债、30-10 利差压缩（<a class="etf-link" href="index.html?etf=511090">511090</a>）</li>
+</ul>
+<h2>二、ETF 情绪共识矩阵</h2>
+<div class="table-wrap"><table>
+<tr><th>ETF</th><th>名称</th><th>看多</th><th>看空</th><th>中性</th><th>净倾向</th></tr>
+<tr><td><a class="etf-link" href="index.html?etf=512480">512480</a></td><td>半导体</td><td>2</td><td>0</td><td>0</td><td>偏多</td></tr>
+<tr><td><a class="etf-link" href="index.html?etf=510300">510300</a></td><td>沪深300</td><td>2</td><td>0</td><td>0</td><td>偏多</td></tr>
+<tr><td><a class="etf-link" href="index.html?etf=511090">511090</a></td><td>30年国债</td><td>2</td><td>0</td><td>0</td><td>偏多</td></tr>
+<tr><td><a class="etf-link" href="index.html?etf=512200">512200</a></td><td>房地产</td><td>2</td><td>0</td><td>0</td><td>偏多</td></tr>
+<tr><td><a class="etf-link" href="index.html?etf=588000">588000</a></td><td>科创50</td><td>1</td><td>0</td><td>0</td><td>偏多</td></tr>
+<tr><td><a class="etf-link" href="index.html?etf=512660">512660</a></td><td>军工</td><td>1</td><td>0</td><td>0</td><td>偏多</td></tr>
+<tr><td><a class="etf-link" href="index.html?etf=512690">512690</a></td><td>食品饮料</td><td>1</td><td>0</td><td>0</td><td>偏多</td></tr>
+<tr><td><a class="etf-link" href="index.html?etf=518880">518880</a></td><td>黄金</td><td>0</td><td>0</td><td>1</td><td>中性（先弱后强）</td></tr>
+<tr><td><a class="etf-link" href="index.html?etf=513100">513100</a></td><td>纳指</td><td>0</td><td>2</td><td>0</td><td>偏空</td></tr>
+</table></div>
+<h2>三、主题聚类：共识与分歧</h2>
+<h3 id="a1">主题1：政治局会议定调 2027——「提效防风险」双主线</h3>
+<ul>
+<li><strong>共识</strong>：宏观政策&quot;积极有为&quot;但重心从加量转向提效；扩内需与就业优先置顶；&quot;完善资本市场稳市机制&quot;首次写入年末政治局部署；地产&quot;努力稳住&quot;、基础制度平稳落地；科技创新&quot;主动适应引领&quot;表述更积极</li>
+<li><strong>分歧</strong>：中金固收预计 2027 政府债总供给不会明显超今年、更期待货币政策发力（全面降准降息可期）vs 郁见投资认为&quot;投资止跌回稳&quot;目标意味着新增政府债发行与 2025-2026 齐平、准财政加码概率较高——财政变数是打破债市一致预期的关键变量</li>
+</ul>
+<h3 id="a2">主题2：美联储加息中后期——曲线倒挂与通胀检验</h3>
+<ul>
+<li><strong>共识</strong>：12 月 FOMC 加息 25bp 无悬念、加息进入中后期；美国通胀年底年初迎检验期（11月 CPI 环比或转负）；转向契机或在明年一季度（CPI 回落 + AI 财报考验）</li>
+<li><strong>分歧</strong>：中金（Kevin）认为市场定价 2027 年 3 次加息可能多了、明年 3 月后无加息必要 vs 早安汇市预期明年初 1-2 次加息后进入观望——对 2027 加息次数存在温和分歧；资产节奏上 Kevin 提示倒挂初期黄金先弱后强、美元先强后弱（2.7 个月后转跌）</li>
+</ul>
+<h3 id="a3">主题3：信用债修复不稳态——防御为上</h3>
+<ul>
+<li><strong>共识</strong>：信用分层修复（中高评级短端修复 42%-74%、低评级/长端明显滞后）；理财赎回压力未散（破净率 15% + 季末回表）；策略防御为主：中高评级 3 年以内、二永 2 年/4 年骑乘</li>
+<li><strong>分歧</strong>：固收亮话历史复盘显示 12 月跨年行情利率先行（政治局会议 T+20 后 3-5Y 信用平均下行 10-15bp，偏乐观）vs 郁言债市强调三信号（基金净买入延续/城投债ETF企稳/10Y国开重新下行）确认前不稳态延续（谨慎）vs 方正认为普信修复较慢、尤其弱资质长端</li>
+</ul>
+<h3 id="a4">主题4：2027 出口展望——减速中的反向修复</h3>
+<ul>
+<li><strong>共识</strong>：名义出口增速高位回落（油价中枢下移 + AI 涨价动能衰减 + 高基数）</li>
+<li><strong>分歧</strong>：国联民生（川阅）认为量价再平衡 + 非 AI 高端制造托底 + 进口回落更快使净出口拉动延续，2027 增速约 15%、&quot;增速下台阶、质量上台阶&quot; vs 吐槽吶指出出口结构资本密集化 + 涨价集中在少数环节，居民收入传导断裂，&quot;出口没法致富&quot;</li>
+</ul>
+<h3 id="a5">主题5：酒店业供给收缩新周期（中金深度）</h3>
+<ul>
+<li><strong>共识/判断</strong>：供给增速收窄驱动 2027 年 OCC 回升、RevPAR 全年转正（固投 -17% 传导，供给增速降至 3.7% &lt; 需求中枢 4-6%）；龙头在下行末期提份额、上行初期放业绩</li>
+</ul>
+<h2>四、重要研报详读（总分≥3.6）</h2>
+<h3 id="a6">1. 《收益率曲线倒挂之后》—— Kevin策略研究（中金刘刚团队） ｜ 综合 4.4★（增量4·数据5·交易4·时效5）</h3>
+<ul>
+<li><strong>核心观点</strong>：美债 2s10s 名义利差仅 20bp，12月加息后即将倒挂；倒挂意味着经济成本&gt;回报、加息进入中后期，衰退与否关键看美联储转身速度；当前 K 型分化掩盖疲弱，转向契机或出现在明年一季度（通胀 2 月后回落 + AI 财报考验）</li>
+<li><strong>关键数据</strong>：2s10s 从年初 72bp 收窄至 20bp；实际利差 13bp、利率预期已倒挂 22bp；80年代末以来 6 次倒挂 4 次衰退，倒挂到衰退中位 16.8 个月；准备金占银行资产比例降至 11%（适度充裕线 12%）；三季度 GDP 从 3.4% 上修至 4.3%；云厂商边际 ROIC 三季度 6% &lt; WACC 10%</li>
+<li><details><summary>逻辑链条</summary><div class="fold-body">加息中后期 → 短端高于长端 → 经济成本&gt;回报 → 若政策转身慢则衰退压力累积 → 流动性脆弱性增加（1998 LTCM、2019 回购钱荒均出现在倒挂后）</div></details></li>
+<li><strong>投资启示</strong>：美股倒挂后平均 1-2 个月有回调压力（VIX 攀升），黄金先弱后强（平均倒挂后 2.4 个月转涨），美元先强后弱（2.7 个月后转跌），上证/恒指在倒挂中后期表现更好（倒挂 6 个月后分别 +6.1%/+2.6%）（<a class="etf-link" href="index.html?etf=513100">513100</a>/<a class="etf-link" href="index.html?etf=518880">518880</a>/<a class="etf-link" href="index.html?etf=510300">510300</a>）</li>
+<li><details><summary>风险提示</summary><div class="fold-body">沃什政策思路不清晰、K 型分化信号矛盾导致加息路径更长；倒挂后流动性风险事件历史上有先例</div></details></li>
+<li><strong>预期差</strong>：三季度 GDP 上修至 4.3%、ISM PMI 超预期，市场低估美国经济韧性 → 支撑加息更久</li>
+<li><strong>原文</strong>：<a href="https://mp.weixin.qq.com/s/aJNReuG7TaEPnniC9kzNpA" target="_blank">链接</a></li>
+</ul>
+<h3 id="a7">2. 《信心渐回》—— 郁见投资（兴业刘郁团队） ｜ 综合 4.45★（增量4·数据4·交易5·时效5）</h3>
+<ul>
+<li><strong>核心观点</strong>：12-8 权益缩量反弹（超 5200 股上涨）验证资金做多意愿，稳市共识对情绪支撑明显；反弹围绕国产算力、AI 中下游应用、军工三方向；指数短期下跌空间有限，国产算力与 AI 应用仍是反弹重点</li>
+<li><strong>关键数据</strong>：万得全A +1.94%、科创50 +2.84%、成交 1.57 万亿（缩量 165 亿）；C919 超 200 架珠海航展订单；10 年国债午间下探 1.536% 历史新低后尾盘回升，收 1.54%；R001 1.27%；12 月大行累计净买入 687 亿（去年同期 118 亿）</li>
+<li><details><summary>逻辑链条</summary><div class="fold-body">政治局会议明确稳市机制 → 资金在回调后积极参与反弹 → 国产算力（自主可控敏感度高）+ AI 应用（机构持仓轻）+ 军工（订单催化）三方向轮动</div></details></li>
+<li><strong>投资启示</strong>：算力超跌反弹以国产链为主；关注端侧AI持续性与大模型加速发布预期（<a class="etf-link" href="index.html?etf=512480">512480</a>/<a class="etf-link" href="index.html?etf=588000">588000</a>/<a class="etf-link" href="index.html?etf=512660">512660</a>）</li>
+<li><details><summary>风险提示</summary><div class="fold-body">长端利率隐含较多财政退坡预期，财政变数（准财政加码）是打破一致预期的变量；股市反弹强势则债市多头情绪动摇</div></details></li>
+<li><strong>原文</strong>：<a href="https://mp.weixin.qq.com/s/S-1teO5tsG67nrpwZ-0BIw" target="_blank">链接</a></li>
+</ul>
+<h3 id="a8">3. 《信用债不稳态》—— 郁言债市（兴业姜丹团队） ｜ 综合 4.25★（增量4·数据5·交易4·时效4）</h3>
+<ul>
+<li><strong>核心观点</strong>：信用债分层修复但风险偏好未修复，明显偏离估值的成交仍在扩散；机构行为存在理财季末回表、城投债ETF转跌、利率债下行遇阻三重脆弱性；配置防御为主，聚焦中高评级 3 年以内</li>
+<li><strong>关键数据</strong>：AAA城投 1-5Y 修复前期调整 42%-74%，AA(2) 3Y/5Y 仅修复 16%/4%；高估值成交周度由 36→109 亿元，AA-和AA(2) 占城投高估值成交 89%；理财 11 月规模回落约 0.78 万亿；10 年国开 1.68%（年内低点 1.64%）；AAA-二级资本债 4Y 较中票利差处滚动一年 90% 分位</li>
+<li><details><summary>逻辑链条</summary><div class="fold-body">华发事件 + 理财赎回 → 低评级利差重定价 → 偏离估值成交向中部省份和地产/建工/贸易主体扩散 → 理财季末回表再施压 → 卖盘可能重现</div></details></li>
+<li><strong>投资启示</strong>：二永以高评级 2 年防守配置为主，负债稳定机构可关注 4 年品种（骑乘+品种利差 90% 分位）；跟踪三信号：基金净买入延续性、城投债ETF企稳、10Y国开重新下行（相关：<a class="etf-link" href="index.html?etf=511090">511090</a>/<a class="etf-link" href="index.html?etf=511520">511520</a> 所处债市环境）</li>
+<li><details><summary>风险提示</summary><div class="fold-body">信用风险事件超预期、机构赎回及流动性压力加大、曲线 上移致骑乘收益不及预期</div></details></li>
+<li><strong>原文</strong>：<a href="https://mp.weixin.qq.com/s/0dGTRIU9BzJFpellJ6kTQQ" target="_blank">链接</a></li>
+</ul>
+<h3 id="a9">4. 《中金：联合解读中央政治局会议》—— 中金点睛 ｜ 综合 4.2★（增量4·数据3·交易5·时效5）</h3>
+<ul>
+<li><strong>核心观点</strong>：12-7 政治局会议定调 2027 双主线「提效率+防风险」；财政从&quot;更加积极&quot;变&quot;更加积极有效&quot;（增量温和、盘活存量）；货币延续&quot;适度宽松&quot;；防风险任务前移至地产、城投和资本市场；策略端稳市机制提振信心、A股中期不必悲观</li>
+<li><strong>关键数据</strong>：财政存款余额 10 月末 9.4 万亿（支出偏慢信号）；11-27 国常会首提&quot;国家队&quot;；融资保证金比例下限 100%→80%；12-8 万得全A +1.94%</li>
+<li><details><summary>逻辑链条</summary><div class="fold-body">扩内需稳就业置顶 + 稳市机制写入部署 → 财政货币政策协同稳市场稳预期 → A股估值具备吸引力 → 震荡修复基础成立</div></details></li>
+<li><strong>投资启示</strong>：A股中期走势不必悲观、资本市场长期稳进趋势延续（<a class="etf-link" href="index.html?etf=510300">510300</a>）；债牛可期、看好 30 年国债（<a class="etf-link" href="index.html?etf=511090">511090</a>）；食饮板块处核心配置窗口（<a class="etf-link" href="index.html?etf=512690">512690</a>）</li>
+<li><details><summary>风险提示</summary><div class="fold-body">政府债券供给压力超预期、债市收益率波动加大；宏观与居民收入超预期下行、点状信用风险扩散</div></details></li>
+<li><strong>原文</strong>：<a href="https://mp.weixin.qq.com/s/1FkbllnkWWZ0MVdrD5Ol7w" target="_blank">链接</a></li>
+</ul>
+<h3 id="a10">5. 《定调2027楼市！政治局会议的新思路》—— 泽平宏观展望 ｜ 综合 3.85★（增量4·数据4·交易3·时效5）</h3>
+<ul>
+<li><strong>核心观点</strong>：时隔 2 年政治局再单独部署房地产，从&quot;稳定&quot;到&quot;努力稳住&quot;体现压力与决心；2027 楼市二八分化，人口流入核心城市核心区域企稳回暖，三四线去库存承压；&quot;中国硅谷&quot;之城率先复苏</li>
+<li><strong>关键数据</strong>：10 月一线二手房环比 +0.2% 已连续 8 个月上涨（沪 +0.5%/穗 +0.2%/深 +0.1%）；二线、三线环比 -0.3%；2025 城镇住房套户比 1.07；2025-2035 住房需求年均约 10.1 亿平；2025 土地出让收入 4.2 万亿（较 2021 高点 -52%）</li>
+<li><details><summary>逻辑链条</summary><div class="fold-body">人口长周期拐点 + 库存过剩 → 政策&quot;努力稳住&quot;加码 → 需求端放松限购/贴息 + 供给端收储/融资支持 → 核心城市率先企稳、分化延续</div></details></li>
+<li><strong>投资启示</strong>：政治局地产表述积极、止跌回稳确定性有望增强，关注政策落地进度（<a class="etf-link" href="index.html?etf=512200">512200</a>）</li>
+<li><details><summary>风险提示</summary><div class="fold-body">房地产是长周期调整；土地财政转型期地方收支压力；远郊区与人口流出城市去库存承压</div></details></li>
+<li><strong>原文</strong>：<a href="https://mp.weixin.qq.com/s/cl7SK5jHUoeJs6ajNc3FaA" target="_blank">链接</a></li>
+</ul>
+<h3 id="a11">6. 《中国酒店业：不一样的复苏，一样的成长》—— 中金点睛 ｜ 综合 3.8★（增量4·数据5·交易3·时效3）</h3>
+<ul>
+<li><strong>核心观点</strong>：一轮由供给增速收窄驱动的酒店业新上行周期正在开启，2027 年 OCC 及 RevPAR 迎上行拐点、全年转正；龙头在下行末期提份额、上行初期放业绩，成长与价值兼备</li>
+<li><strong>关键数据</strong>：1-3Q26 住宿餐饮固投同比 -17%、3Q26 在建同比 -9.5%；中性情景 2027 供给增速 3.7%（4Q27 降至 2.8%）&lt; 需求中枢 4-6%；中国连锁化率 42% vs 美国 73%，CR3 17% vs 美国 41.5%；28 城商业物业租金较 2019 下降 22%；ADR 滞后 OCC 约 5 个月</li>
+<li><details><summary>逻辑链条</summary><div class="fold-body">固投转负 → 在建/在售客房增速回落 → 2027 供给增速低于需求 → OCC 转正 → ADR 跟进 → RevPAR 全年转正 → 龙头释放利润弹性</div></details></li>
+<li><strong>投资启示</strong>：酒店股布局窗口在衰退后段至复苏初期（OCC 降幅收窄、ADR 未修复时跑赢大盘）；无直接境内 ETF，消费复苏逻辑可对照（酒店龙头均在港/美股）</li>
+<li><details><summary>风险提示</summary><div class="fold-body">商旅需求走弱、行业竞争加剧、供给收缩不及预期</div></details></li>
+<li><strong>原文</strong>：<a href="https://mp.weixin.qq.com/s/_LDWk0n1QjKv7zsKfjJOzg" target="_blank">链接</a></li>
+</ul>
+<h3 id="a12">7. 《出口减速中的反向修复（2027年出口展望）》—— 川阅全球宏观（国联民生陶川团队） ｜ 综合 3.65★（增量4·数据5·交易2·时效4）</h3>
+<ul>
+<li><strong>核心观点</strong>：2027 名义出口增速高位回落（约 15%），但减速中孕育反向修复：量价再平衡、AI 与非 AI 结构再均衡、净出口拉动延续，&quot;增速下台阶、质量上台阶&quot;</li>
+<li><strong>关键数据</strong>：2026 1-11 月出口 +23.4%（近 10 年高位）；价格贡献超五成（1-10 月出口价格月均 +12.8%）；AI 相关产品拉动名义出口约 10pp、贡献超 40%；净出口拉动 GDP 前三季度 1.2pp（去年 1.6pp）；对东盟、非洲出口 1-10 月 +30.5%/+24%</li>
+<li><details><summary>逻辑链条</summary><div class="fold-body">油价退坡 + AI 涨价衰减 → 名义增速回落 → 但高价零部件进口同步走弱 → 进口降幅大于出口 → 净出口支撑延续 + 中下游企业成本压力缓解</div></details></li>
+<li><strong>投资启示</strong>：宏观主题无直接 ETF 标的；出口结构切换利好的高端制造（汽车、机电、精密仪器）与成本缓解的家电、纺服值得关注</li>
+<li><details><summary>风险提示</summary><div class="fold-body">外需下行超预期、AI 资本开支不及预期、贸易摩擦升级</div></details></li>
+<li><strong>原文</strong>：<a href="https://mp.weixin.qq.com/s/XkevyxIqYVzI7HjB8RjTKA" target="_blank">链接</a></li>
+</ul>
+<h2>五、次要速览（2.6~3.5 分，每篇一行）</h2>
+<ul>
+<li>【早安汇市·3.55】《美元：通胀即将接受检验》：本周美国 CPI 重要性超 FOMC，彭博模型预测 11 月 CPI 环比 -0.35%，通胀内生性迎检验，欧元/澳元/英镑或低位反弹</li>
+<li>【固收亮话·3.4】《信用跨年行情将如何演绎？》：历史 12 月利率债下行概率 85.7%-100%、信用滞后，政治局 T+20 后 3-5Y 信用平均下行 10-15bp；组合保持 2-3 年中等久期防守（与《信用债不稳态》同题）</li>
+<li>【固收荷语（方正）·3.4】《信用调整何时休？》：对比 2020 永煤与 2022 理财赎回，本轮华发未实质违约、市场已提前演绎全流程；普信修复较慢，可关注 3-5Y 二永波段（与《信用债不稳态》同题）</li>
+<li>【中金固定收益研究·3.0】《信用债2027年展望：信用利差波动与分化》：资产荒延续但信用事件与赎回负反馈扰动，低资质利差易上难下，防御性策略、谨慎下沉（与《信用债不稳态》同题）</li>
+<li>【丹湖渔翁·2.7】《无解的阳谋：以开源模型引领AI革命，搞垮美国经济》：中国举国加大 AI 投入构成&quot;无解阳谋&quot;，美国跟进则利率与循环融资风险更高、不跟进则被超越，最终冲击其闭源模型生态与云厂商</li>
+</ul>
+<h2>六、预期差事件</h2>
+<ul>
+<li>事件：美国三季度 GDP 从 3.4% 大幅上修至 4.3%、ISM 制造业/服务业 PMI 超预期｜标的：美股/美债（<a class="etf-link" href="index.html?etf=513100">513100</a>）｜方向：好于预期（市场低估经济韧性，支撑美联储加息更久）</li>
+<li>事件：11 月非农 -6 万人意外转负但失业率继续下行｜标的：美元/美债｜方向：混杂（就业弱但非薪资-通胀内生循环，市场视其为单月波动）</li>
+<li>事件：政治局会议定调&quot;更加积极有效&quot;财政（增量温和）｜标的：A股/债市（<a class="etf-link" href="index.html?etf=510300">510300</a>/<a class="etf-link" href="index.html?etf=511090">511090</a>）｜方向：符合债市多头预期、低于股市强刺激预期（债市已定价财政退坡）</li>
+</ul>
+<h2>七、未来催化日历（未来 1-4 周）</h2>
+<div class="table-wrap"><table>
+<tr><th>日期</th><th>事件</th><th>关联标的</th></tr>
+<tr><td>2026-12-09/10</td><td>美联储 12 月 FOMC 议息（25bp 定价充分，点阵图与沃什表态为最大变数）</td><td><a class="etf-link" href="index.html?etf=513100">513100</a>、<a class="etf-link" href="index.html?etf=518880">518880</a></td></tr>
+<tr><td>2026-12-10 前后</td><td>美国 11 月 CPI（彭博模型预测环比 -0.35%，通胀成色检验）</td><td><a class="etf-link" href="index.html?etf=513100">513100</a></td></tr>
+<tr><td>2026-12-11/12</td><td>中央经济工作会议（财政货币目标具象化）</td><td><a class="etf-link" href="index.html?etf=510300">510300</a>、<a class="etf-link" href="index.html?etf=511090">511090</a></td></tr>
+<tr><td>2026-12 月中</td><td>NDAA 协调稿（算力管制立法化）、12-17 商务部长作证</td><td><a class="etf-link" href="index.html?etf=512480">512480</a></td></tr>
+<tr><td>2026-12 月内</td><td>海光信息深算四号国产高端 GPU 发布</td><td><a class="etf-link" href="index.html?etf=512480">512480</a></td></tr>
+<tr><td>2027-01</td><td>美联储 1 月加息决议（中金：届时通胀仍高、仍有可能）</td><td><a class="etf-link" href="index.html?etf=513100">513100</a></td></tr>
+</table></div>
+<h2>八、归档（&lt;2.6 分，仅计数）</h2>
+<p>共 1 篇：《【瞎扯】为什么现在出口没法致富？》（吐槽吶）</p>
+<h2>附：待补抓清单</h2>
+<blockquote>
+<p>自动生成：正文补齐后本清单自动消失，无需手工维护。</p>
+</blockquote>
+<div class="table-wrap"><table>
+<tr><th>标题</th><th>来源</th><th>失败类型</th><th>已重试</th><th>下次重试</th></tr>
+<tr><td><a href="https://mp.weixin.qq.com/s/BuQo93aQERouUq5BHN8O1g" target="_blank">加息落地前，金价震荡</a></td><td>郁言债市</td><td>环境校验类（env_verify）</td><td>5 次</td><td>2026-12-09 15:29</td></tr>
+<tr><td><a href="https://mp.weixin.qq.com/s/dSCKRBADxVeP8lHWs2tidg" target="_blank">科创债ETF规模领涨，贴水收敛</a></td><td>郁言债市</td><td>环境校验类（env_verify）</td><td>18 次</td><td>2026-12-10 07:30</td></tr>
+<tr><td><a href="https://mp.weixin.qq.com/s/rm00ikhH4TfxEF4VJ-hM~Q" target="_blank">政治局会议，八大关注</a></td><td>郁见投资</td><td>URL 类（bad_link）</td><td>18 次</td><td>2026-12-10 07:30</td></tr>
+<tr><td><a href="https://mp.weixin.qq.com/s/kV14l1m~wbUETSfyGrz3HA" target="_blank">本周动态：美联储加息与增长定调</a></td><td>Kevin策略研究</td><td>环境校验类（env_verify）</td><td>31 次</td><td>2026-12-10 07:30</td></tr>
+<tr><td><a href="https://mp.weixin.qq.com/s/l7hsvulw1cWye~m5KvxpuQ" target="_blank">一图读懂｜AI Agent发展路径</a></td><td>中金点睛</td><td>环境校验类（env_verify）</td><td>47 次</td><td>2026-12-10 07:30</td></tr>
+<tr><td><a href="https://mp.weixin.qq.com/s/-rEMGiDVf-sdVVZKooi1SA" target="_blank">11月非农：意外转负的非农</a></td><td>Kevin策略研究</td><td>环境校验类（env_verify）</td><td>54 次</td><td>2026-12-10 07:30</td></tr>
+<tr><td><a href="https://mp.weixin.qq.com/s/n0nUN1vc1Q0YmH89llk0vA" target="_blank">【宏观策略周论EP93】加息与流动性</a></td><td>Kevin策略研究</td><td>环境校验类（env_verify）</td><td>59 次</td><td>2026-12-10 07:30</td></tr>
+<tr><td><a href="https://mp.weixin.qq.com/s/9g5h5ZsrPQGuXq9V0gLDsg" target="_blank">ETF跟踪 ｜ 宽基指数ETF净流入25亿元</a></td><td>郁见投资</td><td>环境校验类（env_verify）</td><td>61 次</td><td>2026-12-10 07:30</td></tr>
+</table></div>
+<blockquote>
+<p>另有已放弃 71 篇（发布日期超过 5 天，停止自动重试）：环境校验 65 / 链接失效 4 / 正文过短 2。归档见 <code>output/retry_archive.json</code>，不在本清单占版面。</p>
+</blockquote>
+<blockquote>
+<p>抓取对账：2 个信号（url_transcribe_tilde 1 / url_bad_link 1），详见 <code>output/capture_audit.json</code>。</p>
+</blockquote>
+<style>
+.term { border-bottom: 1px dashed #b08fd0; cursor: help; position: relative; }
+.term:hover::after { content: attr(data-tip); position: absolute; left: 0; bottom: 130%; z-index: 99;
+  background: #333; color: #fff; padding: 6px 10px; border-radius: 6px; font-size: 12px; line-height: 1.5;
+  max-width: 340px; width: max-content; white-space: normal; box-shadow: 0 2px 8px rgba(0,0,0,.3); }
+</style>
+<script>
+(function(){
+  const G = {"DR001": "银行间存款类机构隔夜质押式回购加权利率，资金面松紧的核心观测指标", "DR007": "银行间存款类机构7天质押式回购加利率，央行重点关注的市场利率", "社融": "社会融资规模：实体经济从金融体系获得的融资总额，衡量信用扩张力度", "M2": "广义货币供应量，反映全社会货币总量", "M1": "狭义货币供应量（现金+单位活期存款），反映资金活化程度", "PMI": "采购经理指数，50为荣枯线，高于50代表景气扩张", "荣枯线": "PMI 的 50 分界线，之上扩张、之下收缩", "CPI": "居民消费价格指数，衡量通胀水平", "PPI": "工业生产者出厂价格指数，衡量上游工业品价格", "摊余成本法": "按买入成本+应计利息计价的估值方法，净值波动小，与市值法相对", "二永债": "二级资本债与永续债的合称，银行补充资本的信用债品种", "买断式逆回购": "央行买入债券并约定日后卖回的操作，向市场投放中长期流动性", "逆回购": "央行向一级交易商买入债券并约定未来卖回，向市场投放短期流动性", "久期": "债券价格对利率变动的敏感度，久期越长利率风险越大", "资产荒": "优质高收益资产稀缺、资金追逐有限资产的格局", "K型分化": "总量平稳但内部一部分向上、另一部分向下的分化形态", "城投债": "地方政府融资平台发行的债券", "ARR": "年度经常性收入（Annual Recurring Income），SaaS/AI 公司核心景气指标", "REITs": "不动产投资信托基金，以租金等稳定现金流为收益来源", "可转债": "可按约定价格转股的债券，兼具债性与股性", "转债": "可转换债券的简称，可按约定转股，兼具债性与股性", "活跃券": "某期限中成交最活跃、定价基准性最强的国债个券", "MLF": "中期借贷便利，央行向银行投放中期资金的工具，政策利率之一", "LPR": "贷款市场报价利率，银行贷款定价基准", "利差压缩": "信用利差或期限利差缩小，债券相对性价比下降", "利差": "两类债券收益率的差值，常用作估值/风险补偿的度量", "挤仓": "期货近月合约因可交割现货不足导致的逼空行情", "净融资": "新发规模减去到期偿还后的净增量", "止盈": "达到目标收益后卖出锁定利润", "TL": "30年期国债期货合约", "银行间杠杆率": "质押式回购余额/可质押债券托管量，衡量债市杠杆水平", "一致预期": "市场参与者预期的中位数/主流看法，实际偏离时常引发交易", "预期差": "实际情况与市场预期的偏离，超额收益的主要来源", "净值化管理": "资管产品按市价估值、不再刚性兑付的监管要求", "标普500": "美国500家大盘股指数，美股核心宽基", "纳指": "纳斯达克指数，美股科技股代表指数"};
+  const terms = Object.keys(G).sort((a, b) => b.length - a.length);
+  const esc = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  const parts = terms.map(t => /^[A-Za-z0-9]+$/.test(t)
+    ? '(?<![A-Za-z0-9])' + esc(t) + '(?![A-Za-z0-9])' : esc(t));
+  const re = new RegExp(parts.join('|'), 'g');
+  function walk(node){
+    if (node.nodeType === 3){
+      const s = node.textContent;
+      re.lastIndex = 0;
+      if (!re.test(s)) return;
+      re.lastIndex = 0;
+      const frag = document.createDocumentFragment();
+      let last = 0, m;
+      while ((m = re.exec(s))){
+        if (m.index > last) frag.appendChild(document.createTextNode(s.slice(last, m.index)));
+        const sp = document.createElement('span');
+        sp.className = 'term'; sp.textContent = m[0];
+        sp.setAttribute('data-tip', G[m[0]] || '');
+        frag.appendChild(sp);
+        last = m.index + m[0].length;
+      }
+      if (last < s.length) frag.appendChild(document.createTextNode(s.slice(last)));
+      node.parentNode.replaceChild(frag, node);
+    } else if (node.nodeType === 1 && !/^(SCRIPT|STYLE|CODE|A|TEXTAREA|INPUT|SELECT|BUTTON)$/.test(node.tagName)){
+      Array.from(node.childNodes).forEach(walk);
+    }
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', function(){ walk(document.body); });
+  else walk(document.body);
+})();
+</script>
+</body>
+</html>
