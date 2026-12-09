@@ -1,6 +1,399 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "articles": [
+  {
+   "date": "2026-12-09",
+   "title": "信心渐回",
+   "author": "郁见投资",
+   "url": "https://mp.weixin.qq.com/s/S-1teO5tsG67nrpwZ-0BIw",
+   "level": "detail",
+   "viewpoint": "多",
+   "themes": [
+    "A股反弹",
+    "国产算力",
+    "AI应用",
+    "债市"
+   ],
+   "themes_norm": {
+    "main": "AI 产业链",
+    "subs": [
+     "A股",
+     "算力与芯片"
+    ],
+    "cats": [
+     "权益与行业",
+     "AI 产业链",
+     "利率债"
+    ]
+   },
+   "etf_sentiment": {
+    "512480": "多",
+    "588000": "多",
+    "512660": "多"
+   },
+   "scores": {
+    "total": 4.45
+   },
+   "summary": "12-8权益缩量反弹超5200股上涨，资金做多意愿明显，反弹围绕国产算力、AI应用、军工三方向；10年国债盘中创1.536%历史新低后尾盘回升，财政变数是打破债市一致预期的变量",
+   "page": "research_20261209.html"
+  },
+  {
+   "date": "2026-12-09",
+   "title": "收益率曲线倒挂之后",
+   "author": "Kevin策略研究",
+   "url": "https://mp.weixin.qq.com/s/aJNReuG7TaEPnniC9kzNpA",
+   "level": "detail",
+   "viewpoint": "中性",
+   "themes": [
+    "美债曲线倒挂",
+    "美联储加息",
+    "大类资产复盘"
+   ],
+   "themes_norm": {
+    "main": "利率债",
+    "subs": [
+     "美债与海外利率",
+     "美联储"
+    ],
+    "cats": [
+     "利率债",
+     "货币政策与流动性",
+     "策略与配置"
+    ]
+   },
+   "etf_sentiment": {
+    "513100": "空",
+    "518880": "中性",
+    "510300": "中性"
+   },
+   "scores": {
+    "total": 4.4
+   },
+   "summary": "美债2s10s仅20bp临近倒挂，加息进入中后期，衰退与否看美联储转身速度；历史显示纳指倒挂后约1个月有回调压力、黄金先弱后强（2.4个月后转涨），转向契机或在明年一季度",
+   "page": "research_20261209.html"
+  },
+  {
+   "date": "2026-12-09",
+   "title": "信用债不稳态",
+   "author": "郁言债市",
+   "url": "https://mp.weixin.qq.com/s/0dGTRIU9BzJFpellJ6kTQQ",
+   "level": "detail",
+   "viewpoint": "中性",
+   "themes": [
+    "信用债",
+    "理财赎回",
+    "二永债"
+   ],
+   "themes_norm": {
+    "main": "信用债与转债",
+    "subs": [
+     "信用债",
+     "固收产品"
+    ],
+    "cats": [
+     "信用债与转债"
+    ]
+   },
+   "etf_sentiment": {},
+   "scores": {
+    "total": 4.25
+   },
+   "summary": "信用债分层修复但偏离估值成交仍在扩散（理财季末回表+城投债ETF转跌+利率下行遇阻三重脆弱性），防御聚焦中高评级3年以内，二永把握2年/4年骑乘，跟踪基金净买入、城投债ETF、10Y国开三信号",
+   "page": "research_20261209.html"
+  },
+  {
+   "date": "2026-12-09",
+   "title": "中金：联合解读中央政治局会议",
+   "author": "中金点睛",
+   "url": "https://mp.weixin.qq.com/s/1FkbllnkWWZ0MVdrD5Ol7w",
+   "level": "detail",
+   "viewpoint": "多",
+   "themes": [
+    "政治局会议",
+    "宏观政策",
+    "稳市机制",
+    "债市"
+   ],
+   "themes_norm": {
+    "main": "其他",
+    "subs": [
+     "增长与景气",
+     "债市策略"
+    ],
+    "cats": [
+     "其他",
+     "宏观经济",
+     "利率债"
+    ]
+   },
+   "etf_sentiment": {
+    "510300": "多",
+    "511090": "多",
+    "512690": "多"
+   },
+   "scores": {
+    "total": 4.2
+   },
+   "summary": "政治局定调2027双主线「提效率+防风险」：财政增量温和重提效、货币适度宽松、稳市机制首次写入年末部署、防风险前移地产城投；A股中期不必悲观，固收看好债牛与30年国债，食饮处核心配置窗口",
+   "page": "research_20261209.html"
+  },
+  {
+   "date": "2026-12-09",
+   "title": "定调2027楼市！政治局会议的新思路",
+   "author": "泽平宏观展望",
+   "url": "https://mp.weixin.qq.com/s/cl7SK5jHUoeJs6ajNc3FaA",
+   "level": "detail",
+   "viewpoint": "多",
+   "themes": [
+    "房地产",
+    "政治局会议"
+   ],
+   "themes_norm": {
+    "main": "宏观经济",
+    "subs": [
+     "地产与楼市"
+    ],
+    "cats": [
+     "宏观经济",
+     "其他"
+    ]
+   },
+   "etf_sentiment": {
+    "512200": "多"
+   },
+   "scores": {
+    "total": 3.85
+   },
+   "summary": "政治局时隔2年再单独部署房地产，从「稳定」到「努力稳住」；2027楼市二八分化，人口流入核心城市核心区域企稳回暖、三四线去库存承压，需求端放松限购/贴息与供给端收储/融资支持将继续落地",
+   "page": "research_20261209.html"
+  },
+  {
+   "date": "2026-12-09",
+   "title": "中金 | 中国酒店业：不一样的复苏，一样的成长",
+   "author": "中金点睛",
+   "url": "https://mp.weixin.qq.com/s/_LDWk0n1QjKv7zsKfjJOzg",
+   "level": "detail",
+   "viewpoint": "多",
+   "themes": [
+    "酒店业",
+    "消费复苏"
+   ],
+   "themes_norm": {
+    "main": "宏观经济",
+    "subs": [
+     "内需与消费"
+    ],
+    "cats": [
+     "其他",
+     "宏观经济"
+    ]
+   },
+   "etf_sentiment": {},
+   "scores": {
+    "total": 3.8
+   },
+   "summary": "供给增速收窄驱动的酒店业新上行周期开启：固投-17%传导至供给端，2027年OCC回升、RevPAR全年转正；龙头下行末期提份额（中国连锁化率42% vs 美国73%仍有大空间）、上行初期放业绩，布局窗口在OCC降幅收窄而ADR未修复阶段",
+   "page": "research_20261209.html"
+  },
+  {
+   "date": "2026-12-09",
+   "title": "出口减速中的反向修复（2027年出口展望）",
+   "author": "川阅全球宏观",
+   "url": "https://mp.weixin.qq.com/s/XkevyxIqYVzI7HjB8RjTKA",
+   "level": "detail",
+   "viewpoint": "中性",
+   "themes": [
+    "出口",
+    "AI产业链",
+    "宏观展望"
+   ],
+   "themes_norm": {
+    "main": "宏观经济",
+    "subs": [
+     "海外宏观",
+     "产业链全景"
+    ],
+    "cats": [
+     "宏观经济",
+     "AI 产业链"
+    ]
+   },
+   "etf_sentiment": {},
+   "scores": {
+    "total": 3.65
+   },
+   "summary": "2027名义出口增速回落至约15%但呈反向修复：量价再平衡（实际出口支撑更扎实）、AI出口降速非AI高端制造托底、进口回落快于出口使净出口拉动延续——「增速下台阶、质量上台阶」",
+   "page": "research_20261209.html"
+  },
+  {
+   "date": "2026-12-09",
+   "title": "美元：通胀即将接受检验",
+   "author": "早安汇市",
+   "url": "https://mp.weixin.qq.com/s/zJoGyQ88Q-YPJH6HEfApZQ",
+   "level": "brief",
+   "viewpoint": "中性",
+   "themes": [
+    "美联储加息",
+    "美国通胀",
+    "外汇"
+   ],
+   "themes_norm": {
+    "main": "货币政策与流动性",
+    "subs": [
+     "美联储",
+     "汇率与美元"
+    ],
+    "cats": [
+     "货币政策与流动性",
+     "商品与外汇"
+    ]
+   },
+   "etf_sentiment": {},
+   "scores": {
+    "total": 3.55
+   },
+   "summary": "本周美国CPI重要性超FOMC：11月CPI环比或转负（能源回落），通胀内生性迎检验；2027年通胀预测区间2-3%，CPI跌破3%是联储观望条件；欧元澳元英镑或低位反弹",
+   "page": "research_20261209.html"
+  },
+  {
+   "date": "2026-12-09",
+   "title": "信用跨年行情将如何演绎？",
+   "author": "固收亮话",
+   "url": "https://mp.weixin.qq.com/s/2wPtYBMp3aBV7gxH9Ukv4Q",
+   "level": "brief",
+   "viewpoint": "中性",
+   "themes": [
+    "信用债",
+    "跨年行情"
+   ],
+   "themes_norm": {
+    "main": "信用债与转债",
+    "subs": [
+     "信用债"
+    ],
+    "cats": [
+     "信用债与转债",
+     "其他"
+    ]
+   },
+   "etf_sentiment": {},
+   "scores": {
+    "total": 3.4
+   },
+   "summary": "历史12月跨年行情利率先行、信用滞后（政治局T+20后3-5Y信用平均下行10-15bp）；组合保持2-3年中等久期防守，关注理财破净率15%续升与债基赎回企稳信号（与《信用债不稳态》同题）",
+   "page": "research_20261209.html"
+  },
+  {
+   "date": "2026-12-09",
+   "title": "信用调整何时休？",
+   "author": "固收荷语",
+   "url": "https://mp.weixin.qq.com/s/UvfEBQ0B63Pi9SR52ge8Ng",
+   "level": "brief",
+   "viewpoint": "中性",
+   "themes": [
+    "信用债",
+    "历史复盘"
+   ],
+   "themes_norm": {
+    "main": "信用债与转债",
+    "subs": [
+     "信用债",
+     "市场情绪"
+    ],
+    "cats": [
+     "信用债与转债",
+     "策略与配置"
+    ]
+   },
+   "etf_sentiment": {},
+   "scores": {
+    "total": 3.4
+   },
+   "summary": "对比2020永煤与2022理财赎回：本轮华发未实质违约、市场已提前演绎全流程，但利差极薄使情绪脆弱；普信修复较慢尤其弱资质长端，可关注3-5Y二永波段（与《信用债不稳态》同题）",
+   "page": "research_20261209.html"
+  },
+  {
+   "date": "2026-12-09",
+   "title": "信用债2027年展望：信用利差波动与分化",
+   "author": "中金固定收益研究",
+   "url": "https://mp.weixin.qq.com/s/HEarEq2bmqzkDuzJP6AJrw",
+   "level": "brief",
+   "viewpoint": "中性",
+   "themes": [
+    "信用债",
+    "2027展望"
+   ],
+   "themes_norm": {
+    "main": "信用债与转债",
+    "subs": [
+     "信用债",
+     "大类资产"
+    ],
+    "cats": [
+     "信用债与转债",
+     "策略与配置"
+    ]
+   },
+   "etf_sentiment": {},
+   "scores": {
+    "total": 3.0
+   },
+   "summary": "2027信用利差波动与分化：城投化债收官后偿债压力增加、低资质利差易上难下；资产荒延续但赎回扰动下波动较大、难以压回三季度低点，防御策略谨慎下沉（与《信用债不稳态》同题）",
+   "page": "research_20261209.html"
+  },
+  {
+   "date": "2026-12-09",
+   "title": "无解的阳谋：加大投入，以开源模型引领AI革命，搞垮美国经济",
+   "author": "丹湖渔翁",
+   "url": "https://mp.weixin.qq.com/s/AWBvLPwd9SjB0-v_KYlcYw",
+   "level": "brief",
+   "viewpoint": "多",
+   "themes": [
+    "中美AI博弈",
+    "科技自主"
+   ],
+   "themes_norm": {
+    "main": "AI 产业链",
+    "subs": [
+     "算力与芯片",
+     "科技成长"
+    ],
+    "cats": [
+     "AI 产业链",
+     "权益与行业"
+    ]
+   },
+   "etf_sentiment": {
+    "512480": "多"
+   },
+   "scores": {
+    "total": 2.7
+   },
+   "summary": "中国举国加大AI投入构成「无解阳谋」：美国跟进军备竞赛则利率与循环融资风险更高，不跟进则被开源生态反超，2028-2030年硬件产能扩张冲击美AI产业与美元体系；宏大叙事无直接交易标的",
+   "page": "research_20261209.html"
+  },
+  {
+   "date": "2026-12-09",
+   "title": "【瞎扯】为什么现在出口没法致富？",
+   "author": "吐槽吖",
+   "url": "https://mp.weixin.qq.com/s/nv1JHCjdWiij6C3ZU9xltw",
+   "level": "archived",
+   "viewpoint": "中性",
+   "themes": [],
+   "themes_norm": {
+    "main": "其他",
+    "subs": [],
+    "cats": [
+     "其他"
+    ]
+   },
+   "etf_sentiment": {},
+   "scores": {
+    "total": 2.15
+   },
+   "summary": "出口火热但居民钱包空：资本密集化、涨价集中在少数环节、出口单马车无法拉动消费——通俗演绎与川阅出口展望形成互补视角，无数据无标的",
+   "page": "research_20261209.html"
+  },
   {
    "date": "2026-12-08",
    "title": "【中金固收】政策基调再度强化，货币政策宽松及债牛可期——政治局会议点评",
