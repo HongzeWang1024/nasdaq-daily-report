@@ -1,34 +1,34 @@
 {
- "updated": "2026-12-09",
- "date": "2026-12-09",
- "sentiment_index": 86.0,
+ "updated": "2026-12-10",
+ "date": "2026-12-10",
+ "sentiment_index": 63.0,
  "risk_level": {
   "level": "高",
-  "score": 66,
+  "score": 100,
   "cats": {
-   "宏观流动性": 8.8,
-   "地缘政治": 3.0,
-   "板块情绪": 1.5,
+   "宏观流动性": 7.8,
+   "地缘政治": 0.0,
+   "板块情绪": 13.1,
    "估值水平": 0.0
   },
   "advice": "⚠ 风险等级偏高，防御关注：511090（30年国债）、518880（黄金）"
  },
  "scores": [
   {
-   "code": "588000",
-   "name": "科创50",
+   "code": "512480",
+   "name": "半导体",
    "grade": "关注",
-   "score": 77,
-   "delta": null,
+   "score": 80,
+   "delta": 8,
    "bull": 1,
    "bear": 0,
    "neutral": 0
   },
   {
-   "code": "512660",
-   "name": "军工",
+   "code": "513130",
+   "name": "",
    "grade": "关注",
-   "score": 77,
+   "score": 76,
    "delta": null,
    "bull": 1,
    "bear": 0,
@@ -38,68 +38,28 @@
    "code": "511090",
    "name": "30年国债",
    "grade": "关注",
-   "score": 76,
-   "delta": 0,
-   "bull": 1,
-   "bear": 0,
-   "neutral": 0
-  },
-  {
-   "code": "512690",
-   "name": "酒",
-   "grade": "关注",
-   "score": 76,
-   "delta": 2,
-   "bull": 1,
-   "bear": 0,
-   "neutral": 0
-  },
-  {
-   "code": "512200",
-   "name": "",
-   "grade": "关注",
-   "score": 73,
-   "delta": null,
-   "bull": 1,
-   "bear": 0,
-   "neutral": 0
-  },
-  {
-   "code": "512480",
-   "name": "半导体",
-   "grade": "关注",
-   "score": 72,
-   "delta": -6,
+   "score": 68,
+   "delta": -8,
    "bull": 2,
    "bear": 0,
-   "neutral": 0
-  },
-  {
-   "code": "510300",
-   "name": "沪深300",
-   "grade": "关注",
-   "score": 66,
-   "delta": 19,
-   "bull": 1,
-   "bear": 0,
-   "neutral": 1
-  },
-  {
-   "code": "518880",
-   "name": "黄金",
-   "grade": "观望",
-   "score": 57,
-   "delta": 1,
-   "bull": 0,
-   "bear": 0,
-   "neutral": 1
+   "neutral": 2
   },
   {
    "code": "513100",
    "name": "纳指",
    "grade": "规避",
-   "score": 37,
-   "delta": -17,
+   "score": 51,
+   "delta": 14,
+   "bull": 0,
+   "bear": 1,
+   "neutral": 1
+  },
+  {
+   "code": "518880",
+   "name": "黄金",
+   "grade": "规避",
+   "score": 39,
+   "delta": -18,
    "bull": 0,
    "bear": 1,
    "neutral": 0
