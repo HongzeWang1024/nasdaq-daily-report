@@ -1,6 +1,388 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "articles": [
+  {
+   "date": "2026-12-10",
+   "title": "港股五问 | 建投宏观 · 周君芝团队",
+   "author": "CSC研究 宏观团队",
+   "url": "https://mp.weixin.qq.com/s/S-t9msoOOecNN4L60q-JvQ",
+   "level": "detail",
+   "viewpoint": "多",
+   "themes": [
+    "港股",
+    "红利资产"
+   ],
+   "themes_norm": {
+    "main": "权益与行业",
+    "subs": [
+     "港股",
+     "红利与防御"
+    ],
+    "cats": [
+     "权益与行业"
+    ]
+   },
+   "etf_sentiment": {
+    "513130": "多"
+   },
+   "scores": {
+    "total": 4.25
+   },
+   "summary": "港股估值处历史极低（恒指PE 10.1、资讯科技分位0.20%），盈利预期充分下修、融资虹吸降温、险资新规利好高股息，港股或是未来三年最值得关注的风险资产。",
+   "page": "research_20261210.html"
+  },
+  {
+   "date": "2026-12-10",
+   "title": "美联储加息25Bp，暗示2027年再加至少2次，但分歧巨大",
+   "author": "丹湖渔翁",
+   "url": "https://mp.weixin.qq.com/s/73IiN1ejpweJrpgeeoWMlQ",
+   "level": "detail",
+   "viewpoint": "空",
+   "themes": [
+    "海外货币政策",
+    "贵金属"
+   ],
+   "themes_norm": {
+    "main": "货币政策与流动性",
+    "subs": [
+     "央行操作",
+     "黄金"
+    ],
+    "cats": [
+     "货币政策与流动性",
+     "商品与外汇"
+    ]
+   },
+   "etf_sentiment": {
+    "513100": "空",
+    "518880": "空"
+   },
+   "scores": {
+    "total": 4.15
+   },
+   "summary": "FOMC加息25bp符合预期，但点阵图暗示2027年再加息至少2次（8人主张3次）、核心PCE中值2.7%显示通胀顽固，鹰派超预期，美债收益率上行、黄金白银跳水、美股调整。",
+   "page": "research_20261210.html"
+  },
+  {
+   "date": "2026-12-10",
+   "title": "30年国债，类6月科技",
+   "author": "郁见投资",
+   "url": "https://mp.weixin.qq.com/s/C46P3gY6TS3cZv-BUIaDHQ",
+   "level": "detail",
+   "viewpoint": "多",
+   "themes": [
+    "利率债",
+    "A股策略"
+   ],
+   "themes_norm": {
+    "main": "利率债",
+    "subs": [
+     "国债与利率",
+     "A股"
+    ],
+    "cats": [
+     "利率债",
+     "权益与行业"
+    ]
+   },
+   "etf_sentiment": {
+    "511090": "中性",
+    "512480": "多"
+   },
+   "scores": {
+    "total": 4.15
+   },
+   "summary": "30年国债破2加速至1.96%、10年1.54%，午后券商翻多大额增持；多头情绪快速发酵'类6月科技行情'，博弈空间尚存但波动加大，关注央行纠偏与信用风险赎回；权益缩量至1.43万亿，国产半导体与网络安全逆势走强。",
+   "page": "research_20261210.html"
+  },
+  {
+   "date": "2026-12-10",
+   "title": "\"价\"定明年出口：从AI量价拆解看2027年外需弹性——11月进出口数据点评",
+   "author": "一瑜中的",
+   "url": "https://mp.weixin.qq.com/s/U-3zeg-ZVGzLSz4R2HuIgQ",
+   "level": "detail",
+   "viewpoint": "中性",
+   "themes": [
+    "出口",
+    "AI产业链"
+   ],
+   "themes_norm": {
+    "main": "宏观经济",
+    "subs": [
+     "海外宏观",
+     "产业链全景"
+    ],
+    "cats": [
+     "宏观经济",
+     "AI 产业链"
+    ]
+   },
+   "etf_sentiment": {},
+   "scores": {
+    "total": 3.95
+   },
+   "summary": "11月出口+30.2%边际回落，AI产品是核心引擎（量+18.3%、价+33.6%）；2027年出口中枢取决于AI价格弹性，三情景对应9.8%/6.1%/12.0%，非AI出口受全球紧缩压制或回落至7.3%。",
+   "page": "research_20261210.html"
+  },
+  {
+   "date": "2026-12-10",
+   "title": "AI 数据中心：错位与归位（国联民生宏观林彦）",
+   "author": "川阅全球宏观",
+   "url": "https://mp.weixin.qq.com/s/2Brfom2VLUQk2FrWlw5Z8Q",
+   "level": "detail",
+   "viewpoint": "中性",
+   "themes": [
+    "AI产业链",
+    "美国经济"
+   ],
+   "themes_norm": {
+    "main": "AI 产业链",
+    "subs": [
+     "产业链全景",
+     "增长与景气"
+    ],
+    "cats": [
+     "AI 产业链",
+     "宏观经济"
+    ]
+   },
+   "etf_sentiment": {
+    "513100": "中性"
+   },
+   "scores": {
+    "total": 3.8
+   },
+   "summary": "美国数据中心症结在收益与成本错位：增长集中于建设期、州减税回本需约18年、居民电费+5.2%；CoreWeave债务475亿美元与英伟达1180亿担保上限是AI链尾部风险关键，设备折旧侵蚀税基将钝化地方支持。",
+   "page": "research_20261210.html"
+  },
+  {
+   "date": "2026-12-10",
+   "title": "【中金固收】产业投资结构变化对居民部门收入和债务杠杆的影响逻辑",
+   "author": "中金固定收益研究",
+   "url": "https://mp.weixin.qq.com/s/8gyl84p9W3kNVSdwXZibUA",
+   "level": "detail",
+   "viewpoint": "多",
+   "themes": [
+    "宏观经济",
+    "利率债",
+    "内需消费"
+   ],
+   "themes_norm": {
+    "main": "宏观经济",
+    "subs": [
+     "增长与景气",
+     "国债与利率"
+    ],
+    "cats": [
+     "宏观经济",
+     "利率债"
+    ]
+   },
+   "etf_sentiment": {
+    "511090": "多"
+   },
+   "scores": {
+    "total": 3.8
+   },
+   "summary": "固投'设备工器具高增vs建安负增'的结构分化通过K型循环压制中位数收入与劳动密集型行业，居民需求温和增长、债牛延续，预计2027年底10年国债1.2-1.4%、1年存单1.0-1.2%。",
+   "page": "research_20261210.html"
+  },
+  {
+   "date": "2026-12-10",
+   "title": "【华泰固收】食品拖累，输入性通胀降温——2026年11月通胀点评",
+   "author": "华泰证券固收研究",
+   "url": "https://mp.weixin.qq.com/s/pYXiLwF8tQIbcGFOT1sTKg",
+   "level": "detail",
+   "viewpoint": "中性",
+   "themes": [
+    "通胀",
+    "利率债"
+   ],
+   "themes_norm": {
+    "main": "宏观经济",
+    "subs": [
+     "通胀与物价",
+     "国债与利率"
+    ],
+    "cats": [
+     "宏观经济",
+     "利率债"
+    ]
+   },
+   "etf_sentiment": {
+    "511090": "中性"
+   },
+   "scores": {
+    "total": 3.8
+   },
+   "summary": "11月CPI+0.6%/PPI+5.3%，食品拖累加大、输入性通胀边际拐点初现，内生需求仍弱；明年PPI中枢回落，债市年末为配置盘托底的结构性行情、弹性受限，警惕低利率高拥挤度波动。",
+   "page": "research_20261210.html"
+  },
+  {
+   "date": "2026-12-10",
+   "title": "出口增速或见拐点",
+   "author": "郁言债市",
+   "url": "https://mp.weixin.qq.com/s/r_uomTdR0jenTaXR6-WIJg",
+   "level": "brief",
+   "viewpoint": "中性",
+   "themes": [
+    "出口"
+   ],
+   "themes_norm": {
+    "main": "宏观经济",
+    "subs": [
+     "海外宏观"
+    ],
+    "cats": [
+     "宏观经济"
+    ]
+   },
+   "etf_sentiment": {},
+   "scores": {
+    "total": 3.1
+   },
+   "summary": "11月出口+30.2%回落5pct，对韩拉美放缓、对美加快，汽车船舶对冲电子产品拖累；12月基数抬升+新出口订单连续两月荣枯线下，出口增速或温和回落（与《\"价\"定明年出口》同题，降级速览）。",
+   "page": "research_20261210.html"
+  },
+  {
+   "date": "2026-12-10",
+   "title": "人民币波动率反弹上行",
+   "author": "早安汇市",
+   "url": "https://mp.weixin.qq.com/s/FF_0tMSaT5nmqYaRKs0ybQ",
+   "level": "brief",
+   "viewpoint": "中性",
+   "themes": [
+    "人民币汇率"
+   ],
+   "themes_norm": {
+    "main": "商品与外汇",
+    "subs": [
+     "汇率与美元"
+    ],
+    "cats": [
+     "商品与外汇"
+    ]
+   },
+   "etf_sentiment": {},
+   "scores": {
+    "total": 3.1
+   },
+   "summary": "1年期USDCNH隐含波动率2.80%→3.30%、6个月25D RR由负转正，一致升值预期松动、购汇套保需求浮现，但单月顺差千亿美金支撑下难言趋势逆转，等待右侧行情。",
+   "page": "research_20261210.html"
+  },
+  {
+   "date": "2026-12-10",
+   "title": "QDII基金如何\"穿过周期\"？",
+   "author": "固收亮话",
+   "url": "https://mp.weixin.qq.com/s/NpmGHN1ANlAWIqvdsF4RiA",
+   "level": "brief",
+   "viewpoint": "中性",
+   "themes": [
+    "QDII美元债"
+   ],
+   "themes_norm": {
+    "main": "商品与外汇",
+    "subs": [
+     "汇率与美元"
+    ],
+    "cats": [
+     "商品与外汇"
+    ]
+   },
+   "etf_sentiment": {},
+   "scores": {
+    "total": 2.8
+   },
+   "summary": "QDII债基中资债占比49.8%超美债成第一大类、美债久期拉长至11.38年；美元债超额需从汇率/久期/券种三维度挖掘，锁汇理论成本约0.72%年化，无明确方向时应控制汇率风险。",
+   "page": "research_20261210.html"
+  },
+  {
+   "date": "2026-12-10",
+   "title": "在扰动中布局，等待新突破。",
+   "author": "虎投虎脑Tips",
+   "url": "https://mp.weixin.qq.com/s/BTUtwJE3L_12wuQsBs4isA",
+   "level": "brief",
+   "viewpoint": "中性",
+   "themes": [
+    "国内债市",
+    "海外货币政策",
+    "A股策略"
+   ],
+   "themes_norm": {
+    "main": "利率债",
+    "subs": [
+     "债市策略",
+     "央行操作"
+    ],
+    "cats": [
+     "利率债",
+     "货币政策与流动性",
+     "权益与行业"
+    ]
+   },
+   "etf_sentiment": {
+    "511090": "多"
+   },
+   "scores": {
+    "total": 2.6
+   },
+   "summary": "市场等周五中央经济工作会议通稿打开'适度宽松'与利率中枢下移想象空间，TL 118.40上方保持多头底仓；任何扰动均为交易/配置盘介入时机；黄金震荡等FOMC，或走出独立行情。",
+   "page": "research_20261210.html"
+  },
+  {
+   "date": "2026-12-10",
+   "title": "微软股价40年1.2万倍！AI浪潮刚刚开始",
+   "author": "泽平宏观展望",
+   "url": "https://mp.weixin.qq.com/s/p0HsnE-mkltFxBVdwlIt0w",
+   "level": "archived",
+   "viewpoint": "多",
+   "themes": [
+    "AI产业链"
+   ],
+   "themes_norm": {
+    "main": "AI 产业链",
+    "subs": [
+     "产业链全景"
+    ],
+    "cats": [
+     "AI 产业链"
+    ]
+   },
+   "etf_sentiment": {
+    "513100": "多"
+   },
+   "scores": {
+    "total": 2.0
+   },
+   "summary": "长期主义叙事：微软1.2万倍、AI属康波级机会，分卖铲子与超级应用两波，七大应用空间巨大；无增量数据与节奏指引。",
+   "page": "research_20261210.html"
+  },
+  {
+   "date": "2026-12-10",
+   "title": "【瞎扯】当城投的信用成了谜",
+   "author": "吐槽吖",
+   "url": "https://mp.weixin.qq.com/s/JlfzDTGU7AZic9KBvGr-Ew",
+   "level": "archived",
+   "viewpoint": "空",
+   "themes": [
+    "城投信用"
+   ],
+   "themes_norm": {
+    "main": "信用债与转债",
+    "subs": [
+     "城投与化债"
+    ],
+    "cats": [
+     "信用债与转债"
+    ]
+   },
+   "etf_sentiment": {},
+   "scores": {
+    "total": 1.85
+   },
+   "summary": "城投风险案例汇总：HF被执行15.1亿、HN省定融逾期86起、KXC百亿资金占用将开路演说明会；债市宽松流动性未传导至弱资质城投（风险细节已纳入今日核心风险段）。",
+   "page": "research_20261210.html"
+  },
   {
    "date": "2026-12-09",
    "title": "信心渐回",
