@@ -1,6 +1,435 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "articles": [
+  {
+   "date": "2026-12-11",
+   "title": "《硬件技术管制多边协调法案》面临表决，半导体设备封锁升级",
+   "author": "DeepVan的逃生地牢",
+   "url": "https://mp.weixin.qq.com/s/xXu4qwnUgnSLBMB5RvVvtg",
+   "level": "detail",
+   "viewpoint": "多",
+   "themes": [
+    "半导体制裁与国产替代"
+   ],
+   "themes_norm": {
+    "main": "AI 产业链",
+    "subs": [
+     "算力与芯片"
+    ],
+    "cats": [
+     "AI 产业链"
+    ]
+   },
+   "etf_sentiment": {
+    "512480": "多"
+   },
+   "scores": {
+    "total": 4.8
+   },
+   "summary": "MATCH法案随NDAA进入最终表决：管制升级为全国性禁令+存量售后断供+先进封装扩围，国产设备替代强化；博通XPU同比+270%、上调FY2027 AI指引至1250亿美元",
+   "page": "research_20261211.html"
+  },
+  {
+   "date": "2026-12-11",
+   "title": "美联储还不打算停手",
+   "author": "Kevin策略研究",
+   "url": "https://mp.weixin.qq.com/s/RhWL7XvEQ3N-fWseCN1MSA",
+   "level": "detail",
+   "viewpoint": "观望",
+   "themes": [
+    "美联储FOMC与2027加息路径"
+   ],
+   "themes_norm": {
+    "main": "货币政策与流动性",
+    "subs": [
+     "美联储"
+    ],
+    "cats": [
+     "货币政策与流动性"
+    ]
+   },
+   "etf_sentiment": {
+    "513100": "中性",
+    "518880": "多"
+   },
+   "scores": {
+    "total": 4.5
+   },
+   "summary": "加息进入尾声：基本面不支持大幅连续加息，美股需耐心、中期不悲观（2027年底标普8100-8500），黄金等待曲线倒挂催化、合理中枢3700-4100美元/盎司",
+   "page": "research_20261211.html"
+  },
+  {
+   "date": "2026-12-11",
+   "title": "【中金固收】货币宽松为稳内需护航，降准降息或增加债牛空间——2026年中央经济工作会议点评",
+   "author": "中金固定收益研究",
+   "url": "https://mp.weixin.qq.com/s/RQOc2rmx4b0PW0Q9wtqDMw",
+   "level": "detail",
+   "viewpoint": "多",
+   "themes": [
+    "中央经济工作会议定调2027",
+    "债市年末行情"
+   ],
+   "themes_norm": {
+    "main": "宏观经济",
+    "subs": [
+     "增长与景气",
+     "债市策略"
+    ],
+    "cats": [
+     "宏观经济",
+     "利率债"
+    ]
+   },
+   "etf_sentiment": {
+    "511090": "多"
+   },
+   "scores": {
+    "total": 4.5
+   },
+   "summary": "中央经济工作会议定调积极、货币表述更积极，预计2027年降息1-2次、曲线中枢下移，30年国债是价值洼地、30Y-10Y利差有望压缩，建议积极配置",
+   "page": "research_20261211.html"
+  },
+  {
+   "date": "2026-12-11",
+   "title": "张瑜：以\"稳\"制动——八句话学习中央经济工作会议",
+   "author": "一瑜中的",
+   "url": "https://mp.weixin.qq.com/s/sJWzx_WhZBHvNpDhayWwuA",
+   "level": "detail",
+   "viewpoint": "中性",
+   "themes": [
+    "中央经济工作会议定调2027"
+   ],
+   "themes_norm": {
+    "main": "宏观经济",
+    "subs": [
+     "增长与景气"
+    ],
+    "cats": [
+     "宏观经济"
+    ]
+   },
+   "etf_sentiment": {
+    "159928": "多",
+    "511090": "多"
+   },
+   "scores": {
+    "total": 4.5
+   },
+   "summary": "\"以稳\"制动：总量克制、规则强化，政策不确定性趋势性下降是中期利好；投资抓109项重大工程/六张网/无形资产，下游供需增速差处历史高位建议关注消费龙头",
+   "page": "research_20261211.html"
+  },
+  {
+   "date": "2026-12-11",
+   "title": "【华泰资产配置】年末全球流动性环境跟踪与展望",
+   "author": "华泰证券固收研究",
+   "url": "https://mp.weixin.qq.com/s/TXF7P7V_fsMegWYkH1pm6Q",
+   "level": "detail",
+   "viewpoint": "观望",
+   "themes": [
+    "债市年末行情",
+    "全球流动性"
+   ],
+   "themes_norm": {
+    "main": "利率债",
+    "subs": [
+     "债市策略",
+     "流动性"
+    ],
+    "cats": [
+     "利率债",
+     "货币政策与流动性"
+    ]
+   },
+   "etf_sentiment": {
+    "518880": "多",
+    "512480": "多",
+    "513130": "多",
+    "511090": "中性",
+    "510300": "中性"
+   },
+   "scores": {
+    "total": 4.3
+   },
+   "summary": "年末全球流动性收紧但未升级为系统性美元荒，压力最大阶段或已过去、RMP重启预期升温；控制仓位等待加息暂缓信号，明年一季度关注美元走弱下黄金/港股反弹契机",
+   "page": "research_20261211.html"
+  },
+  {
+   "date": "2026-12-11",
+   "title": "2027经济工作聚焦六大问题，统筹近中远",
+   "author": "郁见投资",
+   "url": "https://mp.weixin.qq.com/s/xWmqzIBrg8lTmmJ1Epv7Gw",
+   "level": "brief",
+   "viewpoint": "多",
+   "themes": [
+    "中央经济工作会议定调2027",
+    "债市年末行情"
+   ],
+   "themes_norm": {
+    "main": "宏观经济",
+    "subs": [
+     "增长与景气",
+     "债市策略"
+    ],
+    "cats": [
+     "宏观经济",
+     "利率债"
+    ]
+   },
+   "etf_sentiment": {
+    "511090": "多",
+    "159928": "多"
+   },
+   "scores": {
+    "total": 4.2
+   },
+   "summary": "财政从\"必要\"到\"适当\"（2027力度持平或略低、准财政发力）、降准降息保留但门槛较高；债市10/30年国债或向下突破1.50%/1.90%，警惕极致化后止盈与监管纠偏；题材关注数字人民币、种业、网络安全（与《货币宽松为稳内需护航》同题）",
+   "page": "research_20261211.html"
+  },
+  {
+   "date": "2026-12-11",
+   "title": "Fed鹰派加息，短端或见顶",
+   "author": "郁言债市",
+   "url": "https://mp.weixin.qq.com/s/_ZVUAIFXu5afU5U5AfOqdg",
+   "level": "brief",
+   "viewpoint": "中性",
+   "themes": [
+    "美联储FOMC与2027加息路径"
+   ],
+   "themes_norm": {
+    "main": "货币政策与流动性",
+    "subs": [
+     "美联储"
+    ],
+    "cats": [
+     "货币政策与流动性"
+    ]
+   },
+   "etf_sentiment": {},
+   "scores": {
+    "total": 4.1
+   },
+   "summary": "点阵图隐含2027年加息50bp但会前已基本计入，短端美债利率或已见顶、2-5年率先受益，10年美债或在加息周期接近尾声时见顶；中性利率上移制约长端下行空间（与《美联储还不打算停手》同题）",
+   "page": "research_20261211.html"
+  },
+  {
+   "date": "2026-12-11",
+   "title": "中金：以鹰派加息，换市场信心",
+   "author": "中金点睛",
+   "url": "https://mp.weixin.qq.com/s/o5qdjNySq3Px8240hlqB6Q",
+   "level": "detail",
+   "viewpoint": "中性",
+   "themes": [
+    "美联储FOMC与2027加息路径"
+   ],
+   "themes_norm": {
+    "main": "货币政策与流动性",
+    "subs": [
+     "美联储"
+    ],
+    "cats": [
+     "货币政策与流动性"
+    ]
+   },
+   "etf_sentiment": {},
+   "scores": {
+    "total": 3.9
+   },
+   "summary": "鹰派表态意在换取市场信心，加息指引是\"期权式\"保险，通胀外生冲击2027年消退后可能成为\"鹰派的顶点\"；大幅加息无法抑制AI驱动通胀，缩表是更合适的紧缩工具",
+   "page": "research_20261211.html"
+  },
+  {
+   "date": "2026-12-11",
+   "title": "经济工作会议：政策取向的四个判断（国联民生宏观陶川）",
+   "author": "川阅全球宏观",
+   "url": "https://mp.weixin.qq.com/s/v8xjDTZk1wYLm0cV-rUYLA",
+   "level": "brief",
+   "viewpoint": "中性",
+   "themes": [
+    "中央经济工作会议定调2027"
+   ],
+   "themes_norm": {
+    "main": "宏观经济",
+    "subs": [
+     "增长与景气"
+    ],
+    "cats": [
+     "宏观经济"
+    ]
+   },
+   "etf_sentiment": {
+    "510300": "中性",
+    "511090": "多"
+   },
+   "scores": {
+    "total": 3.9
+   },
+   "summary": "困难重新定性为转型期常态约束、总量克制规则强化，政策不确定性趋势性下降；2027年产业机会在\"循环的接口处\"——科技金融、AI产业化落地、价格秩序修复下的龙头格局；择时价值下降、结构价值上升（与《以\"稳\"制动》同题）",
+   "page": "research_20261211.html"
+  },
+  {
+   "date": "2026-12-11",
+   "title": "新提法！中央经济工作会议传递十大信号",
+   "author": "泽平宏观展望",
+   "url": "https://mp.weixin.qq.com/s/A0nTCqSIwMUieykAxVm9oA",
+   "level": "brief",
+   "viewpoint": "多",
+   "themes": [
+    "中央经济工作会议定调2027",
+    "半导体制裁与国产替代"
+   ],
+   "themes_norm": {
+    "main": "宏观经济",
+    "subs": [
+     "增长与景气",
+     "算力与芯片"
+    ],
+    "cats": [
+     "宏观经济",
+     "AI 产业链"
+    ]
+   },
+   "etf_sentiment": {
+    "512480": "多",
+    "159928": "多",
+    "512200": "中性"
+   },
+   "scores": {
+    "total": 3.8
+   },
+   "summary": "十大信号：预计2027赤字率4.0-4.2%、财政及准财政占GDP 8.5-9.4%；就业升格国家战略、AI替代初级岗位（客服替代率约85%）首次写入；科技是发展主线、国产替代+AI应用两大主线；稳市机制事关大局（与《以\"稳\"制动》同题）",
+   "page": "research_20261211.html"
+  },
+  {
+   "date": "2026-12-11",
+   "title": "FOMC：鹰派加息，V型反转",
+   "author": "早安汇市",
+   "url": "https://mp.weixin.qq.com/s/TVX3wZLBlSiVQn4G4UePIQ",
+   "level": "brief",
+   "viewpoint": "中性",
+   "themes": [
+    "美联储FOMC与2027加息路径"
+   ],
+   "themes_norm": {
+    "main": "货币政策与流动性",
+    "subs": [
+     "美联储"
+    ],
+    "cats": [
+     "货币政策与流动性"
+    ]
+   },
+   "etf_sentiment": {},
+   "scores": {
+    "total": 3.6
+   },
+   "summary": "市场3小时内回吐全部鹰派定价，\"鹰派路径×鸽派沟通\"的预期再平衡；美元指数见顶为时尚早，今晚CPI是\"沃什折价\"的第一次真实压力测试（与《美联储还不打算停手》同题，侧重外汇视角）",
+   "page": "research_20261211.html"
+  },
+  {
+   "date": "2026-12-11",
+   "title": "美联储加息的最后\"一公里\"?（国联民生宏观武朔）",
+   "author": "川阅全球宏观",
+   "url": "https://mp.weixin.qq.com/s/kz4ske22gQNJ0QY9ylsaZQ",
+   "level": "brief",
+   "viewpoint": "中性",
+   "themes": [
+    "美联储FOMC与2027加息路径"
+   ],
+   "themes_norm": {
+    "main": "货币政策与流动性",
+    "subs": [
+     "美联储"
+    ],
+    "cats": [
+     "货币政策与流动性"
+    ]
+   },
+   "etf_sentiment": {},
+   "scores": {
+    "total": 3.6
+   },
+   "summary": "明年一季度是加息最有利也是最后冲刺窗口，3月后门槛显著抬升；AI资本开支放缓+就业走弱+金融条件收紧三信号显现；加息终点至首轮降息平均间隔约9个月，估值拐点或提前（与《美联储还不打算停手》同题）",
+   "page": "research_20261211.html"
+  },
+  {
+   "date": "2026-12-11",
+   "title": "年末资金面怎么看",
+   "author": "固收亮话",
+   "url": "https://mp.weixin.qq.com/s/jc08udu3tb_ANSU_vzadWA",
+   "level": "brief",
+   "viewpoint": "中性",
+   "themes": [
+    "债市年末行情",
+    "资金面"
+   ],
+   "themes_norm": {
+    "main": "利率债",
+    "subs": [
+     "债市策略",
+     "资金面"
+    ],
+    "cats": [
+     "利率债",
+     "货币政策与流动性"
+    ]
+   },
+   "etf_sentiment": {},
+   "scores": {
+    "total": 3.5
+   },
+   "summary": "非银同业活期存款利率下调15bp未引发资金面摩擦，DR001 1.25%、分层大幅收窄；12月资金利率低位震荡、年末R007分层走阔；3-7年及30Y地方债品种利差10bp+/14bp，年末年初利差收窄为高概率事件",
+   "page": "research_20261211.html"
+  },
+  {
+   "date": "2026-12-11",
+   "title": "美联储放鹰，市场交易利空落地，接下来CPI数据很重要",
+   "author": "虎投虎脑Tips",
+   "url": "https://mp.weixin.qq.com/s/KcRsCH-Vg4y6NhmcMkTs3A",
+   "level": "brief",
+   "viewpoint": "中性",
+   "themes": [
+    "美联储FOMC与2027加息路径"
+   ],
+   "themes_norm": {
+    "main": "货币政策与流动性",
+    "subs": [
+     "美联储"
+    ],
+    "cats": [
+     "货币政策与流动性"
+    ]
+   },
+   "etf_sentiment": {
+    "518880": "多"
+   },
+   "scores": {
+    "total": 3.3
+   },
+   "summary": "市场交易的是\"没有鹰到最坏情形\"而非转鸽；\"强经济下的鹰派\"对风险资产含义好于滞胀加息；今晚CPI若仍偏高，鹰派落地利好可能被逆转",
+   "page": "research_20261211.html"
+  },
+  {
+   "date": "2026-12-11",
+   "title": "【瞎扯】加强对人工智能就业影响的监测评估和有效应对",
+   "author": "吐槽吖",
+   "url": "https://mp.weixin.qq.com/s/skhGGEJ-Le7OJpJEQPnKxw",
+   "level": "archived",
+   "viewpoint": "中性",
+   "themes": [],
+   "themes_norm": {
+    "main": "其他",
+    "subs": [],
+    "cats": [
+     "其他"
+    ]
+   },
+   "etf_sentiment": {},
+   "scores": {
+    "total": 2.3
+   },
+   "summary": "调侃式解读中央经济工作会议AI就业表述：大A科技股因\"AI就业监测评估\"小作文当日承压，债市30年利率下行应对；监测不等于限制，\"人工智能+\"行动仍深入推进",
+   "page": "research_20261211.html"
+  },
   {
    "date": "2026-12-10",
    "title": "港股五问 | 建投宏观 · 周君芝团队",
