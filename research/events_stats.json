@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-14",
  "events": [
   {
    "event": "美国中期选举",
@@ -178,18 +178,18 @@
     {
      "date": "2026-12-08",
      "r1": -0.0117,
-     "r3": null,
+     "r3": -0.0348,
      "r7": null
     },
     {
      "date": "2026-12-08",
      "r1": -0.0117,
-     "r3": null,
+     "r3": -0.0348,
      "r7": null
     }
    ],
    "avg_ret_1d": -0.0117,
-   "avg_ret_3d": null,
+   "avg_ret_3d": -0.0348,
    "avg_ret_7d": null
   },
   {
@@ -480,12 +480,12 @@
      "date": "2026-12-02",
      "r1": 0.0016,
      "r3": 0.0056,
-     "r7": null
+     "r7": 0.0157
     }
    ],
    "avg_ret_1d": 0.0016,
    "avg_ret_3d": 0.0056,
-   "avg_ret_7d": null
+   "avg_ret_7d": 0.0157
   },
   {
    "event": "30Y国债2621续发",
@@ -1066,6 +1066,40 @@
    "avg_ret_7d": -0.0067
   },
   {
+   "event": "中央政治局会议+中央经济工作会议（12月中上旬，2027年政策定调）",
+   "target": "510300",
+   "name": "沪深300",
+   "samples": 1,
+   "history": [
+    {
+     "date": "2026-12-10",
+     "r1": -0.0064,
+     "r3": null,
+     "r7": null
+    }
+   ],
+   "avg_ret_1d": -0.0064,
+   "avg_ret_3d": null,
+   "avg_ret_7d": null
+  },
+  {
+   "event": "中央政治局会议+中央经济工作会议（稳市加码窗口，12月上旬）",
+   "target": "510300",
+   "name": "沪深300",
+   "samples": 1,
+   "history": [
+    {
+     "date": "2026-12-10",
+     "r1": -0.0064,
+     "r3": null,
+     "r7": null
+    }
+   ],
+   "avg_ret_1d": -0.0064,
+   "avg_ret_3d": null,
+   "avg_ret_7d": null
+  },
+  {
    "event": "中央政治局会议/中央经济工作会议政策预期",
    "target": "510300",
    "name": "沪深300",
@@ -1081,6 +1115,40 @@
    "avg_ret_1d": -0.0019,
    "avg_ret_3d": -0.019,
    "avg_ret_7d": -0.0159
+  },
+  {
+   "event": "中央政治局会议、中央经济工作会议（12月上旬为2027定调）",
+   "target": "510300",
+   "name": "沪深300",
+   "samples": 1,
+   "history": [
+    {
+     "date": "2026-12-10",
+     "r1": -0.0064,
+     "r3": null,
+     "r7": null
+    }
+   ],
+   "avg_ret_1d": -0.0064,
+   "avg_ret_3d": null,
+   "avg_ret_7d": null
+  },
+  {
+   "event": "中央经济工作会议/政治局会议（增量政策博弈节点）",
+   "target": "510300",
+   "name": "沪深300",
+   "samples": 1,
+   "history": [
+    {
+     "date": "2026-12-10",
+     "r1": -0.0064,
+     "r3": null,
+     "r7": null
+    }
+   ],
+   "avg_ret_1d": -0.0064,
+   "avg_ret_3d": null,
+   "avg_ret_7d": null
   },
   {
    "event": "中秋国庆跨季资金面",
@@ -1814,6 +1882,40 @@
    "avg_ret_7d": 0.0037
   },
   {
+   "event": "美国11月CPI",
+   "target": "513100",
+   "name": "纳指",
+   "samples": 1,
+   "history": [
+    {
+     "date": "2026-12-10",
+     "r1": -0.0247,
+     "r3": null,
+     "r7": null
+    }
+   ],
+   "avg_ret_1d": -0.0247,
+   "avg_ret_3d": null,
+   "avg_ret_7d": null
+  },
+  {
+   "event": "美国11月CPI（彭博模型预测环比-0.35%，通胀成色检验）",
+   "target": "513100",
+   "name": "纳指",
+   "samples": 1,
+   "history": [
+    {
+     "date": "2026-12-10",
+     "r1": -0.0247,
+     "r3": null,
+     "r7": null
+    }
+   ],
+   "avg_ret_1d": -0.0247,
+   "avg_ret_3d": null,
+   "avg_ret_7d": null
+  },
+  {
    "event": "美国7月PCE物价指数",
    "target": "513100",
    "name": "纳指",
@@ -2101,6 +2203,23 @@
    "avg_ret_1d": -0.0074,
    "avg_ret_3d": 0.0348,
    "avg_ret_7d": 0.0037
+  },
+  {
+   "event": "美联储12月FOMC议息（25bp加息定价充分，点阵图为变数）",
+   "target": "513100",
+   "name": "纳指",
+   "samples": 1,
+   "history": [
+    {
+     "date": "2026-12-10",
+     "r1": -0.0247,
+     "r3": null,
+     "r7": null
+    }
+   ],
+   "avg_ret_1d": -0.0247,
+   "avg_ret_3d": null,
+   "avg_ret_7d": null
   },
   {
    "event": "美联储12月FOMC议息（25bp定价充分，点阵图与沃什表态为最大变数）",
