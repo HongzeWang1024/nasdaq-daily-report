@@ -1,6 +1,269 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "articles": [
+  {
+   "date": "2026-12-16",
+   "title": "关注居民政府的变化——11月金融数据点评",
+   "author": "一瑜中的",
+   "url": "https://mp.weixin.qq.com/s/OsyDT5gZnQOpN6V_xOo2gQ",
+   "level": "detail",
+   "viewpoint": "中性",
+   "themes": [
+    "宏观经济",
+    "金融数据",
+    "债券",
+    "权益策略"
+   ],
+   "themes_norm": {
+    "main": "宏观经济",
+    "subs": [
+     "增长与景气",
+     "内需与消费"
+    ],
+    "cats": [
+     "宏观经济",
+     "利率债",
+     "策略与配置"
+    ]
+   },
+   "etf_sentiment": {
+    "515080": "多",
+    "512690": "多",
+    "510300": "空",
+    "511090": "中性"
+   },
+   "scores": {
+    "total": 4.7
+   },
+   "summary": "11月居民存款多增9900亿重回存钱周期、财政存款沉淀1.2万亿，增量资金受制约，2027年企业利润与权益估值承压，红利与消费龙头更有性价比，债券赔率已客观不高",
+   "page": "research_20261216.html"
+  },
+  {
+   "date": "2026-12-16",
+   "title": "2027年大类资产配置投资策略：以稳制变，择机而动",
+   "author": "固收亮话",
+   "url": "https://mp.weixin.qq.com/s/PF41nkSwv0rd8Jr99eAG-A",
+   "level": "detail",
+   "viewpoint": "多",
+   "themes": [
+    "大类资产配置",
+    "央企红利",
+    "债券",
+    "黄金",
+    "铜",
+    "美联储"
+   ],
+   "themes_norm": {
+    "main": "商品与外汇",
+    "subs": [
+     "大类资产",
+     "红利与防御"
+    ],
+    "cats": [
+     "策略与配置",
+     "权益与行业",
+     "利率债",
+     "商品与外汇",
+     "货币政策与流动性"
+    ]
+   },
+   "etf_sentiment": {
+    "515080": "多",
+    "511090": "多",
+    "512400": "多",
+    "518880": "中性"
+   },
+   "scores": {
+    "total": 4.55
+   },
+   "summary": "2027年配置策略：央企红利（股息率3.83%高国债222bp）作年初防御底仓，10Y国债Q1或下探1.5%，黄金先震荡、铜高位震荡上行，人民币稳中偏升",
+   "page": "research_20261216.html"
+  },
+  {
+   "date": "2026-12-16",
+   "title": "追高转低吸",
+   "author": "郁见投资",
+   "url": "https://mp.weixin.qq.com/s/IKSbbR8KKKLYFsQnKFO4zA",
+   "level": "detail",
+   "viewpoint": "中性",
+   "themes": [
+    "A股策略",
+    "算力",
+    "债券",
+    "资金面"
+   ],
+   "themes_norm": {
+    "main": "权益与行业",
+    "subs": [
+     "A股",
+     "算力与芯片"
+    ],
+    "cats": [
+     "权益与行业",
+     "AI 产业链",
+     "利率债",
+     "货币政策与流动性"
+    ]
+   },
+   "etf_sentiment": {
+    "512480": "多",
+    "588000": "多",
+    "512690": "多",
+    "511090": "多"
+   },
+   "scores": {
+    "total": 4.15
+   },
+   "summary": "12·15权益缩量震荡，资金由追高转低吸（华为链弱、半导体设备+3.68%、存储领涨），债市两大利多推动10Y/30Y破位至1.49%/1.89%，建议科技+内需均衡配置",
+   "page": "research_20261216.html"
+  },
+  {
+   "date": "2026-12-16",
+   "title": "【中金固收】内需下行，仍需利率下降来提振——11月经济数据分析",
+   "author": "中金固定收益研究",
+   "url": "https://mp.weixin.qq.com/s/R9a7YUJGaqZJFN1E2BkBeQ",
+   "level": "detail",
+   "viewpoint": "多",
+   "themes": [
+    "宏观经济",
+    "债券",
+    "房地产"
+   ],
+   "themes_norm": {
+    "main": "宏观经济",
+    "subs": [
+     "增长与景气",
+     "债市策略"
+    ],
+    "cats": [
+     "宏观经济",
+     "利率债"
+    ]
+   },
+   "etf_sentiment": {
+    "511090": "多"
+   },
+   "scores": {
+    "total": 3.85
+   },
+   "summary": "11月经济弱势下行、地产拖累持续释放、K型分化延续，基本面和流动性利好债券，若央行全面降准降息曲线中枢有望明显下移，年末正值抢配时点",
+   "page": "research_20261216.html"
+  },
+  {
+   "date": "2026-12-16",
+   "title": "深度 | 2027，城投如何化债？",
+   "author": "郁言债市",
+   "url": "https://mp.weixin.qq.com/s/0MSV_XVQE_nTEG4-gLNDGQ",
+   "level": "detail",
+   "viewpoint": "中性",
+   "themes": [
+    "城投化债",
+    "信用债",
+    "地方财政"
+   ],
+   "themes_norm": {
+    "main": "信用债与转债",
+    "subs": [
+     "城投与化债",
+     "信用债"
+    ],
+    "cats": [
+     "信用债与转债",
+     "宏观经济"
+    ]
+   },
+   "etf_sentiment": {},
+   "scores": {
+    "total": 3.8
+   },
+   "summary": "隐债化解临近尾声但广义债务压力仍大（城投有息70万亿、政府类应收6.1万亿），2027年置换债退出后清欠或成财政化债重点，四路径为财政化债/金融支持/国企支持/资产盘活",
+   "page": "research_20261216.html"
+  },
+  {
+   "date": "2026-12-16",
+   "title": "新一轮稳增长正在启动",
+   "author": "泽平宏观展望",
+   "url": "https://mp.weixin.qq.com/s/ZR6wz9UUXjJioekr42ZRLg",
+   "level": "brief",
+   "viewpoint": "多",
+   "themes": [
+    "宏观经济",
+    "政策",
+    "消费税改革",
+    "美联储"
+   ],
+   "themes_norm": {
+    "main": "宏观经济",
+    "subs": [
+     "增长与景气",
+     "海外宏观"
+    ],
+    "cats": [
+     "宏观经济",
+     "货币政策与流动性"
+    ]
+   },
+   "etf_sentiment": {},
+   "scores": {
+    "total": 3.4
+   },
+   "summary": "11月数据全景+中央经济工作会议解读：经济K型分化、新一轮稳增长启动，消费税改革5品目后移零售环节补充地方财力，预计2027年通胀与美联储加息预期周期性回落",
+   "page": "research_20261216.html"
+  },
+  {
+   "date": "2026-12-16",
+   "title": "REITs：分化加剧，现金流主导定价",
+   "author": "固收荷语",
+   "url": "https://mp.weixin.qq.com/s/7lCUcRoFmgyJICuFEqeMQQ",
+   "level": "brief",
+   "viewpoint": "中性",
+   "themes": [
+    "REITs"
+   ],
+   "themes_norm": {
+    "main": "信用债与转债",
+    "subs": [
+     "REITs/ABS"
+    ],
+    "cats": [
+     "信用债与转债"
+    ]
+   },
+   "etf_sentiment": {},
+   "scores": {
+    "total": 3.1
+   },
+   "summary": "REITs市场从资产博弈转向现金流定价，高股息类债板块（保租房/仓储物流/能源）占优、园区承压，建议高股息防御+运营Alpha构建组合",
+   "page": "research_20261216.html"
+  },
+  {
+   "date": "2026-12-16",
+   "title": "【瞎扯】债市破了还能不能立？",
+   "author": "吐槽吖",
+   "url": "https://mp.weixin.qq.com/s/saTDoW3yPIymh6bsYm7mLA",
+   "level": "brief",
+   "viewpoint": "中性",
+   "themes": [
+    "债券"
+   ],
+   "themes_norm": {
+    "main": "利率债",
+    "subs": [
+     "债市策略"
+    ],
+    "cats": [
+     "利率债"
+    ]
+   },
+   "etf_sentiment": {
+    "511090": "中性"
+   },
+   "scores": {
+    "total": 3.05
+   },
+   "summary": "长债收益率连破2.0%/1.9%，基本面/消息面/资金面三利多，但公募债基久期拉满、交易过热，短期拥挤止盈踩踏风险大，中长期利好但胜率角度不宜追多",
+   "page": "research_20261216.html"
+  },
   {
    "date": "2026-12-15",
    "title": "中金2027年度展望 | A股市场：激流稳渡",
