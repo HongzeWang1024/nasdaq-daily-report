@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "events": [
   {
    "event": "美国中期选举",
@@ -454,6 +454,23 @@
    "avg_ret_7d": 0.0002
   },
   {
+   "event": "2027财年NDAA（含MATCH法案）参众两院最终表决（12月中旬窗口）",
+   "target": "512480",
+   "name": "半导体",
+   "samples": 1,
+   "history": [
+    {
+     "date": "2026-12-15",
+     "r1": 0.0012,
+     "r3": null,
+     "r7": null
+    }
+   ],
+   "avg_ret_1d": 0.0012,
+   "avg_ret_3d": null,
+   "avg_ret_7d": null
+  },
+  {
    "event": "3000亿注资特别国债预计Q4初落地",
    "target": "511090",
    "name": "30年国债",
@@ -537,6 +554,23 @@
    "avg_ret_1d": 0.0033,
    "avg_ret_3d": -0.0032,
    "avg_ret_7d": 0.005
+  },
+  {
+   "event": "6M买断式逆回购6000亿到期（续作规模为关键观察点）",
+   "target": "511090",
+   "name": "30年国债",
+   "samples": 1,
+   "history": [
+    {
+     "date": "2026-12-15",
+     "r1": -0.0044,
+     "r3": null,
+     "r7": null
+    }
+   ],
+   "avg_ret_1d": -0.0044,
+   "avg_ret_3d": null,
+   "avg_ret_7d": null
   },
   {
    "event": "7天逆回购是否重启（7天资金自12日起完整覆盖缴税窗口）",
@@ -811,6 +845,23 @@
    "avg_ret_7d": -0.0268
   },
   {
+   "event": "Anthropic至多3.03亿股内部人股份解禁",
+   "target": "513100",
+   "name": "纳指",
+   "samples": 1,
+   "history": [
+    {
+     "date": "2026-12-15",
+     "r1": -0.0033,
+     "r3": null,
+     "r7": null
+    }
+   ],
+   "avg_ret_1d": -0.0033,
+   "avg_ret_3d": null,
+   "avg_ret_7d": null
+  },
+  {
    "event": "A股三季报披露",
    "target": "515880",
    "name": "通信ETF",
@@ -911,6 +962,23 @@
    "avg_ret_1d": 0.0,
    "avg_ret_3d": -0.0001,
    "avg_ret_7d": 0.0058
+  },
+  {
+   "event": "NDAA协调稿（算力管制立法化）与12-17商务部长作证",
+   "target": "512480",
+   "name": "半导体",
+   "samples": 1,
+   "history": [
+    {
+     "date": "2026-12-15",
+     "r1": 0.0012,
+     "r3": null,
+     "r7": null
+    }
+   ],
+   "avg_ret_1d": 0.0012,
+   "avg_ret_3d": null,
+   "avg_ret_7d": null
   },
   {
    "event": "TL2612自然人最后交易日、移仓换月",
@@ -1151,6 +1219,40 @@
    "avg_ret_7d": null
   },
   {
+   "event": "中央经济工作会议（年底重要会议）",
+   "target": "510300",
+   "name": "沪深300",
+   "samples": 1,
+   "history": [
+    {
+     "date": "2026-12-15",
+     "r1": 0.0015,
+     "r3": null,
+     "r7": null
+    }
+   ],
+   "avg_ret_1d": 0.0015,
+   "avg_ret_3d": null,
+   "avg_ret_7d": null
+  },
+  {
+   "event": "中央经济工作会议（扩内需+AI+算力网为主要增量方向）",
+   "target": "510300",
+   "name": "沪深300",
+   "samples": 1,
+   "history": [
+    {
+     "date": "2026-12-15",
+     "r1": 0.0015,
+     "r3": null,
+     "r7": null
+    }
+   ],
+   "avg_ret_1d": 0.0015,
+   "avg_ret_3d": null,
+   "avg_ret_7d": null
+  },
+  {
    "event": "中央经济工作会议（财政货币目标具象化）",
    "target": "510300",
    "name": "沪深300",
@@ -1159,12 +1261,12 @@
     {
      "date": "2026-12-11",
      "r1": 0.0007,
-     "r3": null,
+     "r3": 0.001,
      "r7": null
     }
    ],
    "avg_ret_1d": 0.0007,
-   "avg_ret_3d": null,
+   "avg_ret_3d": 0.001,
    "avg_ret_7d": null
   },
   {
@@ -1508,6 +1610,23 @@
    "avg_ret_7d": 0.0048
   },
   {
+   "event": "恒生科技指数扩容30→50只落地",
+   "target": "513180",
+   "name": "恒生科技",
+   "samples": 1,
+   "history": [
+    {
+     "date": "2026-12-15",
+     "r1": -0.0089,
+     "r3": null,
+     "r7": null
+    }
+   ],
+   "avg_ret_1d": -0.0089,
+   "avg_ret_3d": null,
+   "avg_ret_7d": null
+  },
+  {
    "event": "恒生系列指数季度调整生效（约9月上旬；华虹宏力/潍柴动力纳入恒指，天数智芯纳入恒生科技）",
    "target": "513050",
    "name": "中概互联",
@@ -1574,6 +1693,23 @@
    "avg_ret_1d": 0.0061,
    "avg_ret_3d": 0.0136,
    "avg_ret_7d": 0.0214
+  },
+  {
+   "event": "政治局会议+中央经济工作会议（地方财政缺口是关键）",
+   "target": "510300",
+   "name": "沪深300",
+   "samples": 1,
+   "history": [
+    {
+     "date": "2026-12-15",
+     "r1": 0.0015,
+     "r3": null,
+     "r7": null
+    }
+   ],
+   "avg_ret_1d": 0.0015,
+   "avg_ret_3d": null,
+   "avg_ret_7d": null
   },
   {
    "event": "政治局会议增量政策观察窗口（新一轮地产政策与社融变化）",
@@ -1763,6 +1899,23 @@
    "avg_ret_7d": 0.0009
   },
   {
+   "event": "欧央行12月利率决议（华泰预计欧央行或率先结束加息）",
+   "target": "513100",
+   "name": "纳指",
+   "samples": 1,
+   "history": [
+    {
+     "date": "2026-12-15",
+     "r1": -0.0033,
+     "r3": null,
+     "r7": null
+    }
+   ],
+   "avg_ret_1d": -0.0033,
+   "avg_ret_3d": null,
+   "avg_ret_7d": null
+  },
+  {
    "event": "欧央行议息会议",
    "target": "518880",
    "name": "黄金",
@@ -1856,12 +2009,12 @@
     {
      "date": "2026-12-11",
      "r1": 0.018,
-     "r3": null,
+     "r3": 0.0136,
      "r7": null
     }
    ],
    "avg_ret_1d": 0.018,
-   "avg_ret_3d": null,
+   "avg_ret_3d": 0.0136,
    "avg_ret_7d": null
   },
   {
@@ -1890,12 +2043,12 @@
     {
      "date": "2026-12-11",
      "r1": 0.018,
-     "r3": null,
+     "r3": 0.0136,
      "r7": null
     }
    ],
    "avg_ret_1d": 0.018,
-   "avg_ret_3d": null,
+   "avg_ret_3d": 0.0136,
    "avg_ret_7d": null
   },
   {
@@ -1958,12 +2111,12 @@
     {
      "date": "2026-12-11",
      "r1": 0.018,
-     "r3": null,
+     "r3": 0.0136,
      "r7": null
     }
    ],
    "avg_ret_1d": 0.018,
-   "avg_ret_3d": null,
+   "avg_ret_3d": 0.0136,
    "avg_ret_7d": null
   },
   {
@@ -2145,12 +2298,12 @@
     {
      "date": "2026-12-11",
      "r1": 0.018,
-     "r3": null,
+     "r3": 0.0136,
      "r7": null
     }
    ],
    "avg_ret_1d": 0.018,
-   "avg_ret_3d": null,
+   "avg_ret_3d": 0.0136,
    "avg_ret_7d": null
   },
   {
@@ -2162,12 +2315,12 @@
     {
      "date": "2026-12-11",
      "r1": 0.018,
-     "r3": null,
+     "r3": 0.0136,
      "r7": null
     }
    ],
    "avg_ret_1d": 0.018,
-   "avg_ret_3d": null,
+   "avg_ret_3d": 0.0136,
    "avg_ret_7d": null
   },
   {
@@ -2179,12 +2332,12 @@
     {
      "date": "2026-12-11",
      "r1": 0.018,
-     "r3": null,
+     "r3": 0.0136,
      "r7": null
     }
    ],
    "avg_ret_1d": 0.018,
-   "avg_ret_3d": null,
+   "avg_ret_3d": 0.0136,
    "avg_ret_7d": null
   },
   {
@@ -2247,12 +2400,12 @@
     {
      "date": "2026-12-11",
      "r1": 0.018,
-     "r3": null,
+     "r3": 0.0136,
      "r7": null
     }
    ],
    "avg_ret_1d": 0.018,
-   "avg_ret_3d": null,
+   "avg_ret_3d": 0.0136,
    "avg_ret_7d": null
   },
   {
@@ -2341,6 +2494,23 @@
    "avg_ret_7d": 0.0037
   },
   {
+   "event": "美联储12月FOMC会议（加息预期，具体日期以官方为准）",
+   "target": "513100",
+   "name": "纳指",
+   "samples": 1,
+   "history": [
+    {
+     "date": "2026-12-15",
+     "r1": -0.0033,
+     "r3": null,
+     "r7": null
+    }
+   ],
+   "avg_ret_1d": -0.0033,
+   "avg_ret_3d": null,
+   "avg_ret_7d": null
+  },
+  {
    "event": "美联储12月FOMC议息（25bp加息定价充分，点阵图为变数）",
    "target": "513100",
    "name": "纳指",
@@ -2375,6 +2545,23 @@
    "avg_ret_7d": null
   },
   {
+   "event": "美联储12月FOMC（市场预期可能再次加息）",
+   "target": "513100",
+   "name": "纳指",
+   "samples": 1,
+   "history": [
+    {
+     "date": "2026-12-15",
+     "r1": -0.0033,
+     "r3": null,
+     "r7": null
+    }
+   ],
+   "avg_ret_1d": -0.0033,
+   "avg_ret_3d": null,
+   "avg_ret_7d": null
+  },
+  {
    "event": "美联储12月议息会议（12月加息定价概率98.4%，50bp讨论升温）",
    "target": "513100",
    "name": "纳指",
@@ -2406,6 +2593,57 @@
    ],
    "avg_ret_1d": 0.0014,
    "avg_ret_3d": -0.0057,
+   "avg_ret_7d": null
+  },
+  {
+   "event": "美联储12月议息（OIS定价加息概率98%）",
+   "target": "513100",
+   "name": "纳指",
+   "samples": 1,
+   "history": [
+    {
+     "date": "2026-12-15",
+     "r1": -0.0033,
+     "r3": null,
+     "r7": null
+    }
+   ],
+   "avg_ret_1d": -0.0033,
+   "avg_ret_3d": null,
+   "avg_ret_7d": null
+  },
+  {
+   "event": "美联储12月议息（基准加息25bp，50bp为尾部情景）",
+   "target": "513100",
+   "name": "纳指",
+   "samples": 1,
+   "history": [
+    {
+     "date": "2026-12-15",
+     "r1": -0.0033,
+     "r3": null,
+     "r7": null
+    }
+   ],
+   "avg_ret_1d": -0.0033,
+   "avg_ret_3d": null,
+   "avg_ret_7d": null
+  },
+  {
+   "event": "美联储12月议息（市场预期再加息）",
+   "target": "513100",
+   "name": "纳指",
+   "samples": 1,
+   "history": [
+    {
+     "date": "2026-12-15",
+     "r1": -0.0033,
+     "r3": null,
+     "r7": null
+    }
+   ],
+   "avg_ret_1d": -0.0033,
+   "avg_ret_3d": null,
    "avg_ret_7d": null
   },
   {
@@ -2519,12 +2757,12 @@
     {
      "date": "2026-12-11",
      "r1": 0.018,
-     "r3": null,
+     "r3": 0.0136,
      "r7": null
     }
    ],
    "avg_ret_1d": 0.018,
-   "avg_ret_3d": null,
+   "avg_ret_3d": 0.0136,
    "avg_ret_7d": null
   },
   {
@@ -2645,6 +2883,23 @@
    "avg_ret_1d": 0.001,
    "avg_ret_3d": 0.0031,
    "avg_ret_7d": 0.0065
+  },
+  {
+   "event": "迈阿密G20中美元首会晤",
+   "target": "512480",
+   "name": "半导体",
+   "samples": 1,
+   "history": [
+    {
+     "date": "2026-12-15",
+     "r1": 0.0012,
+     "r3": null,
+     "r7": null
+    }
+   ],
+   "avg_ret_1d": 0.0012,
+   "avg_ret_3d": null,
+   "avg_ret_7d": null
   },
   {
    "event": "金融街论坛（政策再平衡风险，10/19-21）",
