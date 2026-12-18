@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "events": [
   {
    "event": "美国中期选举",
@@ -179,18 +179,18 @@
      "date": "2026-12-08",
      "r1": -0.0117,
      "r3": -0.0348,
-     "r7": null
+     "r7": -0.0099
     },
     {
      "date": "2026-12-08",
      "r1": -0.0117,
      "r3": -0.0348,
-     "r7": null
+     "r7": -0.0099
     }
    ],
    "avg_ret_1d": -0.0117,
    "avg_ret_3d": -0.0348,
-   "avg_ret_7d": null
+   "avg_ret_7d": -0.0099
   },
   {
    "event": "美联储公布10月FOMC会议纪要",
@@ -2137,6 +2137,23 @@
    "avg_ret_7d": null
   },
   {
+   "event": "美国11月PPI",
+   "target": "513100",
+   "name": "纳指",
+   "samples": 1,
+   "history": [
+    {
+     "date": "2026-12-16",
+     "r1": 0.012,
+     "r3": null,
+     "r7": null
+    }
+   ],
+   "avg_ret_1d": 0.012,
+   "avg_ret_3d": null,
+   "avg_ret_7d": null
+  },
+  {
    "event": "美国7月PCE物价指数",
    "target": "513100",
    "name": "纳指",
@@ -2424,6 +2441,23 @@
    "avg_ret_1d": 0.0094,
    "avg_ret_3d": 0.0204,
    "avg_ret_7d": 0.0017
+  },
+  {
+   "event": "美国零售销售数据",
+   "target": "513100",
+   "name": "纳指",
+   "samples": 1,
+   "history": [
+    {
+     "date": "2026-12-16",
+     "r1": 0.012,
+     "r3": null,
+     "r7": null
+    }
+   ],
+   "avg_ret_1d": 0.012,
+   "avg_ret_3d": null,
+   "avg_ret_7d": null
   },
   {
    "event": "美欧11月制造业PMI初值",
@@ -2723,12 +2757,12 @@
     {
      "date": "2026-12-14",
      "r1": -0.001,
-     "r3": null,
+     "r3": 0.0076,
      "r7": null
     }
    ],
    "avg_ret_1d": -0.001,
-   "avg_ret_3d": null,
+   "avg_ret_3d": 0.0076,
    "avg_ret_7d": null
   },
   {
