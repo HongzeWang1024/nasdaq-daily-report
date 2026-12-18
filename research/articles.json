@@ -1,6 +1,403 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "articles": [
+  {
+   "date": "2026-12-18",
+   "title": "G20之后：中美博弈的时间与空间",
+   "author": "川阅全球宏观",
+   "url": "https://mp.weixin.qq.com/s/8Hl9ESa8PrmQ4YHJaIx1OA",
+   "level": "detail",
+   "viewpoint": "多",
+   "themes": [
+    "中美博弈",
+    "半导体",
+    "AI"
+   ],
+   "themes_norm": {
+    "main": "AI 产业链",
+    "subs": [
+     "算力与芯片",
+     "产业链全景"
+    ],
+    "cats": [
+     "其他",
+     "AI 产业链"
+    ]
+   },
+   "etf_sentiment": {
+    "512480": "多"
+   },
+   "scores": {
+    "total": 4.45
+   },
+   "summary": "G20后中美博弈重心由关税转向科技：稀土牌与算力牌相互牵制，MATCH法案直指浸没式DUV光刻机与存量维保，国产半导体零部件与维保服务市场空间打开",
+   "page": "research_20261218.html"
+  },
+  {
+   "date": "2026-12-18",
+   "title": "【华泰资产配置】年末市场的几个共识点",
+   "author": "华泰证券固收研究",
+   "url": "https://mp.weixin.qq.com/s/1ZroP2HZZfbVWzqKzuCWmA",
+   "level": "detail",
+   "viewpoint": "观望",
+   "themes": [
+    "大类资产配置",
+    "A股策略",
+    "美联储"
+   ],
+   "themes_norm": {
+    "main": "策略与配置",
+    "subs": [
+     "大类资产",
+     "A股"
+    ],
+    "cats": [
+     "策略与配置",
+     "权益与行业",
+     "货币政策与流动性"
+    ]
+   },
+   "etf_sentiment": {
+    "510300": "中性",
+    "512480": "多",
+    "512690": "多",
+    "518880": "多",
+    "513100": "中性",
+    "511090": "多"
+   },
+   "scores": {
+    "total": 4.3
+   },
+   "summary": "年末三大共识：美联储2027H1结束加息、AI资本开支增速放缓、A股政策底+箱体震荡；策略控制仓位、重视赔率、均衡防御，港股为低预期高赔率品种",
+   "page": "research_20261218.html"
+  },
+  {
+   "date": "2026-12-18",
+   "title": "年末配置行情下信用债还有什么机会？",
+   "author": "固收亮话",
+   "url": "https://mp.weixin.qq.com/s/AxMpgpEzTaYm7MuIyobJHQ",
+   "level": "detail",
+   "viewpoint": "多",
+   "themes": [
+    "信用债",
+    "城投债"
+   ],
+   "themes_norm": {
+    "main": "信用债与转债",
+    "subs": [
+     "信用债",
+     "城投与化债"
+    ],
+    "cats": [
+     "信用债与转债"
+    ]
+   },
+   "etf_sentiment": {
+    "511090": "多"
+   },
+   "scores": {
+    "total": 4.25
+   },
+   "summary": "年末信用债结构性机会：一级发行久期下行利率抬升、基金减配信用，12月优先做平曲线较凸位置（6-7Y&10Y普信、4/6/9Y二永），组合保持2-3年中等久期+哑铃结构，警惕弱资质主体与赎回负反馈",
+   "page": "research_20261218.html"
+  },
+  {
+   "date": "2026-12-18",
+   "title": "消费税后移：体量和影响",
+   "author": "一瑜中的",
+   "url": "https://mp.weixin.qq.com/s/1hhbJbv~OCATE7e56lJxZQ",
+   "level": "detail",
+   "viewpoint": "中性",
+   "themes": [
+    "消费税改革",
+    "央地财政"
+   ],
+   "themes_norm": {
+    "main": "宏观经济",
+    "subs": [
+     "财政政策"
+    ],
+    "cats": [
+     "宏观经济"
+    ]
+   },
+   "etf_sentiment": {
+    "512690": "中性"
+   },
+   "scores": {
+    "total": 4.1
+   },
+   "summary": "12月14日三部门公告2027年起5品目征收环节后移：涉约1000亿存量、全年税负增量仅-50~80亿、单辆购车成本基本无影响，本质是央地财力再分配而非加税，后续下划或增千亿地方自主财力",
+   "page": "research_20261218.html"
+  },
+  {
+   "date": "2026-12-18",
+   "title": "CGI深度 | 劳动成本上升未必抑制创新——基于扩张性再分配视角的分析",
+   "author": "中金点睛",
+   "url": "https://mp.weixin.qq.com/s/hagex0NjYNY6aJ8v46oJAw",
+   "level": "detail",
+   "viewpoint": "中性",
+   "themes": [
+    "宏观政策",
+    "再分配与内需"
+   ],
+   "themes_norm": {
+    "main": "宏观经济",
+    "subs": [
+     "增长与景气",
+     "内需与消费"
+    ],
+    "cats": [
+     "宏观经济"
+    ]
+   },
+   "etf_sentiment": {},
+   "scores": {
+    "total": 3.8
+   },
+   "summary": "国际证据不支持转移支付抑制劳动供给；劳动成本合理上升从供给侧（资本深化+资本体现型技术进步）与需求侧（购买力扩散）促进创新，当前供强需弱背景下持续创新更需要需求扩张",
+   "page": "research_20261218.html"
+  },
+  {
+   "date": "2026-12-18",
+   "title": "利率信用，冰火两重天",
+   "author": "郁见投资",
+   "url": "https://mp.weixin.qq.com/s/7pslhTkE716sAGwsRfesEQ",
+   "level": "detail",
+   "viewpoint": "中性",
+   "themes": [
+    "利率债",
+    "信用债",
+    "A股策略"
+   ],
+   "themes_norm": {
+    "main": "利率债",
+    "subs": [
+     "国债与利率",
+     "信用债"
+    ],
+    "cats": [
+     "利率债",
+     "信用债与转债",
+     "权益与行业"
+    ]
+   },
+   "etf_sentiment": {
+    "511090": "中性",
+    "510300": "中性"
+   },
+   "scores": {
+    "total": 3.7
+   },
+   "summary": "利率债一日即收复失地（10Y降至1.485%距历史低点0.1bp）而信用债87%成交高于估值，冰火两重天；追涨赔率不足，建议把握利率快速下行窗口顺势分步止盈，为开年保留再配置空间",
+   "page": "research_20261218.html"
+  },
+  {
+   "date": "2026-12-18",
+   "title": "港币“薄冰时刻”将至",
+   "author": "早安汇市",
+   "url": "https://mp.weixin.qq.com/s/pjB2BvNK~gX9EdvdX~yglA",
+   "level": "brief",
+   "viewpoint": "观望",
+   "themes": [
+    "外汇与港币"
+   ],
+   "themes_norm": {
+    "main": "商品与外汇",
+    "subs": [
+     "汇率与美元"
+    ],
+    "cats": [
+     "商品与外汇"
+    ]
+   },
+   "etf_sentiment": {},
+   "scores": {
+    "total": 3.45
+   },
+   "summary": "年末流动性不足+carry trade平仓，1M HIBOR高企，12月末USDHKD或再下杀至7.80，年内多头尽早平盘（7.8350附近均为好机会）、跨年后可分批建仓远期多头",
+   "page": "research_20261218.html"
+  },
+  {
+   "date": "2026-12-18",
+   "title": "今天利率债修复因果&明日关注点及技术面",
+   "author": "虎投虎脑Tips",
+   "url": "https://mp.weixin.qq.com/s/2WeaaMrDHlEgsOFRZp63wg",
+   "level": "brief",
+   "viewpoint": "多",
+   "themes": [
+    "利率债",
+    "货币政策"
+   ],
+   "themes_norm": {
+    "main": "利率债",
+    "subs": [
+     "国债与利率",
+     "央行操作"
+    ],
+    "cats": [
+     "利率债",
+     "货币政策与流动性"
+    ]
+   },
+   "etf_sentiment": {
+    "511090": "中性"
+   },
+   "scores": {
+    "total": 3.45
+   },
+   "summary": "（与《利率信用，冰火两重天》同题）央行净投放2090亿+降准传闻驱动利率债修复；明日关注资金是否自然转松、12-21 LPR（12月降不合适、明年1月为更优窗口）、跨年资金投放；TL2703震荡区间119.53-119.85",
+   "page": "research_20261218.html"
+  },
+  {
+   "date": "2026-12-18",
+   "title": "消费税改革的三个关注点| 建投宏观 · 周君芝团队",
+   "author": "CSC研究 宏观团队",
+   "url": "https://mp.weixin.qq.com/s/mQvQCdiaZGnlDbjtgxwDeQ",
+   "level": "brief",
+   "viewpoint": "中性",
+   "themes": [
+    "消费税改革",
+    "央地财政"
+   ],
+   "themes_norm": {
+    "main": "宏观经济",
+    "subs": [
+     "财政政策"
+    ],
+    "cats": [
+     "宏观经济"
+    ]
+   },
+   "etf_sentiment": {},
+   "scores": {
+    "total": 3.4
+   },
+   "summary": "（与《消费税后移：体量和影响》同题）税改是长周期制度构建而非短期消费刺激，央地收入划分重构第一步；5品目全额下划约1200亿元、相当于地方本级一般公共预算收入的1%",
+   "page": "research_20261218.html"
+  },
+  {
+   "date": "2026-12-18",
+   "title": "【瞎扯】债市冰火两重天还得玩多久？",
+   "author": "吐槽吖",
+   "url": "https://mp.weixin.qq.com/s/maY5dlGB1u0Ejqw-SpBMHw",
+   "level": "brief",
+   "viewpoint": "中性",
+   "themes": [
+    "债市",
+    "信用债"
+   ],
+   "themes_norm": {
+    "main": "利率债",
+    "subs": [
+     "债市策略",
+     "信用债"
+    ],
+    "cats": [
+     "利率债",
+     "信用债与转债"
+    ]
+   },
+   "etf_sentiment": {
+    "510300": "空",
+    "511090": "多"
+   },
+   "scores": {
+    "total": 3.3
+   },
+   "summary": "利率债回调一日即收复失地（央行净投放2090亿+未实际调研谈话）；信用负反馈=信用跌→下沉债基净值跌→赎回→甩卖，杀跌后部分信用债已现回收价值",
+   "page": "research_20261218.html"
+  },
+  {
+   "date": "2026-12-18",
+   "title": "机构观点：重要会议夯实政策底",
+   "author": "固收荷语",
+   "url": "https://mp.weixin.qq.com/s/Q4CMB5jQJF7odpODKxN18A",
+   "level": "brief",
+   "viewpoint": "中性",
+   "themes": [
+    "债市",
+    "A股策略",
+    "海外机构观点"
+   ],
+   "themes_norm": {
+    "main": "利率债",
+    "subs": [
+     "债市策略",
+     "A股"
+    ],
+    "cats": [
+     "利率债",
+     "权益与行业",
+     "宏观经济"
+    ]
+   },
+   "etf_sentiment": {
+    "510300": "中性",
+    "512480": "中性",
+    "513100": "中性",
+    "518880": "中性"
+   },
+   "scores": {
+    "total": 3.25
+   },
+   "summary": "49家买方21家偏多（约43%）；A股短期中性、长期中性偏多（政策底夯实但AI硬件承压）；企业Token支出未来12个月基准情景增长约30%，市场转向定价AI盈利兑现与融资质量",
+   "page": "research_20261218.html"
+  },
+  {
+   "date": "2026-12-18",
+   "title": "中国城市人才吸引力排名：2026",
+   "author": "泽平宏观展望",
+   "url": "https://mp.weixin.qq.com/s/VZrkHFYa2mBkiAxjbTnH2Q",
+   "level": "brief",
+   "viewpoint": "中性",
+   "themes": [
+    "人口与人才流动",
+    "区域经济"
+   ],
+   "themes_norm": {
+    "main": "宏观经济",
+    "subs": [
+     "就业与人口",
+     "增长与景气"
+    ],
+    "cats": [
+     "宏观经济"
+    ]
+   },
+   "etf_sentiment": {},
+   "scores": {
+    "total": 2.9
+   },
+   "summary": "京沪深居前三、杭州苏州位次提升；一线人才净流入占比回升（京0.73%/沪1.32%/深1.30%/穗0.91%），长三角珠三角持续集聚、京津冀连续三年净流出",
+   "page": "research_20261218.html"
+  },
+  {
+   "date": "2026-12-18",
+   "title": "【中金固收·信用】中国公司债及企业债信用分析周报20261217",
+   "author": "中金固定收益研究",
+   "url": "https://mp.weixin.qq.com/s/cjxnfuoFwpT0nzZP5IjiEg",
+   "level": "brief",
+   "viewpoint": "中性",
+   "themes": [
+    "信用债"
+   ],
+   "themes_norm": {
+    "main": "信用债与转债",
+    "subs": [
+     "信用债"
+    ],
+    "cats": [
+     "信用债与转债"
+    ]
+   },
+   "etf_sentiment": {},
+   "scores": {
+    "total": 2.85
+   },
+   "summary": "本周公司债企业债发行546.15亿元（环比减45.74亿），集中于AAA/电力品种，无中金评分调整",
+   "page": "research_20261218.html"
+  },
   {
    "date": "2026-12-17",
    "title": "中金2027年度展望 | 资产配置：蓄势待时",
