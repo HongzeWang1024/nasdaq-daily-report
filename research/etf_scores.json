@@ -1,26 +1,66 @@
 {
- "updated": "2026-12-18",
- "date": "2026-12-18",
- "sentiment_index": 86.0,
+ "updated": "2026-12-21",
+ "date": "2026-12-21",
+ "sentiment_index": 69.0,
  "risk_level": {
   "level": "高",
   "score": 100,
   "cats": {
-   "宏观流动性": 12.0,
+   "宏观流动性": 30.6,
    "地缘政治": 0.0,
-   "板块情绪": 7.2,
-   "估值水平": 12.0
+   "板块情绪": 9.6,
+   "估值水平": 9.6
   },
   "advice": "⚠ 风险等级偏高，防御关注：511090（30年国债）、518880（黄金）"
  },
  "scores": [
   {
+   "code": "501018",
+   "name": "油气",
+   "grade": "关注",
+   "score": 77,
+   "delta": null,
+   "bull": 1,
+   "bear": 0,
+   "neutral": 0
+  },
+  {
+   "code": "512400",
+   "name": "有色/铜",
+   "grade": "关注",
+   "score": 77,
+   "delta": null,
+   "bull": 1,
+   "bear": 0,
+   "neutral": 0
+  },
+  {
+   "code": "588000",
+   "name": "科创50",
+   "grade": "关注",
+   "score": 75,
+   "delta": null,
+   "bull": 1,
+   "bear": 0,
+   "neutral": 0
+  },
+  {
    "code": "512480",
    "name": "半导体",
-   "grade": "关注",
+   "grade": "强推",
+   "score": 74,
+   "delta": 1,
+   "bull": 3,
+   "bear": 0,
+   "neutral": 0
+  },
+  {
+   "code": "510300",
+   "name": "沪深300",
+   "grade": "强推",
    "score": 73,
-   "delta": 5,
-   "bull": 2,
+   "delta": 20,
+   "bull": 3,
    "bear": 0,
    "neutral": 1
   },
@@ -28,51 +68,41 @@
    "code": "511090",
    "name": "30年国债",
    "grade": "强推",
-   "score": 71,
-   "delta": -3,
-   "bull": 3,
-   "bear": 0,
-   "neutral": 2
-  },
-  {
-   "code": "512690",
-   "name": "酒",
-   "grade": "关注",
-   "score": 70,
-   "delta": null,
-   "bull": 1,
-   "bear": 0,
-   "neutral": 1
-  },
-  {
-   "code": "518880",
-   "name": "黄金",
-   "grade": "关注",
    "score": 68,
-   "delta": -4,
-   "bull": 1,
-   "bear": 0,
-   "neutral": 1
+   "delta": -3,
+   "bull": 5,
+   "bear": 1,
+   "neutral": 3
   },
   {
    "code": "513100",
    "name": "纳指",
    "grade": "观望",
-   "score": 58,
-   "delta": 10,
-   "bull": 0,
-   "bear": 0,
-   "neutral": 2
+   "score": 57,
+   "delta": -1,
+   "bull": 2,
+   "bear": 2,
+   "neutral": 1
   },
   {
-   "code": "510300",
-   "name": "沪深300",
+   "code": "515080",
+   "name": "",
    "grade": "规避",
-   "score": 53,
-   "delta": -18,
+   "score": 46,
+   "delta": null,
    "bull": 0,
    "bear": 1,
-   "neutral": 3
+   "neutral": 1
+  },
+  {
+   "code": "518880",
+   "name": "黄金",
+   "grade": "规避",
+   "score": 44,
+   "delta": -24,
+   "bull": 1,
+   "bear": 6,
+   "neutral": 0
   }
  ]
 }
