@@ -1,14 +1,15 @@
 {
-  "生成时间": "2026-12-22T13:55:05",
+  "生成时间": "2026-12-22T14:09:51",
   "信号日期": "2026-12-02",
   "实盘账户": {
-    "status": "未绑定实盘账户",
+    "status": "实盘零持仓｜待设初始资金",
     "rows": [],
-    "cash": null,
-    "market_value": null,
-    "equity": null,
-    "net_pnl": null,
-    "est_sell_fees": null
+    "cash": 0.0,
+    "market_value": 0.0,
+    "equity": 0.0,
+    "net_pnl": 0.0,
+    "est_sell_fees": 0.0,
+    "net_liquidation_equity": 0.0
   },
   "策略": [
     {
