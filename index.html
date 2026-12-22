@@ -17,6 +17,7 @@ h1 { color: #333; border-bottom: 3px solid #333; padding-bottom: 12px; margin-bo
 .card.cta { border-top: 5px solid #e8830c; }
 .card.dividend { border-top: 5px solid #c94740; }
 .card.gold { border-top: 5px solid #b8860b; }
+.card.bond { border-top: 5px solid #0f766e; }
 .card h2 { margin-top: 0; font-size: 1.4em; }
 .card.nasdaq h2 { color: #d62728; }
 .card.research h2 { color: #6f42c1; }
@@ -24,6 +25,7 @@ h1 { color: #333; border-bottom: 3px solid #333; padding-bottom: 12px; margin-bo
 .card.cta h2 { color: #e8830c; }
 .card.dividend h2 { color: #c94740; }
 .card.gold h2 { color: #b8860b; }
+.card.bond h2 { color: #0f766e; }
 .card .desc { color: #555; line-height: 1.65; font-size: 0.95em; min-height: 60px; }
 .card .meta { color: #888; font-size: 0.85em; margin-top: 14px; padding-top: 14px; border-top: 1px dashed #eee; }
 .card .btn { display: inline-block; margin-top: 16px; padding: 8px 18px; border-radius: 6px; color: white; text-decoration: none; font-weight: bold; }
@@ -33,14 +35,21 @@ h1 { color: #333; border-bottom: 3px solid #333; padding-bottom: 12px; margin-bo
 .card.cta .btn { background: #e8830c; }
 .card.dividend .btn { background: #c94740; }
 .card.gold .btn { background: #b8860b; }
+.card.bond .btn { background: #0f766e; }
 .card .btn:hover { opacity: 0.88; }
 .info { color: #666; font-size: 0.9em; margin-top: 30px; line-height: 1.7; }
 </style>
 </head>
 <body>
 <h1>量化交易日报</h1>
-<p class="subtitle">美股纳指策略 + 境内A股CTA + 红利ETF分红策略 + 黄金ETF择时 + 国家队ETF追踪 + 公众号研报观点 · 每日自动更新</p>
+<p class="subtitle">债券ETF久期策略 + 美股纳指策略 + 境内A股CTA + 红利ETF分红策略 + 黄金ETF择时 + 国家队ETF追踪 + 公众号研报观点 · 每日自动更新</p>
 <div class="cards">
+<div class="card bond">
+<h2>🏛️ 债券ETF久期策略</h2>
+<div class="desc">生产N：10Y/30Y动量各半，30Y趋势+资金+N宏观，70%三十年+30%中段+短端。展示实盘仓位、含交易成本PnL、生产/影子指标与全部数据时效。</div>
+<div class="meta">ETF T+0盘后固定价 · 15:01数据完整性检查与合并推送 · 失败发送错误告警</div>
+<a class="btn" href="bond.html">查看债券策略 →</a>
+</div>
 <div class="card nasdaq">
 <h2>📊 纳斯达克量化日报</h2>
 <div class="desc">基于 NDX.GI 指数的择时策略实盘日报，包含主策略（rdw_extreme_fast极端权重快速版）仓位信号、影子策略对比（融合1保守min、S46）、实盘持仓、ETF/IOPV 溢价率与策略×范式热力图。</div>
@@ -86,7 +95,7 @@ h1 { color: #333; border-bottom: 3px solid #333; padding-bottom: 12px; margin-bo
 </div>
 <div class="info">
 <p>📌 数据源：NDX.GI指数+513100.SH+CBOE-VIX（纳指）/ Choice/AkShare/BaoStock（A股CTA）/ 腾讯行情+ETF分红公告（红利策略）/ SSE份额披露+中金所持仓（国家队）</p>
-<p>📌 推送：每日方糖微信推送（研报日报 07:30 / 纳指日报 08:00 / 境内策略每日晨报（A股CTA+红利+黄金+国家队）08:10）</p>
+<p>📌 推送：每日方糖微信推送（研报日报 07:30 / 纳指日报 08:00 / 境内策略每日晨报（A股CTA+红利+黄金+债券+国家队）08:10；债券与境内盘后信号15:01合并推送）</p>
 <p>📌 项目主页：<a href="https://github.com/hongzewang1024/nasdaq-daily-report" style="color:#666;">GitHub</a></p>
 </div>
 </body>
