@@ -1,45 +1,25 @@
 {
- "updated": "2026-12-21",
- "date": "2026-12-21",
- "sentiment_index": 69.0,
+ "updated": "2026-12-22",
+ "date": "2026-12-22",
+ "sentiment_index": 61.0,
  "risk_level": {
   "level": "高",
-  "score": 100,
+  "score": 97,
   "cats": {
-   "宏观流动性": 30.6,
+   "宏观流动性": 11.0,
    "地缘政治": 0.0,
-   "板块情绪": 9.6,
-   "估值水平": 9.6
+   "板块情绪": 8.4,
+   "估值水平": 0.0
   },
   "advice": "⚠ 风险等级偏高，防御关注：511090（30年国债）、518880（黄金）"
  },
  "scores": [
   {
-   "code": "501018",
-   "name": "油气",
+   "code": "510300",
+   "name": "沪深300",
    "grade": "关注",
-   "score": 77,
-   "delta": null,
-   "bull": 1,
-   "bear": 0,
-   "neutral": 0
-  },
-  {
-   "code": "512400",
-   "name": "有色/铜",
-   "grade": "关注",
-   "score": 77,
-   "delta": null,
-   "bull": 1,
-   "bear": 0,
-   "neutral": 0
-  },
-  {
-   "code": "588000",
-   "name": "科创50",
-   "grade": "关注",
-   "score": 75,
-   "delta": null,
+   "score": 74,
+   "delta": 1,
    "bull": 1,
    "bear": 0,
    "neutral": 0
@@ -47,49 +27,69 @@
   {
    "code": "512480",
    "name": "半导体",
-   "grade": "强推",
-   "score": 74,
-   "delta": 1,
-   "bull": 3,
+   "grade": "关注",
+   "score": 72,
+   "delta": -2,
+   "bull": 1,
+   "bear": 0,
+   "neutral": 1
+  },
+  {
+   "code": "512660",
+   "name": "军工",
+   "grade": "关注",
+   "score": 72,
+   "delta": null,
+   "bull": 1,
    "bear": 0,
    "neutral": 0
   },
   {
-   "code": "510300",
-   "name": "沪深300",
-   "grade": "强推",
-   "score": 73,
-   "delta": 20,
-   "bull": 3,
+   "code": "512170",
+   "name": "医疗",
+   "grade": "关注",
+   "score": 72,
+   "delta": null,
+   "bull": 1,
+   "bear": 0,
+   "neutral": 0
+  },
+  {
+   "code": "513100",
+   "name": "纳指",
+   "grade": "关注",
+   "score": 66,
+   "delta": 9,
+   "bull": 2,
+   "bear": 1,
+   "neutral": 1
+  },
+  {
+   "code": "588000",
+   "name": "科创50",
+   "grade": "观望",
+   "score": 64,
+   "delta": -11,
+   "bull": 0,
+   "bear": 0,
+   "neutral": 1
+  },
+  {
+   "code": "512800",
+   "name": "银行",
+   "grade": "观望",
+   "score": 52,
+   "delta": null,
+   "bull": 0,
    "bear": 0,
    "neutral": 1
   },
   {
    "code": "511090",
    "name": "30年国债",
-   "grade": "强推",
-   "score": 68,
-   "delta": -3,
-   "bull": 5,
-   "bear": 1,
-   "neutral": 3
-  },
-  {
-   "code": "513100",
-   "name": "纳指",
-   "grade": "观望",
-   "score": 57,
-   "delta": -1,
-   "bull": 2,
-   "bear": 2,
-   "neutral": 1
-  },
-  {
-   "code": "515080",
-   "name": "",
    "grade": "规避",
-   "score": 46,
-   "delta": null,
+   "score": 45,
+   "delta": -23,
    "bull": 0,
    "bear": 1,
    "neutral": 1
@@ -98,10 +98,20 @@
    "code": "518880",
    "name": "黄金",
    "grade": "规避",
-   "score": 44,
-   "delta": -24,
-   "bull": 1,
-   "bear": 6,
+   "score": 40,
+   "delta": -4,
+   "bull": 0,
+   "bear": 2,
+   "neutral": 0
+  },
+  {
+   "code": "512690",
+   "name": "酒",
+   "grade": "规避",
+   "score": 32,
+   "delta": null,
+   "bull": 0,
+   "bear": 1,
    "neutral": 0
   }
  ]
