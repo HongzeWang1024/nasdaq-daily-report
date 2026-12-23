@@ -1,6 +1,415 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "articles": [
+  {
+   "date": "2026-12-23",
+   "title": "中美计入了多少AI预期？",
+   "author": "Kevin策略研究",
+   "url": "https://mp.weixin.qq.com/s/ZS~MldS6mePZjEhMewSm0w",
+   "level": "detail",
+   "viewpoint": "中性",
+   "themes": [
+    "AI产业链",
+    "美股策略",
+    "A股盈利"
+   ],
+   "themes_norm": {
+    "main": "权益与行业",
+    "subs": [
+     "产业链全景",
+     "美股"
+    ],
+    "cats": [
+     "AI 产业链",
+     "权益与行业"
+    ]
+   },
+   "etf_sentiment": {
+    "512480": "空",
+    "588000": "中性",
+    "512100": "中性",
+    "513100": "空"
+   },
+   "scores": {
+    "total": 4.55
+   },
+   "summary": "量化测算中美市场计入的AI预期：极端情形标普500或回调10-15%、A股盈利增速降至低单位数；费半估值已计入Capex下调至1.2万亿美元预期，算力租赁价格为高频跟踪代理变量",
+   "page": "research_20261223.html"
+  },
+  {
+   "date": "2026-12-23",
+   "title": "【华泰固收|信用】信用债调整何时好转",
+   "author": "华泰证券固收研究",
+   "url": "https://mp.weixin.qq.com/s/tswCfdciBbUctKtnWIh~9w",
+   "level": "detail",
+   "viewpoint": "观望",
+   "themes": [
+    "信用债",
+    "城投"
+   ],
+   "themes_norm": {
+    "main": "信用债与转债",
+    "subs": [
+     "信用债",
+     "城投与化债"
+    ],
+    "cats": [
+     "信用债与转债"
+    ]
+   },
+   "etf_sentiment": {},
+   "scores": {
+    "total": 4.4
+   },
+   "summary": "信用债调整何时好转：取消发行260亿创新高、担忧由强区域高等级扩散，短期防御优先中短久期；企稳需政策与偿债资金实质落地，关注错杀机会",
+   "page": "research_20261223.html"
+  },
+  {
+   "date": "2026-12-23",
+   "title": "等待市场底",
+   "author": "郁见投资",
+   "url": "https://mp.weixin.qq.com/s/JsRnt9ZcAPEFX4O7VvBcYA",
+   "level": "detail",
+   "viewpoint": "中性",
+   "themes": [
+    "债市策略",
+    "A股策略",
+    "AI产业链"
+   ],
+   "themes_norm": {
+    "main": "利率债",
+    "subs": [
+     "债市策略",
+     "A股"
+    ],
+    "cats": [
+     "利率债",
+     "权益与行业",
+     "AI 产业链"
+    ]
+   },
+   "etf_sentiment": {
+    "512800": "多",
+    "515220": "多",
+    "512480": "多"
+   },
+   "scores": {
+    "total": 4.15
+   },
+   "summary": "等待市场底：出口管制收紧下算力硬件承压、资金转向AI应用与红利；债市资金宽松+风偏走弱利多再现，长端关键点位或有反复、闲置资金参与中短端",
+   "page": "research_20261223.html"
+  },
+  {
+   "date": "2026-12-23",
+   "title": "转债新券上市有何定价规律",
+   "author": "固收亮话",
+   "url": "https://mp.weixin.qq.com/s/6CYm6va8B2Bx8O-uHhMe4w",
+   "level": "detail",
+   "viewpoint": "中性",
+   "themes": [
+    "可转债"
+   ],
+   "themes_norm": {
+    "main": "信用债与转债",
+    "subs": [
+     "转债"
+    ],
+    "cats": [
+     "信用债与转债"
+    ]
+   },
+   "etf_sentiment": {
+    "511380": "中性"
+   },
+   "scores": {
+    "total": 4.1
+   },
+   "summary": "转债新券定价规律：次新溢价首月达峰后倒勾型回落，小盘溢价高回吐快、大盘全程折价；当前新券相对溢价回落至历史中枢，防范高溢价偏债次新券与泡沫券",
+   "page": "research_20261223.html"
+  },
+  {
+   "date": "2026-12-23",
+   "title": "外资行2027年全球利率市场展望",
+   "author": "早安汇市",
+   "url": "https://mp.weixin.qq.com/s/XsS2s5Dcn2r44pblDh-3nw",
+   "level": "detail",
+   "viewpoint": "中性",
+   "themes": [
+    "全球利率",
+    "美联储"
+   ],
+   "themes_norm": {
+    "main": "利率债",
+    "subs": [
+     "国债与利率",
+     "美联储"
+    ],
+    "cats": [
+     "利率债",
+     "货币政策与流动性"
+    ]
+   },
+   "etf_sentiment": {
+    "511090": "中性"
+   },
+   "scores": {
+    "total": 3.7
+   },
+   "summary": "外资行2027利率展望：美联储上半年再加息1-2次后长期暂停、日央行加至2%；法兴预测中国10Y国债2027年1.4-1.6%、渣打预测2027Q1降准25bp",
+   "page": "research_20261223.html"
+  },
+  {
+   "date": "2026-12-23",
+   "title": "7y结构性兑现浮盈，超长抱团会回来吗？",
+   "author": "虎投虎脑Tips",
+   "url": "https://mp.weixin.qq.com/s/IAP3VNUPc0EKY4eOct37jQ",
+   "level": "detail",
+   "viewpoint": "多",
+   "themes": [
+    "债市策略",
+    "资金面"
+   ],
+   "themes_norm": {
+    "main": "利率债",
+    "subs": [
+     "债市策略",
+     "资金面"
+    ],
+    "cats": [
+     "利率债",
+     "货币政策与流动性"
+    ]
+   },
+   "etf_sentiment": {
+    "511090": "多"
+   },
+   "scores": {
+    "total": 3.6
+   },
+   "summary": "大行砸7Y属结构性止盈，资金宽松+超长抱团逻辑回归，10-30Y利差压缩策略空间打开；YM若不真正收紧资金，指导砸7Y的调控效果将逐步减弱",
+   "page": "research_20261223.html"
+  },
+  {
+   "date": "2026-12-23",
+   "title": "今年外汇市场的三个意外",
+   "author": "早安汇市",
+   "url": "https://mp.weixin.qq.com/s/nvNRMPzs1z-lM-KZUVMenw",
+   "level": "brief",
+   "viewpoint": "中性",
+   "themes": [
+    "外汇市场",
+    "美元指数"
+   ],
+   "themes_norm": {
+    "main": "商品与外汇",
+    "subs": [
+     "汇率与美元"
+    ],
+    "cats": [
+     "商品与外汇"
+    ]
+   },
+   "etf_sentiment": {
+    "518880": "空"
+   },
+   "scores": {
+    "total": 3.45
+   },
+   "summary": "今年外汇三个意外：美联储由降息骤转加息、去美元化戛然而止（欧元跌超10%黄金腰斩）、亚系货币与美指脱钩（人民币结汇主导、波动率2015年来最低）",
+   "page": "research_20261223.html"
+  },
+  {
+   "date": "2026-12-23",
+   "title": "钱多是ZZ站位，YM守1.5%，我们只要利差",
+   "author": "虎投虎脑Tips",
+   "url": "https://mp.weixin.qq.com/s/-HG7rZ1rj17jWsh3-KxVqg",
+   "level": "brief",
+   "viewpoint": "多",
+   "themes": [
+    "债市策略",
+    "资金面"
+   ],
+   "themes_norm": {
+    "main": "利率债",
+    "subs": [
+     "债市策略",
+     "资金面"
+    ],
+    "cats": [
+     "利率债",
+     "货币政策与流动性"
+    ]
+   },
+   "etf_sentiment": {
+    "511090": "多",
+    "518880": "空"
+   },
+   "scores": {
+    "total": 3.35
+   },
+   "summary": "与《7y结构性兑现浮盈》同题延续：YM守10Y于1.5%上方收官+钱多且便宜延续，继续10-30Y利差压缩；原油反抽、铜金受美元压制、纳指受英伟达与芯片法案拖累",
+   "page": "research_20261223.html"
+  },
+  {
+   "date": "2026-12-23",
+   "title": "预期人民币将对美元贬值约2～4%",
+   "author": "丹湖渔翁",
+   "url": "https://mp.weixin.qq.com/s/B8f7ICwAq8i2doZynTk8yw",
+   "level": "brief",
+   "viewpoint": "空",
+   "themes": [
+    "人民币汇率",
+    "美元指数"
+   ],
+   "themes_norm": {
+    "main": "商品与外汇",
+    "subs": [
+     "汇率与美元"
+    ],
+    "cats": [
+     "商品与外汇"
+    ]
+   },
+   "etf_sentiment": {},
+   "scores": {
+    "total": 3.3
+   },
+   "summary": "预期2027人民币对美元贬2-4%至6.83-6.97：出口增速回落至6-10%+美元指数看110-115，CFETS机制下对美元贬、对欧元升；逐条反驳某券商升值至6.4观点",
+   "page": "research_20261223.html"
+  },
+  {
+   "date": "2026-12-23",
+   "title": "华东某市地铁票涨价，对居民出行的影响到底有多大？",
+   "author": "丹湖渔翁",
+   "url": "https://mp.weixin.qq.com/s/AcucFTIgypsuAW1KcidbFA",
+   "level": "brief",
+   "viewpoint": "中性",
+   "themes": [
+    "公用事业价格",
+    "居民消费"
+   ],
+   "themes_norm": {
+    "main": "宏观经济",
+    "subs": [
+     "通胀与物价",
+     "就业与人口"
+    ],
+    "cats": [
+     "宏观经济"
+    ]
+   },
+   "etf_sentiment": {},
+   "scores": {
+    "total": 3.25
+   },
+   "summary": "华东某市地铁涨价21%实证：工作日客流日均仅降36.2万人次（占3.24%）且多为弹性出行，居民资产负债表韧性被自媒体低估，但通勤者将压缩其他消费",
+   "page": "research_20261223.html"
+  },
+  {
+   "date": "2026-12-23",
+   "title": "美国选举的“消费”效应",
+   "author": "一瑜中的",
+   "url": "https://mp.weixin.qq.com/s/DYDLQNMwpZu1fTdTbFLFJA",
+   "level": "brief",
+   "viewpoint": "中性",
+   "themes": [
+    "美国经济"
+   ],
+   "themes_norm": {
+    "main": "宏观经济",
+    "subs": [
+     "增长与景气"
+    ],
+    "cats": [
+     "宏观经济"
+    ]
+   },
+   "etf_sentiment": {},
+   "scores": {
+    "total": 2.8
+   },
+   "summary": "选举支出计入GDP的NPISH专业倡议分项，选举年对实际GDP拉动约+0.04个百分点、2010年后影响扩大；附海外高频数据跟踪",
+   "page": "research_20261223.html"
+  },
+  {
+   "date": "2026-12-23",
+   "title": "美国房地产报告：房价为何长期上涨？",
+   "author": "泽平宏观展望",
+   "url": "https://mp.weixin.qq.com/s/C9MVi5X8ZaZqUeqHaTsfsA",
+   "level": "brief",
+   "viewpoint": "中性",
+   "themes": [
+    "美国房地产",
+    "中国房地产政策"
+   ],
+   "themes_norm": {
+    "main": "宏观经济",
+    "subs": [
+     "地产与楼市",
+     "海外宏观"
+    ],
+    "cats": [
+     "宏观经济"
+    ]
+   },
+   "etf_sentiment": {},
+   "scores": {
+    "total": 2.8
+   },
+   "summary": "美国房价80年周期波动中枢向上的四大支柱：移民人口、产业造富、分区规划、美元住房金融体系；对中国建议组建5万亿住房银行收储、降息费、全面取消限购",
+   "page": "research_20261223.html"
+  },
+  {
+   "date": "2026-12-23",
+   "title": "【瞎扯】地产的冬还没至？",
+   "author": "吐槽吖",
+   "url": "https://mp.weixin.qq.com/s/PhEGG~w7nVD9~vH0fKETLA",
+   "level": "archived",
+   "viewpoint": "中性",
+   "themes": [
+    "A股盘面",
+    "债市盘面"
+   ],
+   "themes_norm": {
+    "main": "权益与行业",
+    "subs": [
+     "A股",
+     "债市策略"
+    ],
+    "cats": [
+     "权益与行业",
+     "利率债"
+    ]
+   },
+   "etf_sentiment": {},
+   "scores": {
+    "total": 2.55
+   },
+   "summary": "当日股债盘面闲评：国家队尾盘敷衍上班、债市利率开心向南、信用债初现暖意；11月住宅销售均价同比+9.3%但销售面积-23.7%",
+   "page": "research_20261223.html"
+  },
+  {
+   "date": "2026-12-23",
+   "title": "会议预告 | CGI公开讲座：美元与国际货币体系",
+   "author": "中金点睛",
+   "url": "https://mp.weixin.qq.com/s/hDo8kFDIiK~j6pcQ2aD0wA",
+   "level": "archived",
+   "viewpoint": "中性",
+   "themes": [],
+   "themes_norm": {
+    "main": "其他",
+    "subs": [],
+    "cats": [
+     "其他"
+    ]
+   },
+   "etf_sentiment": {},
+   "scores": {
+    "total": 1.15
+   },
+   "summary": "CGI公开讲座会议预告：美元与国际货币体系（纯预告无实质内容）",
+   "page": "research_20261223.html"
+  },
   {
    "date": "2026-12-22",
    "title": "中美计入了多少AI预期？",
