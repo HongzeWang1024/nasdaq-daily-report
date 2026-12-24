@@ -1,6 +1,358 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "articles": [
+  {
+   "date": "2026-12-24",
+   "title": "2027美股：中流击水，稳舵者胜",
+   "author": "川阅全球宏观",
+   "url": "https://mp.weixin.qq.com/s/-t6mBfPtqr17mazmsPKK-Q",
+   "level": "detail",
+   "viewpoint": "多",
+   "themes": [
+    "美股策略",
+    "AI产业链",
+    "全球流动性"
+   ],
+   "themes_norm": {
+    "main": "权益与行业",
+    "subs": [
+     "美股",
+     "产业链全景"
+    ],
+    "cats": [
+     "权益与行业",
+     "AI 产业链",
+     "货币政策与流动性"
+    ]
+   },
+   "etf_sentiment": {
+    "513100": "多"
+   },
+   "scores": {
+    "total": 4.55
+   },
+   "summary": "2027美股处2019非衰退出清×1998-99科技中局双重镜像：盈利中枢抬升但三重预期差（CapEx放缓/折旧加速/其他收入退潮）放大波动，流动性最紧时刻已过、2027Q1或为最后一次加息",
+   "page": "research_20261224.html"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "【瞎扯】国家队：臣妾做不到啊",
+   "author": "吐槽吖",
+   "url": "https://mp.weixin.qq.com/s/ncPddIq3LcMlPu1h43GLhw",
+   "level": "detail",
+   "viewpoint": "空",
+   "themes": [
+    "A股资金面",
+    "国家队行为"
+   ],
+   "themes_norm": {
+    "main": "货币政策与流动性",
+    "subs": [
+     "资金面"
+    ],
+    "cats": [
+     "货币政策与流动性",
+     "其他"
+    ]
+   },
+   "etf_sentiment": {
+    "510300": "空",
+    "512100": "空",
+    "511090": "多"
+   },
+   "scores": {
+    "total": 4.45
+   },
+   "summary": "国家队11/27定调平准基金以来托举6229亿仍难守3600、托举金额逐周递减且周一/周五最强，市场缺增量资金，中期或边打边退看3000点反攻",
+   "page": "research_20261224.html"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "美国S.6088法案加剧了战争风险",
+   "author": "丹湖渔翁",
+   "url": "https://mp.weixin.qq.com/s/H0vsTDxmDk0VjFebjyN7Rg",
+   "level": "detail",
+   "viewpoint": "空",
+   "themes": [
+    "中美博弈",
+    "地缘风险",
+    "半导体管制"
+   ],
+   "themes_norm": {
+    "main": "宏观经济",
+    "subs": [
+     "海外宏观",
+     "算力与芯片"
+    ],
+    "cats": [
+     "其他",
+     "宏观经济",
+     "AI 产业链"
+    ]
+   },
+   "etf_sentiment": {
+    "512480": "空",
+    "513100": "空"
+   },
+   "scores": {
+    "total": 4.15
+   },
+   "summary": "S.6088出口管制法案无论川普签字与否大概率成法律（口袋否决失效或新国会重投票），中美休战默契被打破，稀土反制将至且两岸摊牌的战争尾部风险需认真重视",
+   "page": "research_20261224.html"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "【华泰固收】摊余债基净值回落与ECL",
+   "author": "华泰证券固收研究",
+   "url": "https://mp.weixin.qq.com/s/WonY8HVimnl8swob6vO5hw",
+   "level": "detail",
+   "viewpoint": "中性",
+   "themes": [
+    "信用债",
+    "债基机制"
+   ],
+   "themes_norm": {
+    "main": "信用债与转债",
+    "subs": [
+     "信用债"
+    ],
+    "cats": [
+     "信用债与转债",
+     "其他"
+    ]
+   },
+   "etf_sentiment": {},
+   "scores": {
+    "total": 4.1
+   },
+   "summary": "摊余成本法平滑利率但不能隔离信用风险：11月以来21/207只摊余债基净值回落且跨管理人同日同步，主因10月末地方国企舆情后ECL随隐含评级下调与利差走阔大幅上升",
+   "page": "research_20261224.html"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "【华泰固收|信用】分化进行时——2027年境外债展望",
+   "author": "华泰证券固收研究",
+   "url": "https://mp.weixin.qq.com/s/NRQBQj-xq3OPIcc7JnqK9A",
+   "level": "detail",
+   "viewpoint": "观望",
+   "themes": [
+    "境外债",
+    "信用分化"
+   ],
+   "themes_norm": {
+    "main": "信用债与转债",
+    "subs": [
+     "信用债"
+    ],
+    "cats": [
+     "信用债与转债",
+     "其他"
+    ]
+   },
+   "etf_sentiment": {},
+   "scores": {
+    "total": 3.95
+   },
+   "summary": "2027年点心债扩容、中资美元债缩量延续，境内信用重估向境外传导加剧分化；策略上点心债高等级金融+龙头产业、美元债中短久期投资级，均不下沉",
+   "page": "research_20261224.html"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "张瑜：消费的“三棒”接力——张瑜旬度会议纪要No.154",
+   "author": "一瑜中的",
+   "url": "https://mp.weixin.qq.com/s/yNjBq9IaP8gXM5ShzXg~Ag",
+   "level": "detail",
+   "viewpoint": "多",
+   "themes": [
+    "消费",
+    "宏观策略"
+   ],
+   "themes_norm": {
+    "main": "宏观经济",
+    "subs": [
+     "内需与消费",
+     "增长与景气"
+    ],
+    "cats": [
+     "宏观经济"
+    ]
+   },
+   "etf_sentiment": {},
+   "scores": {
+    "total": 3.85
+   },
+   "summary": "消费按避险（低相关红利五轮全胜）→供需（供给出清驱动均衡度2021年以来高点、无系统贝塔）→成本（明年下半年CPI-PPI剪刀差走阔）三棒接力，龙头相对收益明确、绝对收益预期放低",
+   "page": "research_20261224.html"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "考验前低",
+   "author": "郁见投资",
+   "url": "https://mp.weixin.qq.com/s/M2k0fX2klnjHj0umezZ3og",
+   "level": "detail",
+   "viewpoint": "观望",
+   "themes": [
+    "A股策略",
+    "债券市场"
+   ],
+   "themes_norm": {
+    "main": "权益与行业",
+    "subs": [
+     "A股",
+     "债市策略"
+    ],
+    "cats": [
+     "权益与行业",
+     "利率债"
+    ]
+   },
+   "etf_sentiment": {
+    "510300": "多",
+    "512100": "多",
+    "512480": "中性",
+    "511090": "中性"
+   },
+   "scores": {
+    "total": 3.85
+   },
+   "summary": "指数再度逼近前低、沪深300ETF连续两日尾盘放量，历史经验短期或企稳，均衡配置+保留红利；债市资金宽松延续、长端定价已偏低，央行或收长放短、24日MLF续作规模是态度体现",
+   "page": "research_20261224.html"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "信用利差“K型”分化将如何演绎？",
+   "author": "固收荷语",
+   "url": "https://mp.weixin.qq.com/s/DOEWEZE8EMhXWq9-VPkMeA",
+   "level": "brief",
+   "viewpoint": "观望",
+   "themes": [
+    "信用债",
+    "信用分化"
+   ],
+   "themes_norm": {
+    "main": "信用债与转债",
+    "subs": [
+     "信用债"
+    ],
+    "cats": [
+     "信用债与转债",
+     "其他"
+    ]
+   },
+   "etf_sentiment": {},
+   "scores": {
+    "total": 3.45
+   },
+   "summary": "华发事件两条传导链（短期流动性冲击vs中长期信用风险补偿重估），中低评级或由每跌买机转向每涨卖机，超额收益转向精细化定价与高等级久期",
+   "page": "research_20261224.html"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "中金2027年度展望 | 证券：疾风劲草",
+   "author": "中金点睛",
+   "url": "https://mp.weixin.qq.com/s/-0FnWbeuZcmwN4Fn2geZpw",
+   "level": "brief",
+   "viewpoint": "多",
+   "themes": [
+    "券商",
+    "非银金融"
+   ],
+   "themes_norm": {
+    "main": "权益与行业",
+    "subs": [
+     "银行与非银"
+    ],
+    "cats": [
+     "权益与行业",
+     "其他"
+    ]
+   },
+   "etf_sentiment": {
+    "512000": "多"
+   },
+   "scores": {
+    "total": 3.0
+   },
+   "summary": "2027行业营收利润高基数下有下滑压力、优质券商凭客户经营深化与自营转型彰显韧性，看涨期权+红利拓圈双属性，AI应用/政策力度/海外利率三大催化",
+   "page": "research_20261224.html"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "AUD：技术性修复或难改中期弱势",
+   "author": "早安汇市",
+   "url": "https://mp.weixin.qq.com/s/0hEYCX2x2uzgNsUsw31IWQ",
+   "level": "brief",
+   "viewpoint": "空",
+   "themes": [
+    "外汇",
+    "美联储政策"
+   ],
+   "themes_norm": {
+    "main": "商品与外汇",
+    "subs": [
+     "汇率与美元",
+     "美联储"
+    ],
+    "cats": [
+     "商品与外汇",
+     "货币政策与流动性"
+    ]
+   },
+   "etf_sentiment": {},
+   "scores": {
+    "total": 2.85
+   },
+   "summary": "澳元低位反弹属空头减仓+技术性修复，澳美利差持续下行+贸易摩擦风险情绪逆风，中期弱势未改，结汇企业宜把握反弹做好套保",
+   "page": "research_20261224.html"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "【中金固收·信用】中国短期融资券及中期票据信用分析周报20261223",
+   "author": "中金固定收益研究",
+   "url": "https://mp.weixin.qq.com/s/NSr91h0NdTP-qgzMmn3H6Q",
+   "level": "brief",
+   "viewpoint": "中性",
+   "themes": [
+    "信用债发行"
+   ],
+   "themes_norm": {
+    "main": "信用债与转债",
+    "subs": [
+     "信用债"
+    ],
+    "cats": [
+     "信用债与转债"
+    ]
+   },
+   "etf_sentiment": {},
+   "scores": {
+    "total": 2.65
+   },
+   "summary": "本周短融中票发行1230.75亿（环比-993.99亿），电力441亿居首、城投占比20.41%，AAA占1126.5亿，本周无中金评分调整",
+   "page": "research_20261224.html"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "任泽平：游学美国，我感到世界正站在危险的十字路口",
+   "author": "泽平宏观展望",
+   "url": "https://mp.weixin.qq.com/s/BGQK9l~Tr24eTueJpoAFOw",
+   "level": "archived",
+   "viewpoint": "观望",
+   "themes": [],
+   "themes_norm": {
+    "main": "其他",
+    "subs": [],
+    "cats": [
+     "其他"
+    ]
+   },
+   "etf_sentiment": {},
+   "scores": {
+    "total": 2.55
+   },
+   "summary": "大周期叙事与游学见闻：大稳定转向大动荡、美国贫富撕裂与民粹、逆全球化，宏观数据为背景铺垫，无增量交易含义",
+   "page": "research_20261224.html"
+  },
   {
    "date": "2026-12-23",
    "title": "中美计入了多少AI预期？",
